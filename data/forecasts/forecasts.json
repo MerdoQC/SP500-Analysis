@@ -496,6 +496,14 @@
         "actual_price": 237.1,
         "monthly_accuracy_pct": 98.76,
         "target_progress_pct": 24.9
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 234.4,
+        "actual_price": 237.1,
+        "monthly_accuracy_pct": 98.85,
+        "target_progress_pct": 24.9
       }
     ]
   },
@@ -995,6 +1003,14 @@
         "expected_price": 1149.72,
         "actual_price": 761.1,
         "monthly_accuracy_pct": 66.2,
+        "target_progress_pct": -37.15
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 1151.35,
+        "actual_price": 761.1,
+        "monthly_accuracy_pct": 66.1,
         "target_progress_pct": -37.15
       }
     ]
@@ -1496,6 +1512,14 @@
         "actual_price": 71.55,
         "monthly_accuracy_pct": 85.15,
         "target_progress_pct": -5.69
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 84.15,
+        "actual_price": 71.55,
+        "monthly_accuracy_pct": 85.03,
+        "target_progress_pct": -5.69
       }
     ]
   },
@@ -1995,6 +2019,14 @@
         "expected_price": 247.11,
         "actual_price": 286.82,
         "monthly_accuracy_pct": 83.93,
+        "target_progress_pct": 63.74
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 247.34,
+        "actual_price": 286.82,
+        "monthly_accuracy_pct": 84.04,
         "target_progress_pct": 63.74
       }
     ]
@@ -2496,6 +2528,14 @@
         "actual_price": 153.22,
         "monthly_accuracy_pct": 69.29,
         "target_progress_pct": -64.24
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 221.33,
+        "actual_price": 153.22,
+        "monthly_accuracy_pct": 69.23,
+        "target_progress_pct": -64.24
       }
     ]
   },
@@ -2987,6 +3027,14 @@
         "expected_price": 57.05,
         "actual_price": 48.01,
         "monthly_accuracy_pct": 84.16,
+        "target_progress_pct": -16.15
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 57.11,
+        "actual_price": 48.01,
+        "monthly_accuracy_pct": 84.07,
         "target_progress_pct": -16.15
       }
     ]
@@ -3488,6 +3536,14 @@
         "actual_price": 80.98,
         "monthly_accuracy_pct": 89.17,
         "target_progress_pct": -20.95
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 90.87,
+        "actual_price": 80.98,
+        "monthly_accuracy_pct": 89.11,
+        "target_progress_pct": -20.95
       }
     ]
   },
@@ -3987,6 +4043,14 @@
         "expected_price": 369.45,
         "actual_price": 272.51,
         "monthly_accuracy_pct": 73.76,
+        "target_progress_pct": -32.75
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 369.89,
+        "actual_price": 272.51,
+        "monthly_accuracy_pct": 73.67,
         "target_progress_pct": -32.75
       }
     ]
@@ -4488,6 +4552,14 @@
         "actual_price": 85.76,
         "monthly_accuracy_pct": 64.04,
         "target_progress_pct": -114.72
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 134.01,
+        "actual_price": 85.76,
+        "monthly_accuracy_pct": 63.99,
+        "target_progress_pct": -114.72
       }
     ]
   },
@@ -4987,6 +5059,14 @@
         "expected_price": 221.71,
         "actual_price": 237.32,
         "monthly_accuracy_pct": 92.96,
+        "target_progress_pct": 49.76
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 221.85,
+        "actual_price": 237.32,
+        "monthly_accuracy_pct": 93.03,
         "target_progress_pct": 49.76
       }
     ]
@@ -5488,6 +5568,14 @@
         "actual_price": 196.6,
         "monthly_accuracy_pct": 71.6,
         "target_progress_pct": 95.5
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 153.26,
+        "actual_price": 196.6,
+        "monthly_accuracy_pct": 71.72,
+        "target_progress_pct": 95.5
       }
     ]
   },
@@ -5987,6 +6075,14 @@
         "expected_price": 183.26,
         "actual_price": 178.93,
         "monthly_accuracy_pct": 97.64,
+        "target_progress_pct": 12.61
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 183.38,
+        "actual_price": 178.93,
+        "monthly_accuracy_pct": 97.57,
         "target_progress_pct": 12.61
       }
     ]
@@ -6488,6 +6584,14 @@
         "actual_price": 26.13,
         "monthly_accuracy_pct": 58.61,
         "target_progress_pct": -125.98
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 44.61,
+        "actual_price": 26.13,
+        "monthly_accuracy_pct": 58.57,
+        "target_progress_pct": -125.98
       }
     ]
   },
@@ -6980,6 +7084,14 @@
         "actual_price": 841.39,
         "monthly_accuracy_pct": 83.89,
         "target_progress_pct": -35.38
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 1003.74,
+        "actual_price": 841.39,
+        "monthly_accuracy_pct": 83.83,
+        "target_progress_pct": -35.38
       }
     ]
   },
@@ -7471,6 +7583,14 @@
         "expected_price": 80.66,
         "actual_price": 78.59,
         "monthly_accuracy_pct": 97.43,
+        "target_progress_pct": 12.33
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 80.72,
+        "actual_price": 78.59,
+        "monthly_accuracy_pct": 97.37,
         "target_progress_pct": 12.33
       }
     ]
@@ -7972,6 +8092,14 @@
         "actual_price": 35.59,
         "monthly_accuracy_pct": 76.62,
         "target_progress_pct": -93.21
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 46.48,
+        "actual_price": 35.59,
+        "monthly_accuracy_pct": 76.58,
+        "target_progress_pct": -93.21
       }
     ]
   },
@@ -8471,6 +8599,14 @@
         "expected_price": 553.94,
         "actual_price": 618.28,
         "monthly_accuracy_pct": 88.38,
+        "target_progress_pct": 70.86
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 554.28,
+        "actual_price": 618.28,
+        "monthly_accuracy_pct": 88.45,
         "target_progress_pct": 70.86
       }
     ]
@@ -8972,6 +9108,14 @@
         "actual_price": 100.12,
         "monthly_accuracy_pct": 90.39,
         "target_progress_pct": -24.24
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 110.82,
+        "actual_price": 100.12,
+        "monthly_accuracy_pct": 90.34,
+        "target_progress_pct": -24.24
       }
     ]
   },
@@ -9471,6 +9615,14 @@
         "expected_price": 313.9,
         "actual_price": 252.96,
         "monthly_accuracy_pct": 80.58,
+        "target_progress_pct": -62.18
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 314.09,
+        "actual_price": 252.96,
+        "monthly_accuracy_pct": 80.54,
         "target_progress_pct": -62.18
       }
     ]
@@ -9972,6 +10124,14 @@
         "actual_price": 70.79,
         "monthly_accuracy_pct": 88.94,
         "target_progress_pct": 64.99
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 63.78,
+        "actual_price": 70.79,
+        "monthly_accuracy_pct": 89.02,
+        "target_progress_pct": 64.99
       }
     ]
   },
@@ -10471,6 +10631,14 @@
         "expected_price": 59.9,
         "actual_price": 64.2,
         "monthly_accuracy_pct": 92.83,
+        "target_progress_pct": 51.74
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 59.94,
+        "actual_price": 64.2,
+        "monthly_accuracy_pct": 92.89,
         "target_progress_pct": 51.74
       }
     ]
@@ -10972,6 +11140,14 @@
         "actual_price": 160.27,
         "monthly_accuracy_pct": 83.36,
         "target_progress_pct": 109.47
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 137.47,
+        "actual_price": 160.27,
+        "monthly_accuracy_pct": 83.42,
+        "target_progress_pct": 109.47
       }
     ]
   },
@@ -11471,6 +11647,14 @@
         "expected_price": 1028.13,
         "actual_price": 663.2,
         "monthly_accuracy_pct": 64.51,
+        "target_progress_pct": -56.79
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 1029.29,
+        "actual_price": 663.2,
+        "monthly_accuracy_pct": 64.43,
         "target_progress_pct": -56.79
       }
     ]
@@ -11972,6 +12156,14 @@
         "actual_price": 257.75,
         "monthly_accuracy_pct": 77.18,
         "target_progress_pct": -47.76
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 334.22,
+        "actual_price": 257.75,
+        "monthly_accuracy_pct": 77.12,
+        "target_progress_pct": -47.76
       }
     ]
   },
@@ -12471,6 +12663,14 @@
         "expected_price": 114.34,
         "actual_price": 101.44,
         "monthly_accuracy_pct": 88.72,
+        "target_progress_pct": -8.6
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 114.45,
+        "actual_price": 101.44,
+        "monthly_accuracy_pct": 88.63,
         "target_progress_pct": -8.6
       }
     ]
@@ -12972,6 +13172,14 @@
         "actual_price": 169.03,
         "monthly_accuracy_pct": 88.37,
         "target_progress_pct": 0.25
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 191.54,
+        "actual_price": 169.03,
+        "monthly_accuracy_pct": 88.25,
+        "target_progress_pct": 0.25
       }
     ]
   },
@@ -13471,6 +13679,14 @@
         "expected_price": 24.44,
         "actual_price": 29.4,
         "monthly_accuracy_pct": 79.7,
+        "target_progress_pct": 141.93
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 24.45,
+        "actual_price": 29.4,
+        "monthly_accuracy_pct": 79.75,
         "target_progress_pct": 141.93
       }
     ]
@@ -13972,6 +14188,14 @@
         "actual_price": 585.63,
         "monthly_accuracy_pct": 92.82,
         "target_progress_pct": 48.6
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 546.77,
+        "actual_price": 585.63,
+        "monthly_accuracy_pct": 92.89,
+        "target_progress_pct": 48.6
       }
     ]
   },
@@ -14471,6 +14695,14 @@
         "expected_price": 63.63,
         "actual_price": 54.49,
         "monthly_accuracy_pct": 85.63,
+        "target_progress_pct": -25.49
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 63.68,
+        "actual_price": 54.49,
+        "monthly_accuracy_pct": 85.56,
         "target_progress_pct": -25.49
       }
     ]
@@ -14972,6 +15204,14 @@
         "actual_price": 362.97,
         "monthly_accuracy_pct": 86.58,
         "target_progress_pct": -33.7
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 419.5,
+        "actual_price": 362.97,
+        "monthly_accuracy_pct": 86.52,
+        "target_progress_pct": -33.7
       }
     ]
   },
@@ -15471,6 +15711,14 @@
         "expected_price": 185.46,
         "actual_price": 177.07,
         "monthly_accuracy_pct": 95.48,
+        "target_progress_pct": 0.05
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 185.56,
+        "actual_price": 177.07,
+        "monthly_accuracy_pct": 95.42,
         "target_progress_pct": 0.05
       }
     ]
@@ -15972,6 +16220,14 @@
         "actual_price": 162.8,
         "monthly_accuracy_pct": 82.21,
         "target_progress_pct": -31.86
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 198.19,
+        "actual_price": 162.8,
+        "monthly_accuracy_pct": 82.14,
+        "target_progress_pct": -31.86
       }
     ]
   },
@@ -16471,6 +16727,14 @@
         "expected_price": 127.61,
         "actual_price": 131.94,
         "monthly_accuracy_pct": 96.6,
+        "target_progress_pct": 39.76
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 127.67,
+        "actual_price": 131.94,
+        "monthly_accuracy_pct": 96.66,
         "target_progress_pct": 39.76
       }
     ]
@@ -16972,6 +17236,14 @@
         "actual_price": 84.0,
         "monthly_accuracy_pct": 99.53,
         "target_progress_pct": 19.87
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 84.44,
+        "actual_price": 84.0,
+        "monthly_accuracy_pct": 99.48,
+        "target_progress_pct": 19.87
       }
     ]
   },
@@ -17471,6 +17743,14 @@
         "expected_price": 101.29,
         "actual_price": 85.31,
         "monthly_accuracy_pct": 84.22,
+        "target_progress_pct": -55.49
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 101.35,
+        "actual_price": 85.31,
+        "monthly_accuracy_pct": 84.18,
         "target_progress_pct": -55.49
       }
     ]
@@ -17972,6 +18252,14 @@
         "actual_price": 44.1,
         "monthly_accuracy_pct": 86.43,
         "target_progress_pct": -24.54
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 51.06,
+        "actual_price": 44.1,
+        "monthly_accuracy_pct": 86.36,
+        "target_progress_pct": -24.54
       }
     ]
   },
@@ -18471,6 +18759,14 @@
         "expected_price": 50.91,
         "actual_price": 38.06,
         "monthly_accuracy_pct": 74.76,
+        "target_progress_pct": -72.08
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 50.95,
+        "actual_price": 38.06,
+        "monthly_accuracy_pct": 74.71,
         "target_progress_pct": -72.08
       }
     ]
@@ -18972,6 +19268,14 @@
         "actual_price": 175.19,
         "monthly_accuracy_pct": 86.85,
         "target_progress_pct": -13.37
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 201.92,
+        "actual_price": 175.19,
+        "monthly_accuracy_pct": 86.76,
+        "target_progress_pct": -13.37
       }
     ]
   },
@@ -19472,6 +19776,14 @@
         "actual_price": 32.56,
         "monthly_accuracy_pct": 93.16,
         "target_progress_pct": 7.91
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 35.0,
+        "actual_price": 32.56,
+        "monthly_accuracy_pct": 93.03,
+        "target_progress_pct": 7.91
       }
     ]
   },
@@ -19963,6 +20275,14 @@
         "expected_price": 78.8,
         "actual_price": 65.34,
         "monthly_accuracy_pct": 82.92,
+        "target_progress_pct": -76.67
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 78.83,
+        "actual_price": 65.34,
+        "monthly_accuracy_pct": 82.88,
         "target_progress_pct": -76.67
       }
     ]
@@ -20464,6 +20784,14 @@
         "actual_price": 217.81,
         "monthly_accuracy_pct": 74.6,
         "target_progress_pct": -39.15
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 292.27,
+        "actual_price": 217.81,
+        "monthly_accuracy_pct": 74.52,
+        "target_progress_pct": -39.15
       }
     ]
   },
@@ -20963,6 +21291,14 @@
         "expected_price": 142.32,
         "actual_price": 140.83,
         "monthly_accuracy_pct": 98.96,
+        "target_progress_pct": 17.9
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 142.43,
+        "actual_price": 140.83,
+        "monthly_accuracy_pct": 98.88,
         "target_progress_pct": 17.9
       }
     ]
@@ -21464,6 +21800,14 @@
         "actual_price": 312.18,
         "monthly_accuracy_pct": 95.43,
         "target_progress_pct": 45.84
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 298.68,
+        "actual_price": 312.18,
+        "monthly_accuracy_pct": 95.48,
+        "target_progress_pct": 45.84
       }
     ]
   },
@@ -21964,6 +22308,14 @@
         "actual_price": 182.88,
         "monthly_accuracy_pct": 62.87,
         "target_progress_pct": -47.35
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 291.27,
+        "actual_price": 182.88,
+        "monthly_accuracy_pct": 62.79,
+        "target_progress_pct": -47.35
       }
     ]
   },
@@ -22455,6 +22807,14 @@
         "expected_price": 206.92,
         "actual_price": 181.5,
         "monthly_accuracy_pct": 87.72,
+        "target_progress_pct": -51.57
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 207.01,
+        "actual_price": 181.5,
+        "monthly_accuracy_pct": 87.68,
         "target_progress_pct": -51.57
       }
     ]
@@ -22956,6 +23316,14 @@
         "actual_price": 107.69,
         "monthly_accuracy_pct": 61.14,
         "target_progress_pct": -58.93
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 176.35,
+        "actual_price": 107.69,
+        "monthly_accuracy_pct": 61.07,
+        "target_progress_pct": -58.93
       }
     ]
   },
@@ -23455,6 +23823,14 @@
         "expected_price": 39.89,
         "actual_price": 32.17,
         "monthly_accuracy_pct": 80.65,
+        "target_progress_pct": -40.69
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 39.92,
+        "actual_price": 32.17,
+        "monthly_accuracy_pct": 80.58,
         "target_progress_pct": -40.69
       }
     ]
@@ -23956,6 +24332,14 @@
         "actual_price": 181.78,
         "monthly_accuracy_pct": 99.19,
         "target_progress_pct": 17.81
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 183.35,
+        "actual_price": 181.78,
+        "monthly_accuracy_pct": 99.14,
+        "target_progress_pct": 17.81
       }
     ]
   },
@@ -24455,6 +24839,14 @@
         "expected_price": 165.51,
         "actual_price": 154.9,
         "monthly_accuracy_pct": 93.59,
+        "target_progress_pct": -12.04
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 165.59,
+        "actual_price": 154.9,
+        "monthly_accuracy_pct": 93.54,
         "target_progress_pct": -12.04
       }
     ]
@@ -24956,6 +25348,14 @@
         "actual_price": 463.55,
         "monthly_accuracy_pct": 95.2,
         "target_progress_pct": 39.22
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 442.63,
+        "actual_price": 463.55,
+        "monthly_accuracy_pct": 95.27,
+        "target_progress_pct": 39.22
       }
     ]
   },
@@ -25447,6 +25847,14 @@
         "expected_price": 218.73,
         "actual_price": 170.55,
         "monthly_accuracy_pct": 77.97,
+        "target_progress_pct": -21.76
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 219.01,
+        "actual_price": 170.55,
+        "monthly_accuracy_pct": 77.87,
         "target_progress_pct": -21.76
       }
     ]
@@ -25948,6 +26356,14 @@
         "actual_price": 328.89,
         "monthly_accuracy_pct": 84.3,
         "target_progress_pct": -26.07
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 390.49,
+        "actual_price": 328.89,
+        "monthly_accuracy_pct": 84.23,
+        "target_progress_pct": -26.07
       }
     ]
   },
@@ -26447,6 +26863,14 @@
         "expected_price": 434.32,
         "actual_price": 485.5,
         "monthly_accuracy_pct": 88.22,
+        "target_progress_pct": 62.0
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 434.64,
+        "actual_price": 485.5,
+        "monthly_accuracy_pct": 88.3,
         "target_progress_pct": 62.0
       }
     ]
@@ -26948,6 +27372,14 @@
         "actual_price": 81.9,
         "monthly_accuracy_pct": 86.27,
         "target_progress_pct": -63.84
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 94.97,
+        "actual_price": 81.9,
+        "monthly_accuracy_pct": 86.24,
+        "target_progress_pct": -63.84
       }
     ]
   },
@@ -27447,6 +27879,14 @@
         "expected_price": 117.71,
         "actual_price": 108.95,
         "monthly_accuracy_pct": 92.56,
+        "target_progress_pct": -8.35
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 117.78,
+        "actual_price": 108.95,
+        "monthly_accuracy_pct": 92.5,
         "target_progress_pct": -8.35
       }
     ]
@@ -27948,6 +28388,14 @@
         "actual_price": 196.76,
         "monthly_accuracy_pct": 99.11,
         "target_progress_pct": 26.14
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 195.13,
+        "actual_price": 196.76,
+        "monthly_accuracy_pct": 99.17,
+        "target_progress_pct": 26.14
       }
     ]
   },
@@ -28447,6 +28895,14 @@
         "expected_price": 135.78,
         "actual_price": 110.84,
         "monthly_accuracy_pct": 81.63,
+        "target_progress_pct": -48.59
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 135.87,
+        "actual_price": 110.84,
+        "monthly_accuracy_pct": 81.58,
         "target_progress_pct": -48.59
       }
     ]
@@ -28948,6 +29404,14 @@
         "actual_price": 363.15,
         "monthly_accuracy_pct": 86.74,
         "target_progress_pct": -20.66
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 419.01,
+        "actual_price": 363.15,
+        "monthly_accuracy_pct": 86.67,
+        "target_progress_pct": -20.66
       }
     ]
   },
@@ -29447,6 +29911,14 @@
         "expected_price": 535.9,
         "actual_price": 329.78,
         "monthly_accuracy_pct": 61.54,
+        "target_progress_pct": -38.02
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 536.75,
+        "actual_price": 329.78,
+        "monthly_accuracy_pct": 61.44,
         "target_progress_pct": -38.02
       }
     ]
@@ -29948,6 +30420,14 @@
         "actual_price": 135.35,
         "monthly_accuracy_pct": 87.51,
         "target_progress_pct": -40.53
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 154.76,
+        "actual_price": 135.35,
+        "monthly_accuracy_pct": 87.46,
+        "target_progress_pct": -40.53
       }
     ]
   },
@@ -30448,6 +30928,14 @@
         "actual_price": 102.9,
         "monthly_accuracy_pct": 82.75,
         "target_progress_pct": -67.0
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 124.42,
+        "actual_price": 102.9,
+        "monthly_accuracy_pct": 82.7,
+        "target_progress_pct": -67.0
       }
     ]
   },
@@ -30940,6 +31428,14 @@
         "actual_price": 303.03,
         "monthly_accuracy_pct": 84.71,
         "target_progress_pct": -16.27
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 358.1,
+        "actual_price": 303.03,
+        "monthly_accuracy_pct": 84.62,
+        "target_progress_pct": -16.27
       }
     ]
   },
@@ -31431,6 +31927,14 @@
         "expected_price": 29.38,
         "actual_price": 27.55,
         "monthly_accuracy_pct": 93.77,
+        "target_progress_pct": -19.09
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 29.39,
+        "actual_price": 27.55,
+        "monthly_accuracy_pct": 93.73,
         "target_progress_pct": -19.09
       }
     ]
@@ -31932,6 +32436,14 @@
         "actual_price": 109.06,
         "monthly_accuracy_pct": 93.22,
         "target_progress_pct": -0.38
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 117.08,
+        "actual_price": 109.06,
+        "monthly_accuracy_pct": 93.15,
+        "target_progress_pct": -0.38
       }
     ]
   },
@@ -32431,6 +32943,14 @@
         "expected_price": 261.44,
         "actual_price": 268.23,
         "monthly_accuracy_pct": 97.4,
+        "target_progress_pct": 32.07
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 261.61,
+        "actual_price": 268.23,
+        "monthly_accuracy_pct": 97.47,
         "target_progress_pct": 32.07
       }
     ]
@@ -32932,6 +33452,14 @@
         "actual_price": 59.78,
         "monthly_accuracy_pct": 72.77,
         "target_progress_pct": -104.06
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 82.2,
+        "actual_price": 59.78,
+        "monthly_accuracy_pct": 72.72,
+        "target_progress_pct": -104.06
       }
     ]
   },
@@ -33431,6 +33959,14 @@
         "expected_price": 69.95,
         "actual_price": 59.94,
         "monthly_accuracy_pct": 85.69,
+        "target_progress_pct": -30.31
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 70.0,
+        "actual_price": 59.94,
+        "monthly_accuracy_pct": 85.63,
         "target_progress_pct": -30.31
       }
     ]
@@ -33932,6 +34468,14 @@
         "actual_price": 425.95,
         "monthly_accuracy_pct": 99.18,
         "target_progress_pct": 23.79
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 422.82,
+        "actual_price": 425.95,
+        "monthly_accuracy_pct": 99.26,
+        "target_progress_pct": 23.79
       }
     ]
   },
@@ -34431,6 +34975,14 @@
         "expected_price": 95.92,
         "actual_price": 111.86,
         "monthly_accuracy_pct": 83.38,
+        "target_progress_pct": 128.27
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 95.96,
+        "actual_price": 111.86,
+        "monthly_accuracy_pct": 83.43,
         "target_progress_pct": 128.27
       }
     ]
@@ -34932,6 +35484,14 @@
         "actual_price": 45.2,
         "monthly_accuracy_pct": 99.95,
         "target_progress_pct": 21.52
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 45.25,
+        "actual_price": 45.2,
+        "monthly_accuracy_pct": 99.88,
+        "target_progress_pct": 21.52
       }
     ]
   },
@@ -35423,6 +35983,14 @@
         "expected_price": 347.39,
         "actual_price": 400.83,
         "monthly_accuracy_pct": 84.62,
+        "target_progress_pct": 62.39
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 347.71,
+        "actual_price": 400.83,
+        "monthly_accuracy_pct": 84.72,
         "target_progress_pct": 62.39
       }
     ]
@@ -35924,6 +36492,14 @@
         "actual_price": 66.37,
         "monthly_accuracy_pct": 95.37,
         "target_progress_pct": 43.99
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 63.47,
+        "actual_price": 66.37,
+        "monthly_accuracy_pct": 95.42,
+        "target_progress_pct": 43.99
       }
     ]
   },
@@ -36424,6 +37000,14 @@
         "actual_price": 33.46,
         "monthly_accuracy_pct": 77.55,
         "target_progress_pct": -88.99
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 43.17,
+        "actual_price": 33.46,
+        "monthly_accuracy_pct": 77.51,
+        "target_progress_pct": -88.99
       }
     ]
   },
@@ -36915,6 +37499,14 @@
         "expected_price": 101.92,
         "actual_price": 86.09,
         "monthly_accuracy_pct": 84.46,
+        "target_progress_pct": -65.7
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 101.97,
+        "actual_price": 86.09,
+        "monthly_accuracy_pct": 84.43,
         "target_progress_pct": -65.7
       }
     ]
@@ -37416,6 +38008,14 @@
         "actual_price": 150.97,
         "monthly_accuracy_pct": 93.54,
         "target_progress_pct": -2.34
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 161.51,
+        "actual_price": 150.97,
+        "monthly_accuracy_pct": 93.47,
+        "target_progress_pct": -2.34
       }
     ]
   },
@@ -37915,6 +38515,14 @@
         "expected_price": 187.56,
         "actual_price": 168.72,
         "monthly_accuracy_pct": 89.95,
+        "target_progress_pct": -47.83
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 187.63,
+        "actual_price": 168.72,
+        "monthly_accuracy_pct": 89.92,
         "target_progress_pct": -47.83
       }
     ]
@@ -38416,6 +39024,14 @@
         "actual_price": 55.0,
         "monthly_accuracy_pct": 87.76,
         "target_progress_pct": -42.6
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 62.7,
+        "actual_price": 55.0,
+        "monthly_accuracy_pct": 87.72,
+        "target_progress_pct": -42.6
       }
     ]
   },
@@ -38915,6 +39531,14 @@
         "expected_price": 305.08,
         "actual_price": 311.08,
         "monthly_accuracy_pct": 98.03,
+        "target_progress_pct": 28.12
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 305.31,
+        "actual_price": 311.08,
+        "monthly_accuracy_pct": 98.11,
         "target_progress_pct": 28.12
       }
     ]
@@ -39416,6 +40040,14 @@
         "actual_price": 269.22,
         "monthly_accuracy_pct": 91.57,
         "target_progress_pct": -25.85
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 294.14,
+        "actual_price": 269.22,
+        "monthly_accuracy_pct": 91.53,
+        "target_progress_pct": -25.85
       }
     ]
   },
@@ -39915,6 +40547,14 @@
         "expected_price": 218.19,
         "actual_price": 216.41,
         "monthly_accuracy_pct": 99.18,
+        "target_progress_pct": 18.01
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 218.3,
+        "actual_price": 216.41,
+        "monthly_accuracy_pct": 99.13,
         "target_progress_pct": 18.01
       }
     ]
@@ -40416,6 +41056,14 @@
         "actual_price": 262.86,
         "monthly_accuracy_pct": 96.09,
         "target_progress_pct": 5.14
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 273.72,
+        "actual_price": 262.86,
+        "monthly_accuracy_pct": 96.03,
+        "target_progress_pct": 5.14
       }
     ]
   },
@@ -40907,6 +41555,14 @@
         "expected_price": 16.45,
         "actual_price": 14.78,
         "monthly_accuracy_pct": 89.85,
+        "target_progress_pct": 3.31
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 16.47,
+        "actual_price": 14.78,
+        "monthly_accuracy_pct": 89.71,
         "target_progress_pct": 3.31
       }
     ]
@@ -41408,6 +42064,14 @@
         "actual_price": 186.57,
         "monthly_accuracy_pct": 94.69,
         "target_progress_pct": 57.45
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 177.23,
+        "actual_price": 186.57,
+        "monthly_accuracy_pct": 94.73,
+        "target_progress_pct": 57.45
       }
     ]
   },
@@ -41907,6 +42571,14 @@
         "expected_price": 593.11,
         "actual_price": 456.51,
         "monthly_accuracy_pct": 76.97,
+        "target_progress_pct": -69.99
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 593.49,
+        "actual_price": 456.51,
+        "monthly_accuracy_pct": 76.92,
         "target_progress_pct": -69.99
       }
     ]
@@ -42408,6 +43080,14 @@
         "actual_price": 87.01,
         "monthly_accuracy_pct": 85.78,
         "target_progress_pct": 90.8
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 76.22,
+        "actual_price": 87.01,
+        "monthly_accuracy_pct": 85.84,
+        "target_progress_pct": 90.8
       }
     ]
   },
@@ -42899,6 +43579,14 @@
         "expected_price": 26.38,
         "actual_price": 24.43,
         "monthly_accuracy_pct": 92.62,
+        "target_progress_pct": -23.19
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 26.39,
+        "actual_price": 24.43,
+        "monthly_accuracy_pct": 92.58,
         "target_progress_pct": -23.19
       }
     ]
@@ -43400,6 +44088,14 @@
         "actual_price": 31.32,
         "monthly_accuracy_pct": 93.09,
         "target_progress_pct": 4.56
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 33.68,
+        "actual_price": 31.32,
+        "monthly_accuracy_pct": 92.99,
+        "target_progress_pct": 4.56
       }
     ]
   },
@@ -43891,6 +44587,14 @@
         "expected_price": 59.33,
         "actual_price": 58.03,
         "monthly_accuracy_pct": 97.81,
+        "target_progress_pct": 14.75
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 59.38,
+        "actual_price": 58.03,
+        "monthly_accuracy_pct": 97.72,
         "target_progress_pct": 14.75
       }
     ]
@@ -44392,6 +45096,14 @@
         "actual_price": 173.75,
         "monthly_accuracy_pct": 86.55,
         "target_progress_pct": -30.02
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 200.89,
+        "actual_price": 173.75,
+        "monthly_accuracy_pct": 86.49,
+        "target_progress_pct": -30.02
       }
     ]
   },
@@ -44883,6 +45595,14 @@
         "expected_price": 74.01,
         "actual_price": 78.42,
         "monthly_accuracy_pct": 94.04,
+        "target_progress_pct": 57.59
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 74.04,
+        "actual_price": 78.42,
+        "monthly_accuracy_pct": 94.09,
         "target_progress_pct": 57.59
       }
     ]
@@ -45384,6 +46104,14 @@
         "actual_price": 154.05,
         "monthly_accuracy_pct": 84.38,
         "target_progress_pct": -53.85
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 182.66,
+        "actual_price": 154.05,
+        "monthly_accuracy_pct": 84.34,
+        "target_progress_pct": -53.85
       }
     ]
   },
@@ -45883,6 +46611,14 @@
         "expected_price": 1067.92,
         "actual_price": 1169.0,
         "monthly_accuracy_pct": 90.53,
+        "target_progress_pct": 59.58
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 1068.6,
+        "actual_price": 1169.0,
+        "monthly_accuracy_pct": 90.6,
         "target_progress_pct": 59.58
       }
     ]
@@ -46384,6 +47120,14 @@
         "actual_price": 234.77,
         "monthly_accuracy_pct": 83.47,
         "target_progress_pct": 71.0
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 201.63,
+        "actual_price": 234.77,
+        "monthly_accuracy_pct": 83.56,
+        "target_progress_pct": 71.0
       }
     ]
   },
@@ -46884,6 +47628,14 @@
         "actual_price": 365.89,
         "monthly_accuracy_pct": 94.48,
         "target_progress_pct": 3.11
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 387.55,
+        "actual_price": 365.89,
+        "monthly_accuracy_pct": 94.41,
+        "target_progress_pct": 3.11
       }
     ]
   },
@@ -47375,6 +48127,14 @@
         "expected_price": 16.48,
         "actual_price": 19.14,
         "monthly_accuracy_pct": 83.84,
+        "target_progress_pct": 85.41
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 16.49,
+        "actual_price": 19.14,
+        "monthly_accuracy_pct": 83.92,
         "target_progress_pct": 85.41
       }
     ]
@@ -47876,6 +48636,14 @@
         "actual_price": 75.05,
         "monthly_accuracy_pct": 96.53,
         "target_progress_pct": -1.91
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 77.78,
+        "actual_price": 75.05,
+        "monthly_accuracy_pct": 96.49,
+        "target_progress_pct": -1.91
       }
     ]
   },
@@ -48375,6 +49143,14 @@
         "expected_price": 384.04,
         "actual_price": 344.08,
         "monthly_accuracy_pct": 89.6,
+        "target_progress_pct": -11.2
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 384.35,
+        "actual_price": 344.08,
+        "monthly_accuracy_pct": 89.52,
         "target_progress_pct": -11.2
       }
     ]
@@ -48876,6 +49652,14 @@
         "actual_price": 22.89,
         "monthly_accuracy_pct": 84.72,
         "target_progress_pct": -45.74
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 27.03,
+        "actual_price": 22.89,
+        "monthly_accuracy_pct": 84.67,
+        "target_progress_pct": -45.74
       }
     ]
   },
@@ -49375,6 +50159,14 @@
         "expected_price": 50.44,
         "actual_price": 43.42,
         "monthly_accuracy_pct": 86.09,
+        "target_progress_pct": -43.0
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 50.46,
+        "actual_price": 43.42,
+        "monthly_accuracy_pct": 86.04,
         "target_progress_pct": -43.0
       }
     ]
@@ -49876,6 +50668,14 @@
         "actual_price": 104.36,
         "monthly_accuracy_pct": 97.95,
         "target_progress_pct": 33.49
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 102.31,
+        "actual_price": 104.36,
+        "monthly_accuracy_pct": 98.0,
+        "target_progress_pct": 33.49
       }
     ]
   },
@@ -50375,6 +51175,14 @@
         "expected_price": 295.11,
         "actual_price": 238.93,
         "monthly_accuracy_pct": 80.96,
+        "target_progress_pct": -34.36
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 295.36,
+        "actual_price": 238.93,
+        "monthly_accuracy_pct": 80.89,
         "target_progress_pct": -34.36
       }
     ]
@@ -50876,6 +51684,14 @@
         "actual_price": 1001.37,
         "monthly_accuracy_pct": 86.02,
         "target_progress_pct": 73.76
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 879.17,
+        "actual_price": 1001.37,
+        "monthly_accuracy_pct": 86.1,
+        "target_progress_pct": 73.76
       }
     ]
   },
@@ -51375,6 +52191,14 @@
         "expected_price": 124.66,
         "actual_price": 80.14,
         "monthly_accuracy_pct": 64.28,
+        "target_progress_pct": -37.09
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 124.85,
+        "actual_price": 80.14,
+        "monthly_accuracy_pct": 64.19,
         "target_progress_pct": -37.09
       }
     ]
@@ -51876,6 +52700,14 @@
         "actual_price": 66.83,
         "monthly_accuracy_pct": 84.26,
         "target_progress_pct": -30.37
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 79.38,
+        "actual_price": 66.84,
+        "monthly_accuracy_pct": 84.2,
+        "target_progress_pct": -30.35
       }
     ]
   },
@@ -52375,6 +53207,14 @@
         "expected_price": 75.57,
         "actual_price": 75.61,
         "monthly_accuracy_pct": 99.94,
+        "target_progress_pct": 21.94
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 75.62,
+        "actual_price": 75.61,
+        "monthly_accuracy_pct": 99.99,
         "target_progress_pct": 21.94
       }
     ]
@@ -52876,6 +53716,14 @@
         "actual_price": 63.13,
         "monthly_accuracy_pct": 90.16,
         "target_progress_pct": -25.47
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 70.06,
+        "actual_price": 63.13,
+        "monthly_accuracy_pct": 90.11,
+        "target_progress_pct": -25.47
       }
     ]
   },
@@ -53375,6 +54223,14 @@
         "expected_price": 384.02,
         "actual_price": 273.84,
         "monthly_accuracy_pct": 71.31,
+        "target_progress_pct": -88.84
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 384.28,
+        "actual_price": 273.84,
+        "monthly_accuracy_pct": 71.26,
         "target_progress_pct": -88.84
       }
     ]
@@ -53876,6 +54732,14 @@
         "actual_price": 149.75,
         "monthly_accuracy_pct": 99.51,
         "target_progress_pct": 19.35
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 150.55,
+        "actual_price": 149.75,
+        "monthly_accuracy_pct": 99.47,
+        "target_progress_pct": 19.35
       }
     ]
   },
@@ -54367,6 +55231,14 @@
         "expected_price": 79.89,
         "actual_price": 88.47,
         "monthly_accuracy_pct": 89.26,
+        "target_progress_pct": 75.92
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 79.93,
+        "actual_price": 88.47,
+        "monthly_accuracy_pct": 89.32,
         "target_progress_pct": 75.92
       }
     ]
@@ -54868,6 +55740,14 @@
         "actual_price": 55.11,
         "monthly_accuracy_pct": 81.09,
         "target_progress_pct": -40.34
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 68.02,
+        "actual_price": 55.11,
+        "monthly_accuracy_pct": 81.02,
+        "target_progress_pct": -40.34
       }
     ]
   },
@@ -55367,6 +56247,14 @@
         "expected_price": 131.28,
         "actual_price": 144.61,
         "monthly_accuracy_pct": 89.84,
+        "target_progress_pct": 121.52
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 131.31,
+        "actual_price": 144.61,
+        "monthly_accuracy_pct": 89.88,
         "target_progress_pct": 121.52
       }
     ]
@@ -55868,6 +56756,14 @@
         "actual_price": 431.75,
         "monthly_accuracy_pct": 97.32,
         "target_progress_pct": 14.47
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 444.16,
+        "actual_price": 431.75,
+        "monthly_accuracy_pct": 97.21,
+        "target_progress_pct": 14.47
       }
     ]
   },
@@ -56368,6 +57264,14 @@
         "actual_price": 25.66,
         "monthly_accuracy_pct": 87.78,
         "target_progress_pct": 99.86
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 22.87,
+        "actual_price": 25.66,
+        "monthly_accuracy_pct": 87.8,
+        "target_progress_pct": 100.0
       }
     ]
   },
@@ -56867,6 +57771,14 @@
         "expected_price": 1718.91,
         "actual_price": 1250.67,
         "monthly_accuracy_pct": 72.76,
+        "target_progress_pct": -70.88
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 1720.2,
+        "actual_price": 1250.67,
+        "monthly_accuracy_pct": 72.7,
         "target_progress_pct": -70.88
       }
     ]
@@ -57368,6 +58280,14 @@
         "actual_price": 131.35,
         "monthly_accuracy_pct": 94.56,
         "target_progress_pct": 57.4
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 124.63,
+        "actual_price": 131.35,
+        "monthly_accuracy_pct": 94.61,
+        "target_progress_pct": 57.4
       }
     ]
   },
@@ -57867,6 +58787,14 @@
         "expected_price": 199.44,
         "actual_price": 147.92,
         "monthly_accuracy_pct": 74.17,
+        "target_progress_pct": -166.99
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 199.51,
+        "actual_price": 147.92,
+        "monthly_accuracy_pct": 74.14,
         "target_progress_pct": -166.99
       }
     ]
@@ -58368,6 +59296,14 @@
         "actual_price": 324.91,
         "monthly_accuracy_pct": 95.57,
         "target_progress_pct": 2.99
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 340.19,
+        "actual_price": 324.91,
+        "monthly_accuracy_pct": 95.51,
+        "target_progress_pct": 2.99
       }
     ]
   },
@@ -58867,6 +59803,14 @@
         "expected_price": 15.12,
         "actual_price": 14.64,
         "monthly_accuracy_pct": 96.83,
+        "target_progress_pct": 9.02
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 15.13,
+        "actual_price": 14.64,
+        "monthly_accuracy_pct": 96.77,
         "target_progress_pct": 9.02
       }
     ]
@@ -59368,6 +60312,14 @@
         "actual_price": 134.15,
         "monthly_accuracy_pct": 93.37,
         "target_progress_pct": -17.81
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 143.74,
+        "actual_price": 134.15,
+        "monthly_accuracy_pct": 93.33,
+        "target_progress_pct": -17.81
       }
     ]
   },
@@ -59867,6 +60819,14 @@
         "expected_price": 259.1,
         "actual_price": 274.67,
         "monthly_accuracy_pct": 93.99,
+        "target_progress_pct": 33.23
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 259.39,
+        "actual_price": 274.67,
+        "monthly_accuracy_pct": 94.11,
         "target_progress_pct": 33.23
       }
     ]
@@ -60368,6 +61328,14 @@
         "actual_price": 120.24,
         "monthly_accuracy_pct": 85.24,
         "target_progress_pct": -36.95
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 141.15,
+        "actual_price": 120.24,
+        "monthly_accuracy_pct": 85.19,
+        "target_progress_pct": -36.95
       }
     ]
   },
@@ -60867,6 +61835,14 @@
         "expected_price": 967.94,
         "actual_price": 581.69,
         "monthly_accuracy_pct": 60.1,
+        "target_progress_pct": -43.07
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 969.4,
+        "actual_price": 581.69,
+        "monthly_accuracy_pct": 60.01,
         "target_progress_pct": -43.07
       }
     ]
@@ -61368,6 +62344,14 @@
         "actual_price": 249.7,
         "monthly_accuracy_pct": 82.12,
         "target_progress_pct": 48.29
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 212.14,
+        "actual_price": 249.7,
+        "monthly_accuracy_pct": 82.29,
+        "target_progress_pct": 48.29
       }
     ]
   },
@@ -61867,6 +62851,14 @@
         "expected_price": 79.18,
         "actual_price": 79.56,
         "monthly_accuracy_pct": 99.52,
+        "target_progress_pct": 25.23
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 79.22,
+        "actual_price": 79.56,
+        "monthly_accuracy_pct": 99.57,
         "target_progress_pct": 25.23
       }
     ]
@@ -62368,6 +63360,14 @@
         "actual_price": 83.67,
         "monthly_accuracy_pct": 98.02,
         "target_progress_pct": 34.64
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 82.08,
+        "actual_price": 83.67,
+        "monthly_accuracy_pct": 98.07,
+        "target_progress_pct": 34.64
       }
     ]
   },
@@ -62867,6 +63867,14 @@
         "expected_price": 70.03,
         "actual_price": 64.7,
         "monthly_accuracy_pct": 92.38,
+        "target_progress_pct": 6.06
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 70.13,
+        "actual_price": 64.7,
+        "monthly_accuracy_pct": 92.26,
         "target_progress_pct": 6.06
       }
     ]
@@ -63368,6 +64376,14 @@
         "actual_price": 185.0,
         "monthly_accuracy_pct": 89.19,
         "target_progress_pct": -1.35
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 207.67,
+        "actual_price": 185.0,
+        "monthly_accuracy_pct": 89.08,
+        "target_progress_pct": -1.35
       }
     ]
   },
@@ -63859,6 +64875,14 @@
         "expected_price": 285.96,
         "actual_price": 260.73,
         "monthly_accuracy_pct": 91.18,
+        "target_progress_pct": -8.28
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 286.17,
+        "actual_price": 260.73,
+        "monthly_accuracy_pct": 91.11,
         "target_progress_pct": -8.28
       }
     ]
@@ -64360,6 +65384,14 @@
         "actual_price": 137.51,
         "monthly_accuracy_pct": 96.94,
         "target_progress_pct": 9.32
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 141.94,
+        "actual_price": 137.51,
+        "monthly_accuracy_pct": 96.88,
+        "target_progress_pct": 9.32
       }
     ]
   },
@@ -64859,6 +65891,14 @@
         "expected_price": 106.9,
         "actual_price": 119.13,
         "monthly_accuracy_pct": 88.56,
+        "target_progress_pct": 81.0
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 106.95,
+        "actual_price": 119.13,
+        "monthly_accuracy_pct": 88.61,
         "target_progress_pct": 81.0
       }
     ]
@@ -65360,6 +66400,14 @@
         "actual_price": 103.14,
         "monthly_accuracy_pct": 97.33,
         "target_progress_pct": 10.32
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 106.04,
+        "actual_price": 103.14,
+        "monthly_accuracy_pct": 97.27,
+        "target_progress_pct": 10.32
       }
     ]
   },
@@ -65859,6 +66907,14 @@
         "expected_price": 57.02,
         "actual_price": 51.39,
         "monthly_accuracy_pct": 90.12,
+        "target_progress_pct": -46.04
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 57.05,
+        "actual_price": 51.39,
+        "monthly_accuracy_pct": 90.09,
         "target_progress_pct": -46.04
       }
     ]
@@ -66360,6 +67416,14 @@
         "actual_price": 27.77,
         "monthly_accuracy_pct": 78.53,
         "target_progress_pct": -79.76
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 35.38,
+        "actual_price": 27.77,
+        "monthly_accuracy_pct": 78.48,
+        "target_progress_pct": -79.76
       }
     ]
   },
@@ -66859,6 +67923,14 @@
         "expected_price": 290.57,
         "actual_price": 315.21,
         "monthly_accuracy_pct": 91.52,
+        "target_progress_pct": 64.19
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 290.72,
+        "actual_price": 315.21,
+        "monthly_accuracy_pct": 91.58,
         "target_progress_pct": 64.19
       }
     ]
@@ -67360,6 +68432,14 @@
         "actual_price": 117.36,
         "monthly_accuracy_pct": 88.82,
         "target_progress_pct": -38.82
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 132.2,
+        "actual_price": 117.36,
+        "monthly_accuracy_pct": 88.78,
+        "target_progress_pct": -38.82
       }
     ]
   },
@@ -67859,6 +68939,14 @@
         "expected_price": 399.89,
         "actual_price": 356.86,
         "monthly_accuracy_pct": 89.24,
+        "target_progress_pct": -9.99
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 400.24,
+        "actual_price": 356.86,
+        "monthly_accuracy_pct": 89.16,
         "target_progress_pct": -9.99
       }
     ]
@@ -68360,6 +69448,14 @@
         "actual_price": 63.26,
         "monthly_accuracy_pct": 89.49,
         "target_progress_pct": -32.77
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 70.73,
+        "actual_price": 63.26,
+        "monthly_accuracy_pct": 89.44,
+        "target_progress_pct": -32.77
       }
     ]
   },
@@ -68859,6 +69955,14 @@
         "expected_price": 199.93,
         "actual_price": 211.75,
         "monthly_accuracy_pct": 94.09,
+        "target_progress_pct": 60.17
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 200.01,
+        "actual_price": 211.75,
+        "monthly_accuracy_pct": 94.13,
         "target_progress_pct": 60.17
       }
     ]
@@ -69360,6 +70464,14 @@
         "actual_price": 36.07,
         "monthly_accuracy_pct": 89.15,
         "target_progress_pct": -24.71
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 40.49,
+        "actual_price": 36.07,
+        "monthly_accuracy_pct": 89.09,
+        "target_progress_pct": -24.71
       }
     ]
   },
@@ -69859,6 +70971,14 @@
         "expected_price": 115.28,
         "actual_price": 104.54,
         "monthly_accuracy_pct": 90.69,
+        "target_progress_pct": -20.96
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 115.34,
+        "actual_price": 104.54,
+        "monthly_accuracy_pct": 90.63,
         "target_progress_pct": -20.96
       }
     ]
@@ -70360,6 +71480,14 @@
         "actual_price": 37.07,
         "monthly_accuracy_pct": 98.5,
         "target_progress_pct": 12.39
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 37.65,
+        "actual_price": 37.07,
+        "monthly_accuracy_pct": 98.46,
+        "target_progress_pct": 12.39
       }
     ]
   },
@@ -70859,6 +71987,14 @@
         "expected_price": 42.04,
         "actual_price": 47.13,
         "monthly_accuracy_pct": 87.89,
+        "target_progress_pct": 67.11
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 42.07,
+        "actual_price": 47.13,
+        "monthly_accuracy_pct": 87.96,
         "target_progress_pct": 67.11
       }
     ]
@@ -71360,6 +72496,14 @@
         "actual_price": 117.4,
         "monthly_accuracy_pct": 88.4,
         "target_progress_pct": -54.79
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 132.86,
+        "actual_price": 117.4,
+        "monthly_accuracy_pct": 88.36,
+        "target_progress_pct": -54.79
       }
     ]
   },
@@ -71859,6 +73003,14 @@
         "expected_price": 144.25,
         "actual_price": 160.64,
         "monthly_accuracy_pct": 88.64,
+        "target_progress_pct": 96.22
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 144.31,
+        "actual_price": 160.64,
+        "monthly_accuracy_pct": 88.68,
         "target_progress_pct": 96.22
       }
     ]
@@ -72360,6 +73512,14 @@
         "actual_price": 374.17,
         "monthly_accuracy_pct": 99.46,
         "target_progress_pct": 26.01
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 372.33,
+        "actual_price": 374.17,
+        "monthly_accuracy_pct": 99.5,
+        "target_progress_pct": 26.01
       }
     ]
   },
@@ -72859,6 +74019,14 @@
         "expected_price": 282.01,
         "actual_price": 294.63,
         "monthly_accuracy_pct": 95.53,
+        "target_progress_pct": 31.64
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 282.3,
+        "actual_price": 294.63,
+        "monthly_accuracy_pct": 95.63,
         "target_progress_pct": 31.64
       }
     ]
@@ -73360,6 +74528,14 @@
         "actual_price": 402.18,
         "monthly_accuracy_pct": 95.86,
         "target_progress_pct": 43.16
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 386.39,
+        "actual_price": 402.18,
+        "monthly_accuracy_pct": 95.91,
+        "target_progress_pct": 43.16
       }
     ]
   },
@@ -73851,6 +75027,14 @@
         "expected_price": 69.22,
         "actual_price": 67.13,
         "monthly_accuracy_pct": 96.97,
+        "target_progress_pct": 9.76
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 69.27,
+        "actual_price": 67.13,
+        "monthly_accuracy_pct": 96.91,
         "target_progress_pct": 9.76
       }
     ]
@@ -74352,6 +75536,14 @@
         "actual_price": 373.87,
         "monthly_accuracy_pct": 95.28,
         "target_progress_pct": 46.42
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 357.19,
+        "actual_price": 373.87,
+        "monthly_accuracy_pct": 95.33,
+        "target_progress_pct": 46.42
       }
     ]
   },
@@ -74852,6 +76044,14 @@
         "actual_price": 214.38,
         "monthly_accuracy_pct": 83.45,
         "target_progress_pct": -61.26
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 257.01,
+        "actual_price": 214.38,
+        "monthly_accuracy_pct": 83.41,
+        "target_progress_pct": -61.26
       }
     ]
   },
@@ -75343,6 +76543,14 @@
         "expected_price": 109.48,
         "actual_price": 98.15,
         "monthly_accuracy_pct": 89.65,
+        "target_progress_pct": -8.11
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 109.57,
+        "actual_price": 98.15,
+        "monthly_accuracy_pct": 89.57,
         "target_progress_pct": -8.11
       }
     ]
@@ -75844,6 +77052,14 @@
         "actual_price": 25.4,
         "monthly_accuracy_pct": 95.68,
         "target_progress_pct": 54.55
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 24.36,
+        "actual_price": 25.4,
+        "monthly_accuracy_pct": 95.71,
+        "target_progress_pct": 54.55
       }
     ]
   },
@@ -76343,6 +77559,14 @@
         "expected_price": 644.83,
         "actual_price": 683.78,
         "monthly_accuracy_pct": 93.96,
+        "target_progress_pct": 46.61
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 645.24,
+        "actual_price": 683.78,
+        "monthly_accuracy_pct": 94.03,
         "target_progress_pct": 46.61
       }
     ]
@@ -76844,6 +78068,14 @@
         "actual_price": 228.37,
         "monthly_accuracy_pct": 99.7,
         "target_progress_pct": 20.64
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 229.17,
+        "actual_price": 228.37,
+        "monthly_accuracy_pct": 99.65,
+        "target_progress_pct": 20.64
       }
     ]
   },
@@ -77343,6 +78575,14 @@
         "expected_price": 96.45,
         "actual_price": 93.53,
         "monthly_accuracy_pct": 96.98,
+        "target_progress_pct": 11.88
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 96.53,
+        "actual_price": 93.53,
+        "monthly_accuracy_pct": 96.9,
         "target_progress_pct": 11.88
       }
     ]
@@ -77844,6 +79084,14 @@
         "actual_price": 31.57,
         "monthly_accuracy_pct": 81.22,
         "target_progress_pct": -67.32
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 38.89,
+        "actual_price": 31.57,
+        "monthly_accuracy_pct": 81.17,
+        "target_progress_pct": -67.32
       }
     ]
   },
@@ -78335,6 +79583,14 @@
         "expected_price": 71.19,
         "actual_price": 82.72,
         "monthly_accuracy_pct": 83.8,
+        "target_progress_pct": 134.3
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 71.22,
+        "actual_price": 82.72,
+        "monthly_accuracy_pct": 83.85,
         "target_progress_pct": 134.3
       }
     ]
@@ -78836,6 +80092,14 @@
         "actual_price": 418.0,
         "monthly_accuracy_pct": 93.91,
         "target_progress_pct": 37.6
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 394.38,
+        "actual_price": 418.0,
+        "monthly_accuracy_pct": 94.01,
+        "target_progress_pct": 37.6
       }
     ]
   },
@@ -79335,6 +80599,14 @@
         "expected_price": 21.44,
         "actual_price": 20.55,
         "monthly_accuracy_pct": 95.84,
+        "target_progress_pct": -2.83
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 21.45,
+        "actual_price": 20.55,
+        "monthly_accuracy_pct": 95.8,
         "target_progress_pct": -2.83
       }
     ]
@@ -79836,6 +81108,14 @@
         "actual_price": 92.27,
         "monthly_accuracy_pct": 92.47,
         "target_progress_pct": 67.72
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 85.85,
+        "actual_price": 92.27,
+        "monthly_accuracy_pct": 92.52,
+        "target_progress_pct": 67.72
       }
     ]
   },
@@ -80335,6 +81615,14 @@
         "expected_price": 787.57,
         "actual_price": 691.78,
         "monthly_accuracy_pct": 87.84,
+        "target_progress_pct": -41.45
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 787.96,
+        "actual_price": 691.78,
+        "monthly_accuracy_pct": 87.79,
         "target_progress_pct": -41.45
       }
     ]
@@ -80836,6 +82124,14 @@
         "actual_price": 147.75,
         "monthly_accuracy_pct": 94.16,
         "target_progress_pct": 0.26
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 157.02,
+        "actual_price": 147.75,
+        "monthly_accuracy_pct": 94.1,
+        "target_progress_pct": 0.26
       }
     ]
   },
@@ -81336,6 +82632,14 @@
         "actual_price": 333.1,
         "monthly_accuracy_pct": 79.61,
         "target_progress_pct": 131.35
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 276.82,
+        "actual_price": 333.1,
+        "monthly_accuracy_pct": 79.67,
+        "target_progress_pct": 131.35
       }
     ]
   },
@@ -81827,6 +83131,14 @@
         "expected_price": 162.99,
         "actual_price": 192.74,
         "monthly_accuracy_pct": 81.74,
+        "target_progress_pct": 136.27
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 163.06,
+        "actual_price": 192.74,
+        "monthly_accuracy_pct": 81.79,
         "target_progress_pct": 136.27
       }
     ]
@@ -82328,6 +83640,14 @@
         "actual_price": 215.12,
         "monthly_accuracy_pct": 89.41,
         "target_progress_pct": 68.03
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 194.63,
+        "actual_price": 215.12,
+        "monthly_accuracy_pct": 89.47,
+        "target_progress_pct": 68.03
       }
     ]
   },
@@ -82827,6 +84147,14 @@
         "expected_price": 414.83,
         "actual_price": 375.78,
         "monthly_accuracy_pct": 90.59,
+        "target_progress_pct": -10.84
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 415.13,
+        "actual_price": 375.78,
+        "monthly_accuracy_pct": 90.52,
         "target_progress_pct": -10.84
       }
     ]
@@ -83328,6 +84656,14 @@
         "actual_price": 104.43,
         "monthly_accuracy_pct": 90.72,
         "target_progress_pct": 58.01
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 95.63,
+        "actual_price": 104.43,
+        "monthly_accuracy_pct": 90.8,
+        "target_progress_pct": 58.01
       }
     ]
   },
@@ -83827,6 +85163,14 @@
         "expected_price": 219.53,
         "actual_price": 212.33,
         "monthly_accuracy_pct": 96.72,
+        "target_progress_pct": 7.48
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 219.66,
+        "actual_price": 212.33,
+        "monthly_accuracy_pct": 96.66,
         "target_progress_pct": 7.48
       }
     ]
@@ -84328,6 +85672,14 @@
         "actual_price": 387.47,
         "monthly_accuracy_pct": 90.87,
         "target_progress_pct": -23.46
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 426.61,
+        "actual_price": 387.47,
+        "monthly_accuracy_pct": 90.82,
+        "target_progress_pct": -23.46
       }
     ]
   },
@@ -84827,6 +86179,14 @@
         "expected_price": 459.89,
         "actual_price": 477.52,
         "monthly_accuracy_pct": 96.17,
+        "target_progress_pct": 38.99
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 460.16,
+        "actual_price": 477.52,
+        "monthly_accuracy_pct": 96.23,
         "target_progress_pct": 38.99
       }
     ]
@@ -85328,6 +86688,14 @@
         "actual_price": 262.9,
         "monthly_accuracy_pct": 94.08,
         "target_progress_pct": 2.12
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 279.66,
+        "actual_price": 262.9,
+        "monthly_accuracy_pct": 94.01,
+        "target_progress_pct": 2.12
       }
     ]
   },
@@ -85827,6 +87195,14 @@
         "expected_price": 33.86,
         "actual_price": 34.99,
         "monthly_accuracy_pct": 96.66,
+        "target_progress_pct": 42.33
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 33.87,
+        "actual_price": 34.99,
+        "monthly_accuracy_pct": 96.71,
         "target_progress_pct": 42.33
       }
     ]
@@ -86328,6 +87704,14 @@
         "actual_price": 142.75,
         "monthly_accuracy_pct": 89.32,
         "target_progress_pct": -17.21
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 159.93,
+        "actual_price": 142.75,
+        "monthly_accuracy_pct": 89.26,
+        "target_progress_pct": -17.21
       }
     ]
   },
@@ -86828,6 +88212,14 @@
         "actual_price": 64.91,
         "monthly_accuracy_pct": 86.31,
         "target_progress_pct": -5.12
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 75.31,
+        "actual_price": 64.91,
+        "monthly_accuracy_pct": 86.19,
+        "target_progress_pct": -5.12
       }
     ]
   },
@@ -87319,6 +88711,14 @@
         "expected_price": 74.12,
         "actual_price": 59.99,
         "monthly_accuracy_pct": 80.94,
+        "target_progress_pct": -71.36
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 74.16,
+        "actual_price": 59.99,
+        "monthly_accuracy_pct": 80.89,
         "target_progress_pct": -71.36
       }
     ]
@@ -87820,6 +89220,14 @@
         "actual_price": 95.59,
         "monthly_accuracy_pct": 98.28,
         "target_progress_pct": 14.19
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 97.31,
+        "actual_price": 95.59,
+        "monthly_accuracy_pct": 98.23,
+        "target_progress_pct": 14.19
       }
     ]
   },
@@ -88319,6 +89727,14 @@
         "expected_price": 97.4,
         "actual_price": 96.44,
         "monthly_accuracy_pct": 99.01,
+        "target_progress_pct": 15.67
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 97.44,
+        "actual_price": 96.44,
+        "monthly_accuracy_pct": 98.98,
         "target_progress_pct": 15.67
       }
     ]
@@ -88820,6 +90236,14 @@
         "actual_price": 124.28,
         "monthly_accuracy_pct": 87.99,
         "target_progress_pct": -27.01
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 141.33,
+        "actual_price": 124.28,
+        "monthly_accuracy_pct": 87.94,
+        "target_progress_pct": -27.01
       }
     ]
   },
@@ -89319,6 +90743,14 @@
         "expected_price": 174.72,
         "actual_price": 190.97,
         "monthly_accuracy_pct": 90.7,
+        "target_progress_pct": 81.73
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 174.79,
+        "actual_price": 190.97,
+        "monthly_accuracy_pct": 90.75,
         "target_progress_pct": 81.73
       }
     ]
@@ -89820,6 +91252,14 @@
         "actual_price": 636.45,
         "monthly_accuracy_pct": 92.59,
         "target_progress_pct": 55.91
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 592.89,
+        "actual_price": 636.45,
+        "monthly_accuracy_pct": 92.65,
+        "target_progress_pct": 55.91
       }
     ]
   },
@@ -90311,6 +91751,14 @@
         "expected_price": 47.65,
         "actual_price": 42.15,
         "monthly_accuracy_pct": 88.46,
+        "target_progress_pct": -45.21
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 47.67,
+        "actual_price": 42.15,
+        "monthly_accuracy_pct": 88.42,
         "target_progress_pct": -45.21
       }
     ]
@@ -90812,6 +92260,14 @@
         "actual_price": 150.57,
         "monthly_accuracy_pct": 62.3,
         "target_progress_pct": -155.38
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 241.8,
+        "actual_price": 150.57,
+        "monthly_accuracy_pct": 62.27,
+        "target_progress_pct": -155.38
       }
     ]
   },
@@ -91311,6 +92767,14 @@
         "expected_price": 66.31,
         "actual_price": 56.94,
         "monthly_accuracy_pct": 85.87,
+        "target_progress_pct": -48.42
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 66.34,
+        "actual_price": 56.94,
+        "monthly_accuracy_pct": 85.83,
         "target_progress_pct": -48.42
       }
     ]
@@ -91812,6 +93276,14 @@
         "actual_price": 62.68,
         "monthly_accuracy_pct": 81.02,
         "target_progress_pct": 204.36
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 52.7,
+        "actual_price": 62.68,
+        "monthly_accuracy_pct": 81.06,
+        "target_progress_pct": 204.36
       }
     ]
   },
@@ -92311,6 +93783,14 @@
         "expected_price": 57.47,
         "actual_price": 49.77,
         "monthly_accuracy_pct": 86.61,
+        "target_progress_pct": -43.37
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 57.5,
+        "actual_price": 49.77,
+        "monthly_accuracy_pct": 86.56,
         "target_progress_pct": -43.37
       }
     ]
@@ -92812,6 +94292,14 @@
         "actual_price": 334.96,
         "monthly_accuracy_pct": 92.53,
         "target_progress_pct": 77.2
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 311.78,
+        "actual_price": 334.96,
+        "monthly_accuracy_pct": 92.57,
+        "target_progress_pct": 77.2
       }
     ]
   },
@@ -93303,6 +94791,14 @@
         "expected_price": 302.93,
         "actual_price": 205.54,
         "monthly_accuracy_pct": 67.85,
+        "target_progress_pct": -70.23
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 303.2,
+        "actual_price": 205.54,
+        "monthly_accuracy_pct": 67.79,
         "target_progress_pct": -70.23
       }
     ]
@@ -93804,6 +95300,14 @@
         "actual_price": 301.96,
         "monthly_accuracy_pct": 99.67,
         "target_progress_pct": 24.32
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 301.11,
+        "actual_price": 301.96,
+        "monthly_accuracy_pct": 99.72,
+        "target_progress_pct": 24.32
       }
     ]
   },
@@ -94303,6 +95807,14 @@
         "expected_price": 157.66,
         "actual_price": 171.8,
         "monthly_accuracy_pct": 91.03,
+        "target_progress_pct": 69.38
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 157.73,
+        "actual_price": 171.8,
+        "monthly_accuracy_pct": 91.08,
         "target_progress_pct": 69.38
       }
     ]
@@ -94804,6 +96316,14 @@
         "actual_price": 185.55,
         "monthly_accuracy_pct": 96.78,
         "target_progress_pct": 50.87
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 179.82,
+        "actual_price": 185.55,
+        "monthly_accuracy_pct": 96.81,
+        "target_progress_pct": 50.87
       }
     ]
   },
@@ -95303,6 +96823,14 @@
         "expected_price": 65.54,
         "actual_price": 47.49,
         "monthly_accuracy_pct": 72.46,
+        "target_progress_pct": -117.48
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 65.58,
+        "actual_price": 47.49,
+        "monthly_accuracy_pct": 72.42,
         "target_progress_pct": -117.48
       }
     ]
@@ -95804,6 +97332,14 @@
         "actual_price": 132.13,
         "monthly_accuracy_pct": 83.1,
         "target_progress_pct": -28.01
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 159.15,
+        "actual_price": 132.13,
+        "monthly_accuracy_pct": 83.02,
+        "target_progress_pct": -28.01
       }
     ]
   },
@@ -96303,6 +97839,14 @@
         "expected_price": 116.2,
         "actual_price": 124.41,
         "monthly_accuracy_pct": 92.93,
+        "target_progress_pct": 73.24
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 116.24,
+        "actual_price": 124.41,
+        "monthly_accuracy_pct": 92.97,
         "target_progress_pct": 73.24
       }
     ]
@@ -96804,6 +98348,14 @@
         "actual_price": 117.62,
         "monthly_accuracy_pct": 81.56,
         "target_progress_pct": -68.32
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 144.3,
+        "actual_price": 117.62,
+        "monthly_accuracy_pct": 81.51,
+        "target_progress_pct": -68.32
       }
     ]
   },
@@ -97303,6 +98855,14 @@
         "expected_price": 523.88,
         "actual_price": 574.46,
         "monthly_accuracy_pct": 90.34,
+        "target_progress_pct": 86.33
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 524.09,
+        "actual_price": 574.46,
+        "monthly_accuracy_pct": 90.39,
         "target_progress_pct": 86.33
       }
     ]
@@ -97804,6 +99364,14 @@
         "actual_price": 169.5,
         "monthly_accuracy_pct": 92.93,
         "target_progress_pct": 68.3
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 158.38,
+        "actual_price": 169.5,
+        "monthly_accuracy_pct": 92.98,
+        "target_progress_pct": 68.3
       }
     ]
   },
@@ -98296,6 +99864,14 @@
         "actual_price": 68.0,
         "monthly_accuracy_pct": 84.7,
         "target_progress_pct": 122.08
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 59.0,
+        "actual_price": 68.0,
+        "monthly_accuracy_pct": 84.75,
+        "target_progress_pct": 122.08
       }
     ]
   },
@@ -98787,6 +100363,14 @@
         "expected_price": 99.74,
         "actual_price": 119.74,
         "monthly_accuracy_pct": 79.95,
+        "target_progress_pct": 153.64
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 99.78,
+        "actual_price": 119.74,
+        "monthly_accuracy_pct": 80.0,
         "target_progress_pct": 153.64
       }
     ]
@@ -99288,6 +100872,14 @@
         "actual_price": 242.12,
         "monthly_accuracy_pct": 93.37,
         "target_progress_pct": 64.39
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 227.15,
+        "actual_price": 242.12,
+        "monthly_accuracy_pct": 93.41,
+        "target_progress_pct": 64.39
       }
     ]
   },
@@ -99787,6 +101379,14 @@
         "expected_price": 17.69,
         "actual_price": 14.34,
         "monthly_accuracy_pct": 81.06,
+        "target_progress_pct": -91.19
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 17.7,
+        "actual_price": 14.34,
+        "monthly_accuracy_pct": 81.02,
         "target_progress_pct": -91.19
       }
     ]
@@ -100288,6 +101888,14 @@
         "actual_price": 82.08,
         "monthly_accuracy_pct": 93.43,
         "target_progress_pct": -2.98
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 87.91,
+        "actual_price": 82.08,
+        "monthly_accuracy_pct": 93.37,
+        "target_progress_pct": -2.98
       }
     ]
   },
@@ -100787,6 +102395,14 @@
         "expected_price": 208.6,
         "actual_price": 205.49,
         "monthly_accuracy_pct": 98.51,
+        "target_progress_pct": 13.48
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 208.69,
+        "actual_price": 205.49,
+        "monthly_accuracy_pct": 98.47,
         "target_progress_pct": 13.48
       }
     ]
@@ -101288,6 +102904,14 @@
         "actual_price": 109.36,
         "monthly_accuracy_pct": 92.97,
         "target_progress_pct": 54.84
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 102.23,
+        "actual_price": 109.36,
+        "monthly_accuracy_pct": 93.03,
+        "target_progress_pct": 54.84
       }
     ]
   },
@@ -101788,6 +103412,14 @@
         "actual_price": 25.99,
         "monthly_accuracy_pct": 95.59,
         "target_progress_pct": 2.58
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 27.2,
+        "actual_price": 25.99,
+        "monthly_accuracy_pct": 95.54,
+        "target_progress_pct": 2.58
       }
     ]
   },
@@ -102279,6 +103911,14 @@
         "expected_price": 224.39,
         "actual_price": 174.53,
         "monthly_accuracy_pct": 77.78,
+        "target_progress_pct": -63.64
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 224.54,
+        "actual_price": 174.53,
+        "monthly_accuracy_pct": 77.73,
         "target_progress_pct": -63.64
       }
     ]
@@ -102780,6 +104420,14 @@
         "actual_price": 92.97,
         "monthly_accuracy_pct": 95.77,
         "target_progress_pct": -9.35
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 97.11,
+        "actual_price": 92.97,
+        "monthly_accuracy_pct": 95.73,
+        "target_progress_pct": -9.35
       }
     ]
   },
@@ -103279,6 +104927,14 @@
         "expected_price": 515.33,
         "actual_price": 344.08,
         "monthly_accuracy_pct": 66.77,
+        "target_progress_pct": -35.2
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 516.07,
+        "actual_price": 344.08,
+        "monthly_accuracy_pct": 66.67,
         "target_progress_pct": -35.2
       }
     ]
@@ -103780,6 +105436,14 @@
         "actual_price": 81.94,
         "monthly_accuracy_pct": 98.2,
         "target_progress_pct": 25.37
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 80.57,
+        "actual_price": 81.94,
+        "monthly_accuracy_pct": 98.3,
+        "target_progress_pct": 25.37
       }
     ]
   },
@@ -104271,6 +105935,14 @@
         "expected_price": 47.12,
         "actual_price": 44.69,
         "monthly_accuracy_pct": 94.85,
+        "target_progress_pct": -5.2
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 47.14,
+        "actual_price": 44.69,
+        "monthly_accuracy_pct": 94.8,
         "target_progress_pct": -5.2
       }
     ]
@@ -104772,6 +106444,14 @@
         "actual_price": 36.86,
         "monthly_accuracy_pct": 97.24,
         "target_progress_pct": 10.63
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 37.93,
+        "actual_price": 36.86,
+        "monthly_accuracy_pct": 97.18,
+        "target_progress_pct": 10.63
       }
     ]
   },
@@ -105272,6 +106952,14 @@
         "actual_price": 433.52,
         "monthly_accuracy_pct": 92.69,
         "target_progress_pct": -16.09
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 467.97,
+        "actual_price": 433.52,
+        "monthly_accuracy_pct": 92.64,
+        "target_progress_pct": -16.09
       }
     ]
   },
@@ -105763,6 +107451,14 @@
         "expected_price": 62.03,
         "actual_price": 60.14,
         "monthly_accuracy_pct": 96.95,
+        "target_progress_pct": 10.29
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 62.07,
+        "actual_price": 60.14,
+        "monthly_accuracy_pct": 96.89,
         "target_progress_pct": 10.29
       }
     ]
@@ -106264,6 +107960,14 @@
         "actual_price": 134.02,
         "monthly_accuracy_pct": 96.16,
         "target_progress_pct": 2.91
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 139.44,
+        "actual_price": 134.02,
+        "monthly_accuracy_pct": 96.11,
+        "target_progress_pct": 2.91
       }
     ]
   },
@@ -106764,6 +108468,14 @@
         "actual_price": 112.38,
         "monthly_accuracy_pct": 93.05,
         "target_progress_pct": -28.97
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 120.82,
+        "actual_price": 112.38,
+        "monthly_accuracy_pct": 93.02,
+        "target_progress_pct": -28.97
       }
     ]
   },
@@ -107255,6 +108967,14 @@
         "expected_price": 357.78,
         "actual_price": 287.74,
         "monthly_accuracy_pct": 80.42,
+        "target_progress_pct": -45.32
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 358.05,
+        "actual_price": 287.74,
+        "monthly_accuracy_pct": 80.36,
         "target_progress_pct": -45.32
       }
     ]
@@ -107756,6 +109476,14 @@
         "actual_price": 24.91,
         "monthly_accuracy_pct": 90.04,
         "target_progress_pct": -29.87
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 27.68,
+        "actual_price": 24.91,
+        "monthly_accuracy_pct": 90.0,
+        "target_progress_pct": -29.87
       }
     ]
   },
@@ -108255,6 +109983,14 @@
         "expected_price": 94.31,
         "actual_price": 71.54,
         "monthly_accuracy_pct": 75.86,
+        "target_progress_pct": -54.14
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 94.39,
+        "actual_price": 71.54,
+        "monthly_accuracy_pct": 75.79,
         "target_progress_pct": -54.14
       }
     ]
@@ -108756,6 +110492,14 @@
         "actual_price": 29.36,
         "monthly_accuracy_pct": 84.37,
         "target_progress_pct": -47.08
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 34.82,
+        "actual_price": 29.36,
+        "monthly_accuracy_pct": 84.33,
+        "target_progress_pct": -47.08
       }
     ]
   },
@@ -109255,6 +110999,14 @@
         "expected_price": 3111.05,
         "actual_price": 3156.61,
         "monthly_accuracy_pct": 98.54,
+        "target_progress_pct": 30.18
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 3112.55,
+        "actual_price": 3156.61,
+        "monthly_accuracy_pct": 98.58,
         "target_progress_pct": 30.18
       }
     ]
@@ -109756,6 +111508,14 @@
         "actual_price": 132.58,
         "monthly_accuracy_pct": 98.25,
         "target_progress_pct": 34.82
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 130.35,
+        "actual_price": 132.58,
+        "monthly_accuracy_pct": 98.29,
+        "target_progress_pct": 34.82
       }
     ]
   },
@@ -110255,6 +112015,14 @@
         "expected_price": 176.55,
         "actual_price": 175.7,
         "monthly_accuracy_pct": 99.52,
+        "target_progress_pct": 19.57
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 176.63,
+        "actual_price": 175.7,
+        "monthly_accuracy_pct": 99.47,
         "target_progress_pct": 19.57
       }
     ]
@@ -110756,6 +112524,14 @@
         "actual_price": 357.72,
         "monthly_accuracy_pct": 90.19,
         "target_progress_pct": -41.74
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 396.79,
+        "actual_price": 357.72,
+        "monthly_accuracy_pct": 90.15,
+        "target_progress_pct": -41.74
       }
     ]
   },
@@ -111255,6 +113031,14 @@
         "expected_price": 148.24,
         "actual_price": 147.1,
         "monthly_accuracy_pct": 99.23,
+        "target_progress_pct": 17.75
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 148.31,
+        "actual_price": 147.1,
+        "monthly_accuracy_pct": 99.19,
         "target_progress_pct": 17.75
       }
     ]
@@ -111756,6 +113540,14 @@
         "actual_price": 92.63,
         "monthly_accuracy_pct": 74.9,
         "target_progress_pct": -117.0
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 123.73,
+        "actual_price": 92.63,
+        "monthly_accuracy_pct": 74.86,
+        "target_progress_pct": -117.0
       }
     ]
   },
@@ -112256,6 +114048,14 @@
         "actual_price": 391.9,
         "monthly_accuracy_pct": 94.2,
         "target_progress_pct": 1.2
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 416.32,
+        "actual_price": 391.9,
+        "monthly_accuracy_pct": 94.13,
+        "target_progress_pct": 1.2
       }
     ]
   },
@@ -112747,6 +114547,14 @@
         "expected_price": 208.85,
         "actual_price": 201.15,
         "monthly_accuracy_pct": 96.31,
+        "target_progress_pct": 10.29
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 209.03,
+        "actual_price": 201.15,
+        "monthly_accuracy_pct": 96.23,
         "target_progress_pct": 10.29
       }
     ]
@@ -113248,6 +115056,14 @@
         "actual_price": 238.72,
         "monthly_accuracy_pct": 97.53,
         "target_progress_pct": 36.24
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 233.07,
+        "actual_price": 238.72,
+        "monthly_accuracy_pct": 97.58,
+        "target_progress_pct": 36.24
       }
     ]
   },
@@ -113747,6 +115563,14 @@
         "expected_price": 127.67,
         "actual_price": 119.37,
         "monthly_accuracy_pct": 93.5,
+        "target_progress_pct": -10.38
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 127.74,
+        "actual_price": 119.37,
+        "monthly_accuracy_pct": 93.45,
         "target_progress_pct": -10.38
       }
     ]
@@ -114248,6 +116072,14 @@
         "actual_price": 173.21,
         "monthly_accuracy_pct": 98.98,
         "target_progress_pct": 16.88
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 175.08,
+        "actual_price": 173.21,
+        "monthly_accuracy_pct": 98.93,
+        "target_progress_pct": 16.88
       }
     ]
   },
@@ -114747,6 +116579,14 @@
         "expected_price": 194.72,
         "actual_price": 185.43,
         "monthly_accuracy_pct": 95.23,
+        "target_progress_pct": -1.1
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 194.82,
+        "actual_price": 185.43,
+        "monthly_accuracy_pct": 95.18,
         "target_progress_pct": -1.1
       }
     ]
@@ -115248,6 +117088,14 @@
         "actual_price": 66.45,
         "monthly_accuracy_pct": 98.05,
         "target_progress_pct": 33.66
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 65.21,
+        "actual_price": 66.45,
+        "monthly_accuracy_pct": 98.1,
+        "target_progress_pct": 33.66
       }
     ]
   },
@@ -115747,6 +117595,14 @@
         "expected_price": 90.91,
         "actual_price": 96.15,
         "monthly_accuracy_pct": 94.24,
+        "target_progress_pct": 65.0
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 90.94,
+        "actual_price": 96.15,
+        "monthly_accuracy_pct": 94.27,
         "target_progress_pct": 65.0
       }
     ]
@@ -116248,6 +118104,14 @@
         "actual_price": 35.74,
         "monthly_accuracy_pct": 98.25,
         "target_progress_pct": 11.17
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 36.39,
+        "actual_price": 35.74,
+        "monthly_accuracy_pct": 98.21,
+        "target_progress_pct": 11.17
       }
     ]
   },
@@ -116747,6 +118611,14 @@
         "expected_price": 271.82,
         "actual_price": 269.82,
         "monthly_accuracy_pct": 99.27,
+        "target_progress_pct": 18.84
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 272.0,
+        "actual_price": 269.82,
+        "monthly_accuracy_pct": 99.2,
         "target_progress_pct": 18.84
       }
     ]
@@ -117248,6 +119120,14 @@
         "actual_price": 467.11,
         "monthly_accuracy_pct": 85.87,
         "target_progress_pct": -15.23
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 544.5,
+        "actual_price": 467.11,
+        "monthly_accuracy_pct": 85.79,
+        "target_progress_pct": -15.23
       }
     ]
   },
@@ -117747,6 +119627,14 @@
         "expected_price": 210.34,
         "actual_price": 154.29,
         "monthly_accuracy_pct": 73.35,
+        "target_progress_pct": -24.41
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 210.64,
+        "actual_price": 154.29,
+        "monthly_accuracy_pct": 73.25,
         "target_progress_pct": -24.41
       }
     ]
@@ -118248,6 +120136,14 @@
         "actual_price": 67.75,
         "monthly_accuracy_pct": 87.3,
         "target_progress_pct": 137.13
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 60.13,
+        "actual_price": 67.75,
+        "monthly_accuracy_pct": 87.34,
+        "target_progress_pct": 137.13
       }
     ]
   },
@@ -118747,6 +120643,14 @@
         "expected_price": 331.7,
         "actual_price": 338.59,
         "monthly_accuracy_pct": 97.92,
+        "target_progress_pct": 33.8
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 331.85,
+        "actual_price": 338.59,
+        "monthly_accuracy_pct": 97.97,
         "target_progress_pct": 33.8
       }
     ]
@@ -119248,6 +121152,14 @@
         "actual_price": 179.46,
         "monthly_accuracy_pct": 78.62,
         "target_progress_pct": -103.83
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 228.35,
+        "actual_price": 179.46,
+        "monthly_accuracy_pct": 78.59,
+        "target_progress_pct": -103.83
       }
     ]
   },
@@ -119747,6 +121659,14 @@
         "expected_price": 230.5,
         "actual_price": 308.25,
         "monthly_accuracy_pct": 66.27,
+        "target_progress_pct": 200.92
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 230.61,
+        "actual_price": 308.25,
+        "monthly_accuracy_pct": 66.33,
         "target_progress_pct": 200.92
       }
     ]
@@ -120248,6 +122168,14 @@
         "actual_price": 260.63,
         "monthly_accuracy_pct": 90.83,
         "target_progress_pct": 69.2
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 238.85,
+        "actual_price": 260.63,
+        "monthly_accuracy_pct": 90.88,
+        "target_progress_pct": 69.2
       }
     ]
   },
@@ -120748,6 +122676,14 @@
         "actual_price": 238.08,
         "monthly_accuracy_pct": 87.1,
         "target_progress_pct": 118.37
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 210.96,
+        "actual_price": 238.08,
+        "monthly_accuracy_pct": 87.14,
+        "target_progress_pct": 118.37
       }
     ]
   },
@@ -121247,6 +123183,14 @@
         "expected_price": 23.2,
         "actual_price": 19.47,
         "monthly_accuracy_pct": 83.93,
+        "target_progress_pct": -58.91
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 23.21,
+        "actual_price": 19.47,
+        "monthly_accuracy_pct": 83.89,
         "target_progress_pct": -58.91
       }
     ]
@@ -122152,6 +124096,14 @@
         "actual_price": 291.71,
         "monthly_accuracy_pct": 81.09,
         "target_progress_pct": -47.3
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 360.01,
+        "actual_price": 291.71,
+        "monthly_accuracy_pct": 81.03,
+        "target_progress_pct": -47.3
       }
     ]
   },
@@ -122651,6 +124603,14 @@
         "expected_price": 151.82,
         "actual_price": 147.64,
         "monthly_accuracy_pct": 97.25,
+        "target_progress_pct": 8.67
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 151.9,
+        "actual_price": 147.64,
+        "monthly_accuracy_pct": 97.2,
         "target_progress_pct": 8.67
       }
     ]
@@ -123152,6 +125112,14 @@
         "actual_price": 19.51,
         "monthly_accuracy_pct": 87.96,
         "target_progress_pct": -71.99
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 22.19,
+        "actual_price": 19.51,
+        "monthly_accuracy_pct": 87.93,
+        "target_progress_pct": -71.99
       }
     ]
   },
@@ -123651,6 +125619,14 @@
         "expected_price": 121.69,
         "actual_price": 123.51,
         "monthly_accuracy_pct": 98.5,
+        "target_progress_pct": 31.55
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 121.74,
+        "actual_price": 123.51,
+        "monthly_accuracy_pct": 98.54,
         "target_progress_pct": 31.55
       }
     ]
@@ -124152,6 +126128,14 @@
         "actual_price": 353.24,
         "monthly_accuracy_pct": 99.89,
         "target_progress_pct": 22.33
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 353.06,
+        "actual_price": 353.24,
+        "monthly_accuracy_pct": 99.95,
+        "target_progress_pct": 22.33
       }
     ]
   },
@@ -124651,6 +126635,14 @@
         "expected_price": 52.15,
         "actual_price": 47.43,
         "monthly_accuracy_pct": 90.95,
+        "target_progress_pct": -30.11
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 52.17,
+        "actual_price": 47.43,
+        "monthly_accuracy_pct": 90.91,
         "target_progress_pct": -30.11
       }
     ]
@@ -125152,6 +127144,14 @@
         "actual_price": 126.98,
         "monthly_accuracy_pct": 98.25,
         "target_progress_pct": 11.84
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 129.29,
+        "actual_price": 126.98,
+        "monthly_accuracy_pct": 98.21,
+        "target_progress_pct": 11.84
       }
     ]
   },
@@ -125651,6 +127651,14 @@
         "expected_price": 54.12,
         "actual_price": 46.4,
         "monthly_accuracy_pct": 85.74,
+        "target_progress_pct": -46.92
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 54.15,
+        "actual_price": 46.4,
+        "monthly_accuracy_pct": 85.69,
         "target_progress_pct": -46.92
       }
     ]
@@ -126152,6 +128160,14 @@
         "actual_price": 230.54,
         "monthly_accuracy_pct": 93.65,
         "target_progress_pct": 64.82
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 216.86,
+        "actual_price": 230.54,
+        "monthly_accuracy_pct": 93.69,
+        "target_progress_pct": 64.82
       }
     ]
   },
@@ -126643,6 +128659,14 @@
         "expected_price": 162.19,
         "actual_price": 97.57,
         "monthly_accuracy_pct": 60.16,
+        "target_progress_pct": -161.94
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 162.28,
+        "actual_price": 97.57,
+        "monthly_accuracy_pct": 60.13,
         "target_progress_pct": -161.94
       }
     ]
@@ -127144,6 +129168,14 @@
         "actual_price": 106.09,
         "monthly_accuracy_pct": 95.17,
         "target_progress_pct": 57.91
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 101.24,
+        "actual_price": 106.09,
+        "monthly_accuracy_pct": 95.21,
+        "target_progress_pct": 57.91
       }
     ]
   },
@@ -127643,6 +129675,14 @@
         "expected_price": 492.61,
         "actual_price": 565.67,
         "monthly_accuracy_pct": 85.17,
+        "target_progress_pct": 87.08
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 492.9,
+        "actual_price": 565.67,
+        "monthly_accuracy_pct": 85.24,
         "target_progress_pct": 87.08
       }
     ]
@@ -128144,6 +130184,14 @@
         "actual_price": 499.05,
         "monthly_accuracy_pct": 85.17,
         "target_progress_pct": -53.65
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 586.27,
+        "actual_price": 499.05,
+        "monthly_accuracy_pct": 85.12,
+        "target_progress_pct": -53.65
       }
     ]
   },
@@ -128643,6 +130691,14 @@
         "expected_price": 73.35,
         "actual_price": 57.78,
         "monthly_accuracy_pct": 78.77,
+        "target_progress_pct": -68.58
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 73.4,
+        "actual_price": 57.78,
+        "monthly_accuracy_pct": 78.72,
         "target_progress_pct": -68.58
       }
     ]
@@ -129144,6 +131200,14 @@
         "actual_price": 313.65,
         "monthly_accuracy_pct": 99.8,
         "target_progress_pct": 24.07
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 313.13,
+        "actual_price": 313.65,
+        "monthly_accuracy_pct": 99.83,
+        "target_progress_pct": 24.07
       }
     ]
   },
@@ -129643,6 +131707,14 @@
         "expected_price": 354.58,
         "actual_price": 356.46,
         "monthly_accuracy_pct": 99.47,
+        "target_progress_pct": 25.48
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 354.74,
+        "actual_price": 356.46,
+        "monthly_accuracy_pct": 99.51,
         "target_progress_pct": 25.48
       }
     ]
@@ -130144,6 +132216,14 @@
         "actual_price": 404.56,
         "monthly_accuracy_pct": 88.37,
         "target_progress_pct": 107.69
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 362.55,
+        "actual_price": 404.56,
+        "monthly_accuracy_pct": 88.41,
+        "target_progress_pct": 107.69
       }
     ]
   },
@@ -130635,6 +132715,14 @@
         "expected_price": 304.84,
         "actual_price": 267.48,
         "monthly_accuracy_pct": 87.75,
+        "target_progress_pct": -5.13
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 305.2,
+        "actual_price": 267.48,
+        "monthly_accuracy_pct": 87.64,
         "target_progress_pct": -5.13
       }
     ]
@@ -131136,6 +133224,14 @@
         "actual_price": 47.19,
         "monthly_accuracy_pct": 97.53,
         "target_progress_pct": 5.87
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 48.4,
+        "actual_price": 47.19,
+        "monthly_accuracy_pct": 97.49,
+        "target_progress_pct": 5.87
       }
     ]
   },
@@ -131635,6 +133731,14 @@
         "expected_price": 1338.51,
         "actual_price": 1458.09,
         "monthly_accuracy_pct": 91.07,
+        "target_progress_pct": 41.94
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 1339.89,
+        "actual_price": 1458.09,
+        "monthly_accuracy_pct": 91.18,
         "target_progress_pct": 41.94
       }
     ]
@@ -132136,6 +134240,14 @@
         "actual_price": 326.59,
         "monthly_accuracy_pct": 94.21,
         "target_progress_pct": 45.09
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 308.92,
+        "actual_price": 326.59,
+        "monthly_accuracy_pct": 94.28,
+        "target_progress_pct": 45.09
       }
     ]
   },
@@ -132635,6 +134747,14 @@
         "expected_price": 44.46,
         "actual_price": 25.93,
         "monthly_accuracy_pct": 58.32,
+        "target_progress_pct": -54.95
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 44.52,
+        "actual_price": 25.93,
+        "monthly_accuracy_pct": 58.24,
         "target_progress_pct": -54.95
       }
     ]
@@ -133136,6 +135256,14 @@
         "actual_price": 83.95,
         "monthly_accuracy_pct": 89.81,
         "target_progress_pct": -35.67
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 93.52,
+        "actual_price": 83.95,
+        "monthly_accuracy_pct": 89.77,
+        "target_progress_pct": -35.67
       }
     ]
   },
@@ -133635,6 +135763,14 @@
         "expected_price": 276.08,
         "actual_price": 258.78,
         "monthly_accuracy_pct": 93.73,
+        "target_progress_pct": 0.33
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 276.29,
+        "actual_price": 258.78,
+        "monthly_accuracy_pct": 93.66,
         "target_progress_pct": 0.33
       }
     ]
@@ -134136,6 +136272,14 @@
         "actual_price": 596.11,
         "monthly_accuracy_pct": 68.72,
         "target_progress_pct": -87.37
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 868.06,
+        "actual_price": 596.11,
+        "monthly_accuracy_pct": 68.67,
+        "target_progress_pct": -87.37
       }
     ]
   },
@@ -134636,6 +136780,14 @@
         "actual_price": 324.19,
         "monthly_accuracy_pct": 98.9,
         "target_progress_pct": 25.65
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 320.89,
+        "actual_price": 324.19,
+        "monthly_accuracy_pct": 98.97,
+        "target_progress_pct": 25.65
       }
     ]
   },
@@ -135127,6 +137279,14 @@
         "expected_price": 265.4,
         "actual_price": 285.6,
         "monthly_accuracy_pct": 92.39,
+        "target_progress_pct": 73.47
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 265.5,
+        "actual_price": 285.6,
+        "monthly_accuracy_pct": 92.43,
         "target_progress_pct": 73.47
       }
     ]
@@ -135628,6 +137788,14 @@
         "actual_price": 334.87,
         "monthly_accuracy_pct": 99.81,
         "target_progress_pct": 21.23
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 335.67,
+        "actual_price": 334.87,
+        "monthly_accuracy_pct": 99.76,
+        "target_progress_pct": 21.23
       }
     ]
   },
@@ -136127,6 +138295,14 @@
         "expected_price": 178.04,
         "actual_price": 176.96,
         "monthly_accuracy_pct": 99.39,
+        "target_progress_pct": 17.73
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 178.1,
+        "actual_price": 176.96,
+        "monthly_accuracy_pct": 99.36,
         "target_progress_pct": 17.73
       }
     ]
@@ -136628,6 +138804,14 @@
         "actual_price": 210.94,
         "monthly_accuracy_pct": 61.86,
         "target_progress_pct": -58.17
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 341.4,
+        "actual_price": 210.94,
+        "monthly_accuracy_pct": 61.79,
+        "target_progress_pct": -58.17
       }
     ]
   },
@@ -137127,6 +139311,14 @@
         "expected_price": 77.22,
         "actual_price": 53.82,
         "monthly_accuracy_pct": 69.7,
+        "target_progress_pct": -91.0
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 77.27,
+        "actual_price": 53.82,
+        "monthly_accuracy_pct": 69.65,
         "target_progress_pct": -91.0
       }
     ]
@@ -137628,6 +139820,14 @@
         "actual_price": 207.94,
         "monthly_accuracy_pct": 95.51,
         "target_progress_pct": 40.99
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 199.12,
+        "actual_price": 207.94,
+        "monthly_accuracy_pct": 95.57,
+        "target_progress_pct": 40.99
       }
     ]
   },
@@ -138127,6 +140327,14 @@
         "expected_price": 71.85,
         "actual_price": 76.63,
         "monthly_accuracy_pct": 93.34,
+        "target_progress_pct": 61.95
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 71.88,
+        "actual_price": 76.63,
+        "monthly_accuracy_pct": 93.39,
         "target_progress_pct": 61.95
       }
     ]
@@ -138628,6 +140836,14 @@
         "actual_price": 81.06,
         "monthly_accuracy_pct": 86.77,
         "target_progress_pct": -57.89
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 93.46,
+        "actual_price": 81.06,
+        "monthly_accuracy_pct": 86.73,
+        "target_progress_pct": -57.89
       }
     ]
   },
@@ -139119,6 +141335,14 @@
         "expected_price": 272.75,
         "actual_price": 251.23,
         "monthly_accuracy_pct": 92.11,
+        "target_progress_pct": -4.66
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 272.96,
+        "actual_price": 251.23,
+        "monthly_accuracy_pct": 92.04,
         "target_progress_pct": -4.66
       }
     ]
@@ -139620,6 +141844,14 @@
         "actual_price": 127.94,
         "monthly_accuracy_pct": 90.34,
         "target_progress_pct": -49.74
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 141.67,
+        "actual_price": 127.94,
+        "monthly_accuracy_pct": 90.31,
+        "target_progress_pct": -49.74
       }
     ]
   },
@@ -140119,6 +142351,14 @@
         "expected_price": 419.21,
         "actual_price": 461.93,
         "monthly_accuracy_pct": 89.81,
+        "target_progress_pct": 90.24
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 419.38,
+        "actual_price": 461.93,
+        "monthly_accuracy_pct": 89.85,
         "target_progress_pct": 90.24
       }
     ]
@@ -140620,6 +142860,14 @@
         "actual_price": 285.65,
         "monthly_accuracy_pct": 98.02,
         "target_progress_pct": 34.96
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 280.21,
+        "actual_price": 285.65,
+        "monthly_accuracy_pct": 98.06,
+        "target_progress_pct": 34.96
       }
     ]
   },
@@ -141119,6 +143367,14 @@
         "expected_price": 398.1,
         "actual_price": 254.92,
         "monthly_accuracy_pct": 64.03,
+        "target_progress_pct": -49.36
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 398.59,
+        "actual_price": 254.92,
+        "monthly_accuracy_pct": 63.95,
         "target_progress_pct": -49.36
       }
     ]
@@ -141620,6 +143876,14 @@
         "actual_price": 176.66,
         "monthly_accuracy_pct": 96.44,
         "target_progress_pct": 35.87
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 170.7,
+        "actual_price": 176.66,
+        "monthly_accuracy_pct": 96.51,
+        "target_progress_pct": 35.87
       }
     ]
   },
@@ -142119,6 +144383,14 @@
         "expected_price": 91.29,
         "actual_price": 81.58,
         "monthly_accuracy_pct": 89.37,
+        "target_progress_pct": -39.14
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 91.33,
+        "actual_price": 81.58,
+        "monthly_accuracy_pct": 89.33,
         "target_progress_pct": -39.14
       }
     ]
@@ -142620,6 +144892,14 @@
         "actual_price": 255.99,
         "monthly_accuracy_pct": 89.67,
         "target_progress_pct": 95.44
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 232.11,
+        "actual_price": 255.99,
+        "monthly_accuracy_pct": 89.71,
+        "target_progress_pct": 95.44
       }
     ]
   },
@@ -143119,6 +145399,14 @@
         "expected_price": 546.16,
         "actual_price": 490.43,
         "monthly_accuracy_pct": 89.8,
+        "target_progress_pct": 3.56
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 547.0,
+        "actual_price": 490.43,
+        "monthly_accuracy_pct": 89.66,
         "target_progress_pct": 3.56
       }
     ]
@@ -143620,6 +145908,14 @@
         "actual_price": 264.55,
         "monthly_accuracy_pct": 93.1,
         "target_progress_pct": 58.88
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 247.6,
+        "actual_price": 264.55,
+        "monthly_accuracy_pct": 93.16,
+        "target_progress_pct": 58.88
       }
     ]
   },
@@ -144119,6 +146415,14 @@
         "expected_price": 307.61,
         "actual_price": 306.2,
         "monthly_accuracy_pct": 99.54,
+        "target_progress_pct": 19.89
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 307.78,
+        "actual_price": 306.2,
+        "monthly_accuracy_pct": 99.49,
         "target_progress_pct": 19.89
       }
     ]
@@ -144620,6 +146924,14 @@
         "actual_price": 46.26,
         "monthly_accuracy_pct": 97.45,
         "target_progress_pct": 40.25
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 45.13,
+        "actual_price": 46.26,
+        "monthly_accuracy_pct": 97.49,
+        "target_progress_pct": 40.25
       }
     ]
   },
@@ -145119,6 +147431,14 @@
         "expected_price": 31.75,
         "actual_price": 26.5,
         "monthly_accuracy_pct": 83.45,
+        "target_progress_pct": -65.22
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 31.77,
+        "actual_price": 26.5,
+        "monthly_accuracy_pct": 83.41,
         "target_progress_pct": -65.22
       }
     ]
@@ -145620,6 +147940,14 @@
         "actual_price": 1158.36,
         "monthly_accuracy_pct": 99.16,
         "target_progress_pct": 17.56
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 1168.67,
+        "actual_price": 1158.36,
+        "monthly_accuracy_pct": 99.12,
+        "target_progress_pct": 17.56
       }
     ]
   },
@@ -146119,6 +148447,14 @@
         "expected_price": 56.39,
         "actual_price": 39.37,
         "monthly_accuracy_pct": 69.82,
+        "target_progress_pct": -75.54
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 56.43,
+        "actual_price": 39.37,
+        "monthly_accuracy_pct": 69.76,
         "target_progress_pct": -75.54
       }
     ]
@@ -146620,6 +148956,14 @@
         "actual_price": 208.37,
         "monthly_accuracy_pct": 83.06,
         "target_progress_pct": -63.23
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 250.99,
+        "actual_price": 208.37,
+        "monthly_accuracy_pct": 83.02,
+        "target_progress_pct": -63.23
       }
     ]
   },
@@ -147119,6 +149463,14 @@
         "expected_price": 364.83,
         "actual_price": 293.4,
         "monthly_accuracy_pct": 80.42,
+        "target_progress_pct": -12.08
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 365.37,
+        "actual_price": 293.4,
+        "monthly_accuracy_pct": 80.3,
         "target_progress_pct": -12.08
       }
     ]
@@ -147620,6 +149972,14 @@
         "actual_price": 82.8,
         "monthly_accuracy_pct": 94.99,
         "target_progress_pct": 51.63
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 78.88,
+        "actual_price": 82.8,
+        "monthly_accuracy_pct": 95.03,
+        "target_progress_pct": 51.63
       }
     ]
   },
@@ -148119,6 +150479,14 @@
         "expected_price": 247.0,
         "actual_price": 243.09,
         "monthly_accuracy_pct": 98.42,
+        "target_progress_pct": 12.96
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 247.1,
+        "actual_price": 243.09,
+        "monthly_accuracy_pct": 98.38,
         "target_progress_pct": 12.96
       }
     ]
@@ -148620,6 +150988,14 @@
         "actual_price": 161.45,
         "monthly_accuracy_pct": 63.1,
         "target_progress_pct": -36.42
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 256.26,
+        "actual_price": 161.45,
+        "monthly_accuracy_pct": 63.0,
+        "target_progress_pct": -36.42
       }
     ]
   },
@@ -149111,6 +151487,14 @@
         "expected_price": 83.04,
         "actual_price": 66.55,
         "monthly_accuracy_pct": 80.15,
+        "target_progress_pct": -96.05
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 83.07,
+        "actual_price": 66.55,
+        "monthly_accuracy_pct": 80.11,
         "target_progress_pct": -96.05
       }
     ]
@@ -149612,6 +151996,14 @@
         "actual_price": 842.57,
         "monthly_accuracy_pct": 77.56,
         "target_progress_pct": -90.86
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 1086.93,
+        "actual_price": 842.57,
+        "monthly_accuracy_pct": 77.52,
+        "target_progress_pct": -90.86
       }
     ]
   },
@@ -150111,6 +152503,14 @@
         "expected_price": 114.73,
         "actual_price": 96.76,
         "monthly_accuracy_pct": 84.34,
+        "target_progress_pct": -33.68
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 114.81,
+        "actual_price": 96.76,
+        "monthly_accuracy_pct": 84.28,
         "target_progress_pct": -33.68
       }
     ]
@@ -150612,6 +153012,14 @@
         "actual_price": 34.7,
         "monthly_accuracy_pct": 94.25,
         "target_progress_pct": -0.31
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 36.84,
+        "actual_price": 34.7,
+        "monthly_accuracy_pct": 94.19,
+        "target_progress_pct": -0.31
       }
     ]
   },
@@ -151111,6 +153519,14 @@
         "expected_price": 1073.23,
         "actual_price": 1016.84,
         "monthly_accuracy_pct": 94.75,
+        "target_progress_pct": -11.56
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 1073.67,
+        "actual_price": 1016.84,
+        "monthly_accuracy_pct": 94.71,
         "target_progress_pct": -11.56
       }
     ]
@@ -151612,6 +154028,14 @@
         "actual_price": 369.73,
         "monthly_accuracy_pct": 85.21,
         "target_progress_pct": 63.16
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 322.38,
+        "actual_price": 369.73,
+        "monthly_accuracy_pct": 85.31,
+        "target_progress_pct": 63.16
       }
     ]
   },
@@ -152111,6 +154535,14 @@
         "expected_price": 1205.36,
         "actual_price": 1219.12,
         "monthly_accuracy_pct": 98.86,
+        "target_progress_pct": 29.57
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 1205.87,
+        "actual_price": 1219.12,
+        "monthly_accuracy_pct": 98.9,
         "target_progress_pct": 29.57
       }
     ]
@@ -152612,6 +155044,14 @@
         "actual_price": 360.52,
         "monthly_accuracy_pct": 95.87,
         "target_progress_pct": 48.02
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 346.38,
+        "actual_price": 360.52,
+        "monthly_accuracy_pct": 95.92,
+        "target_progress_pct": 48.02
       }
     ]
   },
@@ -153112,6 +155552,14 @@
         "actual_price": 19.87,
         "monthly_accuracy_pct": 87.58,
         "target_progress_pct": 83.06
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 17.68,
+        "actual_price": 19.87,
+        "monthly_accuracy_pct": 87.64,
+        "target_progress_pct": 83.06
       }
     ]
   },
@@ -153604,6 +156052,14 @@
         "actual_price": 49.41,
         "monthly_accuracy_pct": 74.7,
         "target_progress_pct": -118.7
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 66.18,
+        "actual_price": 49.41,
+        "monthly_accuracy_pct": 74.66,
+        "target_progress_pct": -118.7
       }
     ]
   },
@@ -154095,6 +156551,14 @@
         "expected_price": 315.83,
         "actual_price": 263.5,
         "monthly_accuracy_pct": 83.43,
+        "target_progress_pct": -45.76
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 316.03,
+        "actual_price": 263.5,
+        "monthly_accuracy_pct": 83.38,
         "target_progress_pct": -45.76
       }
     ]
@@ -154596,6 +157060,14 @@
         "actual_price": 114.24,
         "monthly_accuracy_pct": 96.04,
         "target_progress_pct": 51.46
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 109.93,
+        "actual_price": 114.24,
+        "monthly_accuracy_pct": 96.08,
+        "target_progress_pct": 51.46
       }
     ]
   },
@@ -155095,6 +157567,14 @@
         "expected_price": 35.94,
         "actual_price": 31.54,
         "monthly_accuracy_pct": 87.76,
+        "target_progress_pct": -6.76
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 35.98,
+        "actual_price": 31.54,
+        "monthly_accuracy_pct": 87.66,
         "target_progress_pct": -6.76
       }
     ]
@@ -155596,6 +158076,14 @@
         "actual_price": 28.32,
         "monthly_accuracy_pct": 96.18,
         "target_progress_pct": -2.95
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 29.46,
+        "actual_price": 28.32,
+        "monthly_accuracy_pct": 96.15,
+        "target_progress_pct": -2.95
       }
     ]
   },
@@ -156095,6 +158583,14 @@
         "expected_price": 151.63,
         "actual_price": 154.18,
         "monthly_accuracy_pct": 98.32,
+        "target_progress_pct": 33.04
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 151.7,
+        "actual_price": 154.18,
+        "monthly_accuracy_pct": 98.36,
         "target_progress_pct": 33.04
       }
     ]
@@ -156596,6 +159092,14 @@
         "actual_price": 170.37,
         "monthly_accuracy_pct": 87.03,
         "target_progress_pct": -39.26
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 195.86,
+        "actual_price": 170.37,
+        "monthly_accuracy_pct": 86.98,
+        "target_progress_pct": -39.26
       }
     ]
   },
@@ -157087,6 +159591,14 @@
         "expected_price": 31.44,
         "actual_price": 25.83,
         "monthly_accuracy_pct": 82.16,
+        "target_progress_pct": -98.06
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 31.45,
+        "actual_price": 25.83,
+        "monthly_accuracy_pct": 82.13,
         "target_progress_pct": -98.06
       }
     ]
@@ -157588,6 +160100,14 @@
         "actual_price": 461.07,
         "monthly_accuracy_pct": 99.99,
         "target_progress_pct": 22.4
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 461.25,
+        "actual_price": 461.07,
+        "monthly_accuracy_pct": 99.96,
+        "target_progress_pct": 22.4
       }
     ]
   },
@@ -158088,6 +160608,14 @@
         "actual_price": 173.73,
         "monthly_accuracy_pct": 76.1,
         "target_progress_pct": -91.86
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 228.4,
+        "actual_price": 173.73,
+        "monthly_accuracy_pct": 76.06,
+        "target_progress_pct": -91.86
       }
     ]
   },
@@ -158579,6 +161107,14 @@
         "expected_price": 239.42,
         "actual_price": 190.53,
         "monthly_accuracy_pct": 79.58,
+        "target_progress_pct": -16.54
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 239.74,
+        "actual_price": 190.53,
+        "monthly_accuracy_pct": 79.47,
         "target_progress_pct": -16.54
       }
     ]
@@ -159080,6 +161616,14 @@
         "actual_price": 175.95,
         "monthly_accuracy_pct": 96.41,
         "target_progress_pct": 48.06
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 169.92,
+        "actual_price": 175.95,
+        "monthly_accuracy_pct": 96.45,
+        "target_progress_pct": 48.06
       }
     ]
   },
@@ -159579,6 +162123,14 @@
         "expected_price": 113.45,
         "actual_price": 90.53,
         "monthly_accuracy_pct": 79.8,
+        "target_progress_pct": -101.13
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 113.5,
+        "actual_price": 90.53,
+        "monthly_accuracy_pct": 79.76,
         "target_progress_pct": -101.13
       }
     ]
@@ -160080,6 +162632,14 @@
         "actual_price": 119.33,
         "monthly_accuracy_pct": 91.14,
         "target_progress_pct": 82.0
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 109.66,
+        "actual_price": 119.33,
+        "monthly_accuracy_pct": 91.18,
+        "target_progress_pct": 82.0
       }
     ]
   },
@@ -160580,6 +163140,14 @@
         "actual_price": 1054.86,
         "monthly_accuracy_pct": 87.58,
         "target_progress_pct": 109.32
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 938.68,
+        "actual_price": 1054.86,
+        "monthly_accuracy_pct": 87.62,
+        "target_progress_pct": 109.32
       }
     ]
   },
@@ -161072,6 +163640,14 @@
         "actual_price": 56.44,
         "monthly_accuracy_pct": 89.35,
         "target_progress_pct": -20.53
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 63.21,
+        "actual_price": 56.44,
+        "monthly_accuracy_pct": 89.29,
+        "target_progress_pct": -20.53
       }
     ]
   },
@@ -161563,6 +164139,14 @@
         "expected_price": 31.06,
         "actual_price": 29.34,
         "monthly_accuracy_pct": 94.48,
+        "target_progress_pct": -1.35
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 31.07,
+        "actual_price": 29.34,
+        "monthly_accuracy_pct": 94.42,
         "target_progress_pct": -1.35
       }
     ]
@@ -162064,6 +164648,14 @@
         "actual_price": 148.4,
         "monthly_accuracy_pct": 91.33,
         "target_progress_pct": 73.99
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 136.62,
+        "actual_price": 148.4,
+        "monthly_accuracy_pct": 91.37,
+        "target_progress_pct": 73.99
       }
     ]
   },
@@ -162564,6 +165156,14 @@
         "actual_price": 960.65,
         "monthly_accuracy_pct": 95.83,
         "target_progress_pct": -1.08
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 1002.93,
+        "actual_price": 960.65,
+        "monthly_accuracy_pct": 95.78,
+        "target_progress_pct": -1.08
       }
     ]
   },
@@ -163063,6 +165663,14 @@
         "expected_price": 106.7,
         "actual_price": 107.39,
         "monthly_accuracy_pct": 99.35,
+        "target_progress_pct": 27.43
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 106.73,
+        "actual_price": 107.39,
+        "monthly_accuracy_pct": 99.39,
         "target_progress_pct": 27.43
       }
     ]
@@ -163968,6 +166576,14 @@
         "actual_price": 109.45,
         "monthly_accuracy_pct": 89.74,
         "target_progress_pct": -30.37
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 122.02,
+        "actual_price": 109.45,
+        "monthly_accuracy_pct": 89.7,
+        "target_progress_pct": -30.37
       }
     ]
   },
@@ -164467,6 +167083,14 @@
         "expected_price": 170.39,
         "actual_price": 164.58,
         "monthly_accuracy_pct": 96.59,
+        "target_progress_pct": 12.14
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 170.55,
+        "actual_price": 164.58,
+        "monthly_accuracy_pct": 96.5,
         "target_progress_pct": 12.14
       }
     ]
@@ -164968,6 +167592,14 @@
         "actual_price": 113.11,
         "monthly_accuracy_pct": 87.26,
         "target_progress_pct": -52.63
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 129.68,
+        "actual_price": 113.11,
+        "monthly_accuracy_pct": 87.22,
+        "target_progress_pct": -52.63
       }
     ]
   },
@@ -165467,6 +168099,14 @@
         "expected_price": 194.55,
         "actual_price": 171.25,
         "monthly_accuracy_pct": 88.03,
+        "target_progress_pct": -62.95
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 194.62,
+        "actual_price": 171.25,
+        "monthly_accuracy_pct": 87.99,
         "target_progress_pct": -62.95
       }
     ]
@@ -165968,6 +168608,14 @@
         "actual_price": 48.37,
         "monthly_accuracy_pct": 91.42,
         "target_progress_pct": -103.92
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 52.92,
+        "actual_price": 48.37,
+        "monthly_accuracy_pct": 91.4,
+        "target_progress_pct": -103.92
       }
     ]
   },
@@ -166468,6 +169116,14 @@
         "actual_price": 213.47,
         "monthly_accuracy_pct": 89.3,
         "target_progress_pct": 87.61
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 192.92,
+        "actual_price": 213.47,
+        "monthly_accuracy_pct": 89.35,
+        "target_progress_pct": 87.61
       }
     ]
   },
@@ -166959,6 +169615,14 @@
         "expected_price": 96.4,
         "actual_price": 85.5,
         "monthly_accuracy_pct": 88.69,
+        "target_progress_pct": -28.86
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 96.45,
+        "actual_price": 85.5,
+        "monthly_accuracy_pct": 88.64,
         "target_progress_pct": -28.86
       }
     ]
@@ -167460,6 +170124,14 @@
         "actual_price": 122.84,
         "monthly_accuracy_pct": 84.76,
         "target_progress_pct": -49.03
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 145.0,
+        "actual_price": 122.84,
+        "monthly_accuracy_pct": 84.72,
+        "target_progress_pct": -49.03
       }
     ]
   },
@@ -167959,6 +170631,14 @@
         "expected_price": 263.61,
         "actual_price": 281.0,
         "monthly_accuracy_pct": 93.4,
+        "target_progress_pct": 72.46
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 263.7,
+        "actual_price": 281.0,
+        "monthly_accuracy_pct": 93.44,
         "target_progress_pct": 72.46
       }
     ]
@@ -168460,6 +171140,14 @@
         "actual_price": 99.48,
         "monthly_accuracy_pct": 97.35,
         "target_progress_pct": 9.01
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 102.24,
+        "actual_price": 99.48,
+        "monthly_accuracy_pct": 97.3,
+        "target_progress_pct": 9.01
       }
     ]
   },
@@ -168959,6 +171647,14 @@
         "expected_price": 665.51,
         "actual_price": 680.28,
         "monthly_accuracy_pct": 97.78,
+        "target_progress_pct": 29.16
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 666.0,
+        "actual_price": 680.28,
+        "monthly_accuracy_pct": 97.86,
         "target_progress_pct": 29.16
       }
     ]
@@ -169460,6 +172156,14 @@
         "actual_price": 155.86,
         "monthly_accuracy_pct": 87.39,
         "target_progress_pct": 67.49
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 138.5,
+        "actual_price": 155.86,
+        "monthly_accuracy_pct": 87.47,
+        "target_progress_pct": 67.49
       }
     ]
   },
@@ -169959,6 +172663,14 @@
         "expected_price": 287.16,
         "actual_price": 274.04,
         "monthly_accuracy_pct": 95.43,
+        "target_progress_pct": -12.13
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 287.26,
+        "actual_price": 274.04,
+        "monthly_accuracy_pct": 95.4,
         "target_progress_pct": -12.13
       }
     ]
@@ -170460,6 +173172,14 @@
         "actual_price": 162.1,
         "monthly_accuracy_pct": 87.26,
         "target_progress_pct": -48.24
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 185.85,
+        "actual_price": 162.1,
+        "monthly_accuracy_pct": 87.22,
+        "target_progress_pct": -48.24
       }
     ]
   },
@@ -170959,6 +173679,14 @@
         "expected_price": 236.21,
         "actual_price": 192.95,
         "monthly_accuracy_pct": 81.68,
+        "target_progress_pct": -87.78
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 236.32,
+        "actual_price": 192.95,
+        "monthly_accuracy_pct": 81.65,
         "target_progress_pct": -87.78
       }
     ]
@@ -171460,6 +174188,14 @@
         "actual_price": 270.04,
         "monthly_accuracy_pct": 86.7,
         "target_progress_pct": -8.06
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 311.81,
+        "actual_price": 270.04,
+        "monthly_accuracy_pct": 86.6,
+        "target_progress_pct": -8.06
       }
     ]
   },
@@ -171959,6 +174695,14 @@
         "expected_price": 230.77,
         "actual_price": 247.2,
         "monthly_accuracy_pct": 92.88,
+        "target_progress_pct": 68.33
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 230.86,
+        "actual_price": 247.2,
+        "monthly_accuracy_pct": 92.92,
         "target_progress_pct": 68.33
       }
     ]
@@ -172460,6 +175204,14 @@
         "actual_price": 354.87,
         "monthly_accuracy_pct": 92.91,
         "target_progress_pct": 74.15
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 331.49,
+        "actual_price": 354.87,
+        "monthly_accuracy_pct": 92.95,
+        "target_progress_pct": 74.15
       }
     ]
   },
@@ -172959,6 +175711,14 @@
         "expected_price": 294.37,
         "actual_price": 301.96,
         "monthly_accuracy_pct": 97.42,
+        "target_progress_pct": 37.04
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 294.5,
+        "actual_price": 301.96,
+        "monthly_accuracy_pct": 97.47,
         "target_progress_pct": 37.04
       }
     ]
@@ -173460,6 +176220,14 @@
         "actual_price": 417.15,
         "monthly_accuracy_pct": 94.57,
         "target_progress_pct": 54.91
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 395.84,
+        "actual_price": 417.15,
+        "monthly_accuracy_pct": 94.62,
+        "target_progress_pct": 54.91
       }
     ]
   },
@@ -173959,6 +176727,14 @@
         "expected_price": 140.88,
         "actual_price": 139.51,
         "monthly_accuracy_pct": 99.02,
+        "target_progress_pct": 13.25
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 140.92,
+        "actual_price": 139.51,
+        "monthly_accuracy_pct": 99.0,
         "target_progress_pct": 13.25
       }
     ]
@@ -174460,6 +177236,14 @@
         "actual_price": 173.57,
         "monthly_accuracy_pct": 78.35,
         "target_progress_pct": -92.6
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 221.64,
+        "actual_price": 173.57,
+        "monthly_accuracy_pct": 78.31,
+        "target_progress_pct": -92.6
       }
     ]
   },
@@ -174959,6 +177743,14 @@
         "expected_price": 84.16,
         "actual_price": 88.26,
         "monthly_accuracy_pct": 95.13,
+        "target_progress_pct": 58.08
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 84.19,
+        "actual_price": 88.26,
+        "monthly_accuracy_pct": 95.16,
         "target_progress_pct": 58.08
       }
     ]
@@ -175460,6 +178252,14 @@
         "actual_price": 161.37,
         "monthly_accuracy_pct": 96.44,
         "target_progress_pct": 5.33
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 167.42,
+        "actual_price": 161.37,
+        "monthly_accuracy_pct": 96.39,
+        "target_progress_pct": 5.33
       }
     ]
   },
@@ -175959,6 +178759,14 @@
         "expected_price": 128.84,
         "actual_price": 130.3,
         "monthly_accuracy_pct": 98.87,
+        "target_progress_pct": 30.1
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 128.89,
+        "actual_price": 130.3,
+        "monthly_accuracy_pct": 98.91,
         "target_progress_pct": 30.1
       }
     ]
@@ -176460,6 +179268,14 @@
         "actual_price": 5646.67,
         "monthly_accuracy_pct": 86.82,
         "target_progress_pct": -71.94
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 6506.24,
+        "actual_price": 5646.67,
+        "monthly_accuracy_pct": 86.79,
+        "target_progress_pct": -71.94
       }
     ]
   },
@@ -176959,6 +179775,14 @@
         "expected_price": 82.19,
         "actual_price": 82.16,
         "monthly_accuracy_pct": 99.96,
+        "target_progress_pct": 22.49
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 82.22,
+        "actual_price": 82.16,
+        "monthly_accuracy_pct": 99.93,
         "target_progress_pct": 22.49
       }
     ]
@@ -177460,6 +180284,14 @@
         "actual_price": 77.13,
         "monthly_accuracy_pct": 90.9,
         "target_progress_pct": 103.64
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 70.72,
+        "actual_price": 77.13,
+        "monthly_accuracy_pct": 90.93,
+        "target_progress_pct": 103.64
       }
     ]
   },
@@ -177951,6 +180783,14 @@
         "expected_price": 156.74,
         "actual_price": 87.75,
         "monthly_accuracy_pct": 55.98,
+        "target_progress_pct": -69.19
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 156.93,
+        "actual_price": 87.75,
+        "monthly_accuracy_pct": 55.92,
         "target_progress_pct": -69.19
       }
     ]
@@ -178452,6 +181292,14 @@
         "actual_price": 120.39,
         "monthly_accuracy_pct": 91.34,
         "target_progress_pct": 84.41
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 110.84,
+        "actual_price": 120.39,
+        "monthly_accuracy_pct": 91.38,
+        "target_progress_pct": 84.41
       }
     ]
   },
@@ -178951,6 +181799,14 @@
         "expected_price": 87.52,
         "actual_price": 78.92,
         "monthly_accuracy_pct": 90.17,
+        "target_progress_pct": -26.12
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 87.57,
+        "actual_price": 78.92,
+        "monthly_accuracy_pct": 90.12,
         "target_progress_pct": -26.12
       }
     ]
@@ -179452,6 +182308,14 @@
         "actual_price": 59.6,
         "monthly_accuracy_pct": 94.35,
         "target_progress_pct": -19.46
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 63.19,
+        "actual_price": 59.6,
+        "monthly_accuracy_pct": 94.31,
+        "target_progress_pct": -19.46
       }
     ]
   },
@@ -179951,6 +182815,14 @@
         "expected_price": 174.82,
         "actual_price": 172.65,
         "monthly_accuracy_pct": 98.76,
+        "target_progress_pct": 16.64
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 174.93,
+        "actual_price": 172.65,
+        "monthly_accuracy_pct": 98.69,
         "target_progress_pct": 16.64
       }
     ]
@@ -180452,6 +183324,14 @@
         "actual_price": 231.35,
         "monthly_accuracy_pct": 84.81,
         "target_progress_pct": -45.3
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 272.94,
+        "actual_price": 231.35,
+        "monthly_accuracy_pct": 84.76,
+        "target_progress_pct": -45.3
       }
     ]
   },
@@ -180951,6 +183831,14 @@
         "expected_price": 1210.11,
         "actual_price": 1390.95,
         "monthly_accuracy_pct": 85.06,
+        "target_progress_pct": 87.08
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 1210.82,
+        "actual_price": 1390.95,
+        "monthly_accuracy_pct": 85.12,
         "target_progress_pct": 87.08
       }
     ]
@@ -181856,6 +184744,14 @@
         "actual_price": 38.6,
         "monthly_accuracy_pct": 99.3,
         "target_progress_pct": 18.83
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 38.89,
+        "actual_price": 38.6,
+        "monthly_accuracy_pct": 99.25,
+        "target_progress_pct": 18.83
       }
     ]
   },
@@ -182356,6 +185252,14 @@
         "actual_price": 76.8,
         "monthly_accuracy_pct": 99.16,
         "target_progress_pct": 28.44
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 76.19,
+        "actual_price": 76.8,
+        "monthly_accuracy_pct": 99.2,
+        "target_progress_pct": 28.44
       }
     ]
   },
@@ -182847,6 +185751,14 @@
         "expected_price": 158.44,
         "actual_price": 181.21,
         "monthly_accuracy_pct": 85.63,
+        "target_progress_pct": 106.34
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 158.51,
+        "actual_price": 181.21,
+        "monthly_accuracy_pct": 85.68,
         "target_progress_pct": 106.34
       }
     ]
@@ -183348,6 +186260,14 @@
         "actual_price": 454.92,
         "monthly_accuracy_pct": 95.26,
         "target_progress_pct": -7.75
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 477.74,
+        "actual_price": 454.92,
+        "monthly_accuracy_pct": 95.22,
+        "target_progress_pct": -7.75
       }
     ]
   },
@@ -183847,6 +186767,14 @@
         "expected_price": 601.33,
         "actual_price": 666.83,
         "monthly_accuracy_pct": 89.11,
+        "target_progress_pct": 88.78
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 601.59,
+        "actual_price": 666.83,
+        "monthly_accuracy_pct": 89.15,
         "target_progress_pct": 88.78
       }
     ]
@@ -184348,6 +187276,14 @@
         "actual_price": 339.54,
         "monthly_accuracy_pct": 96.44,
         "target_progress_pct": 3.59
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 352.27,
+        "actual_price": 339.54,
+        "monthly_accuracy_pct": 96.39,
+        "target_progress_pct": 3.59
       }
     ]
   },
@@ -184839,6 +187775,14 @@
         "expected_price": 585.37,
         "actual_price": 376.18,
         "monthly_accuracy_pct": 64.26,
+        "target_progress_pct": -47.83
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 586.11,
+        "actual_price": 376.18,
+        "monthly_accuracy_pct": 64.18,
         "target_progress_pct": -47.83
       }
     ]
@@ -185340,6 +188284,14 @@
         "actual_price": 115.3,
         "monthly_accuracy_pct": 90.43,
         "target_progress_pct": -24.43
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 127.57,
+        "actual_price": 115.3,
+        "monthly_accuracy_pct": 90.38,
+        "target_progress_pct": -24.43
       }
     ]
   },
@@ -185839,6 +188791,14 @@
         "expected_price": 372.08,
         "actual_price": 320.91,
         "monthly_accuracy_pct": 86.25,
+        "target_progress_pct": -63.0
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 372.24,
+        "actual_price": 320.91,
+        "monthly_accuracy_pct": 86.21,
         "target_progress_pct": -63.0
       }
     ]
@@ -186340,6 +189300,14 @@
         "actual_price": 346.85,
         "monthly_accuracy_pct": 96.75,
         "target_progress_pct": 37.05
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 336.12,
+        "actual_price": 346.85,
+        "monthly_accuracy_pct": 96.81,
+        "target_progress_pct": 37.05
       }
     ]
   },
@@ -186839,6 +189807,14 @@
         "expected_price": 42.69,
         "actual_price": 44.81,
         "monthly_accuracy_pct": 95.03,
+        "target_progress_pct": 59.58
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 42.71,
+        "actual_price": 44.81,
+        "monthly_accuracy_pct": 95.07,
         "target_progress_pct": 59.58
       }
     ]
@@ -187340,6 +190316,14 @@
         "actual_price": 406.93,
         "monthly_accuracy_pct": 89.6,
         "target_progress_pct": -29.19
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 454.41,
+        "actual_price": 406.93,
+        "monthly_accuracy_pct": 89.55,
+        "target_progress_pct": -29.19
       }
     ]
   },
@@ -187839,6 +190823,14 @@
         "expected_price": 51.3,
         "actual_price": 52.68,
         "monthly_accuracy_pct": 97.32,
+        "target_progress_pct": 38.7
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 51.33,
+        "actual_price": 52.68,
+        "monthly_accuracy_pct": 97.36,
         "target_progress_pct": 38.7
       }
     ]
@@ -188340,6 +191332,14 @@
         "actual_price": 55.14,
         "monthly_accuracy_pct": 95.05,
         "target_progress_pct": 8.75
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 58.07,
+        "actual_price": 55.14,
+        "monthly_accuracy_pct": 94.95,
+        "target_progress_pct": 8.75
       }
     ]
   },
@@ -188839,6 +191839,14 @@
         "expected_price": 253.08,
         "actual_price": 225.08,
         "monthly_accuracy_pct": 88.94,
+        "target_progress_pct": -34.14
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 253.21,
+        "actual_price": 225.08,
+        "monthly_accuracy_pct": 88.89,
         "target_progress_pct": -34.14
       }
     ]
@@ -189340,6 +192348,14 @@
         "actual_price": 164.24,
         "monthly_accuracy_pct": 80.54,
         "target_progress_pct": -68.29
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 204.05,
+        "actual_price": 164.24,
+        "monthly_accuracy_pct": 80.49,
+        "target_progress_pct": -68.29
       }
     ]
   },
@@ -189839,6 +192855,14 @@
         "expected_price": 108.63,
         "actual_price": 129.95,
         "monthly_accuracy_pct": 80.38,
+        "target_progress_pct": 167.85
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 108.67,
+        "actual_price": 129.95,
+        "monthly_accuracy_pct": 80.42,
         "target_progress_pct": 167.85
       }
     ]
@@ -190340,6 +193364,14 @@
         "actual_price": 82.41,
         "monthly_accuracy_pct": 94.66,
         "target_progress_pct": 60.11
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 78.26,
+        "actual_price": 82.41,
+        "monthly_accuracy_pct": 94.7,
+        "target_progress_pct": 60.11
       }
     ]
   },
@@ -190840,6 +193872,14 @@
         "actual_price": 376.57,
         "monthly_accuracy_pct": 88.64,
         "target_progress_pct": 99.56
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 338.27,
+        "actual_price": 376.57,
+        "monthly_accuracy_pct": 88.68,
+        "target_progress_pct": 99.56
       }
     ]
   },
@@ -191331,6 +194371,14 @@
         "expected_price": 992.64,
         "actual_price": 612.64,
         "monthly_accuracy_pct": 61.72,
+        "target_progress_pct": -47.02
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 994.0,
+        "actual_price": 612.64,
+        "monthly_accuracy_pct": 61.63,
         "target_progress_pct": -47.02
       }
     ]
@@ -191832,6 +194880,14 @@
         "actual_price": 41.79,
         "monthly_accuracy_pct": 98.17,
         "target_progress_pct": 34.87
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 41.06,
+        "actual_price": 41.79,
+        "monthly_accuracy_pct": 98.21,
+        "target_progress_pct": 34.87
       }
     ]
   },
@@ -192331,6 +195387,14 @@
         "expected_price": 91.03,
         "actual_price": 98.46,
         "monthly_accuracy_pct": 91.84,
+        "target_progress_pct": 97.88
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 91.06,
+        "actual_price": 98.46,
+        "monthly_accuracy_pct": 91.87,
         "target_progress_pct": 97.88
       }
     ]
@@ -192832,6 +195896,14 @@
         "actual_price": 102.11,
         "monthly_accuracy_pct": 91.6,
         "target_progress_pct": -45.04
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 111.51,
+        "actual_price": 102.11,
+        "monthly_accuracy_pct": 91.57,
+        "target_progress_pct": -45.04
       }
     ]
   },
@@ -193331,6 +196403,14 @@
         "expected_price": 239.78,
         "actual_price": 206.81,
         "monthly_accuracy_pct": 86.25,
+        "target_progress_pct": -58.79
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 239.88,
+        "actual_price": 206.81,
+        "monthly_accuracy_pct": 86.21,
         "target_progress_pct": -58.79
       }
     ]
@@ -193832,6 +196912,14 @@
         "actual_price": 106.81,
         "monthly_accuracy_pct": 87.12,
         "target_progress_pct": -38.59
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 122.66,
+        "actual_price": 106.81,
+        "monthly_accuracy_pct": 87.08,
+        "target_progress_pct": -38.59
       }
     ]
   },
@@ -194331,6 +197419,14 @@
         "expected_price": 156.45,
         "actual_price": 181.73,
         "monthly_accuracy_pct": 83.84,
+        "target_progress_pct": 123.98
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 156.52,
+        "actual_price": 181.73,
+        "monthly_accuracy_pct": 83.89,
         "target_progress_pct": 123.98
       }
     ]
@@ -194832,6 +197928,14 @@
         "actual_price": 71.87,
         "monthly_accuracy_pct": 97.92,
         "target_progress_pct": 7.9
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 73.42,
+        "actual_price": 71.87,
+        "monthly_accuracy_pct": 97.88,
+        "target_progress_pct": 7.9
       }
     ]
   },
@@ -195331,6 +198435,14 @@
         "expected_price": 342.33,
         "actual_price": 352.2,
         "monthly_accuracy_pct": 97.12,
+        "target_progress_pct": 42.12
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 342.46,
+        "actual_price": 352.2,
+        "monthly_accuracy_pct": 97.16,
         "target_progress_pct": 42.12
       }
     ]
@@ -195832,6 +198944,14 @@
         "actual_price": 29.61,
         "monthly_accuracy_pct": 92.23,
         "target_progress_pct": 88.07
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 27.48,
+        "actual_price": 29.61,
+        "monthly_accuracy_pct": 92.26,
+        "target_progress_pct": 88.07
       }
     ]
   },
@@ -196323,6 +199443,14 @@
         "expected_price": 191.44,
         "actual_price": 182.18,
         "monthly_accuracy_pct": 95.16,
+        "target_progress_pct": 0.55
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 191.56,
+        "actual_price": 182.18,
+        "monthly_accuracy_pct": 95.11,
         "target_progress_pct": 0.55
       }
     ]
@@ -196824,6 +199952,14 @@
         "actual_price": 419.0,
         "monthly_accuracy_pct": 90.34,
         "target_progress_pct": 75.63
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 382.28,
+        "actual_price": 419.0,
+        "monthly_accuracy_pct": 90.4,
+        "target_progress_pct": 75.63
       }
     ]
   },
@@ -197315,6 +200451,14 @@
         "expected_price": 192.87,
         "actual_price": 181.77,
         "monthly_accuracy_pct": 94.25,
+        "target_progress_pct": 8.08
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 193.09,
+        "actual_price": 181.77,
+        "monthly_accuracy_pct": 94.14,
         "target_progress_pct": 8.08
       }
     ]
@@ -197816,6 +200960,14 @@
         "actual_price": 137.53,
         "monthly_accuracy_pct": 99.02,
         "target_progress_pct": 30.01
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 136.24,
+        "actual_price": 137.53,
+        "monthly_accuracy_pct": 99.06,
+        "target_progress_pct": 30.01
       }
     ]
   },
@@ -198315,6 +201467,14 @@
         "expected_price": 91.02,
         "actual_price": 90.85,
         "monthly_accuracy_pct": 99.82,
+        "target_progress_pct": 21.29
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 91.05,
+        "actual_price": 90.85,
+        "monthly_accuracy_pct": 99.78,
         "target_progress_pct": 21.29
       }
     ]
@@ -198816,6 +201976,14 @@
         "actual_price": 365.77,
         "monthly_accuracy_pct": 98.42,
         "target_progress_pct": 27.79
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 360.33,
+        "actual_price": 365.77,
+        "monthly_accuracy_pct": 98.49,
+        "target_progress_pct": 27.79
       }
     ]
   },
@@ -199315,6 +202483,14 @@
         "expected_price": 338.67,
         "actual_price": 313.06,
         "monthly_accuracy_pct": 92.44,
+        "target_progress_pct": -23.46
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 338.82,
+        "actual_price": 313.06,
+        "monthly_accuracy_pct": 92.4,
         "target_progress_pct": -23.46
       }
     ]
@@ -199816,6 +202992,14 @@
         "actual_price": 73.86,
         "monthly_accuracy_pct": 94.81,
         "target_progress_pct": 59.32
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 70.24,
+        "actual_price": 73.86,
+        "monthly_accuracy_pct": 94.85,
+        "target_progress_pct": 59.32
       }
     ]
   },
@@ -200307,6 +203491,14 @@
         "expected_price": 90.62,
         "actual_price": 8.29,
         "monthly_accuracy_pct": 9.15,
+        "target_progress_pct": -652.21
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 90.66,
+        "actual_price": 8.29,
+        "monthly_accuracy_pct": 9.14,
         "target_progress_pct": -652.21
       }
     ]
@@ -200808,6 +204000,14 @@
         "actual_price": 49.15,
         "monthly_accuracy_pct": 80.92,
         "target_progress_pct": -56.41
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 60.78,
+        "actual_price": 49.15,
+        "monthly_accuracy_pct": 80.87,
+        "target_progress_pct": -56.41
       }
     ]
   },
@@ -201307,6 +204507,14 @@
         "expected_price": 512.01,
         "actual_price": 484.27,
         "monthly_accuracy_pct": 94.58,
+        "target_progress_pct": -11.28
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 512.23,
+        "actual_price": 484.27,
+        "monthly_accuracy_pct": 94.54,
         "target_progress_pct": -11.28
       }
     ]
@@ -201808,6 +205016,14 @@
         "actual_price": 147.99,
         "monthly_accuracy_pct": 85.95,
         "target_progress_pct": -50.89
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 172.27,
+        "actual_price": 147.99,
+        "monthly_accuracy_pct": 85.9,
+        "target_progress_pct": -50.89
       }
     ]
   },
@@ -202299,6 +205515,14 @@
         "expected_price": 153.95,
         "actual_price": 133.72,
         "monthly_accuracy_pct": 86.86,
+        "target_progress_pct": -75.89
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 154.01,
+        "actual_price": 133.72,
+        "monthly_accuracy_pct": 86.83,
         "target_progress_pct": -75.89
       }
     ]
@@ -202800,6 +206024,14 @@
         "actual_price": 338.2,
         "monthly_accuracy_pct": 99.1,
         "target_progress_pct": 16.62
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 341.43,
+        "actual_price": 338.2,
+        "monthly_accuracy_pct": 99.06,
+        "target_progress_pct": 16.62
       }
     ]
   },
@@ -203300,6 +206532,14 @@
         "actual_price": 317.08,
         "monthly_accuracy_pct": 95.35,
         "target_progress_pct": 34.77
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 303.24,
+        "actual_price": 317.08,
+        "monthly_accuracy_pct": 95.43,
+        "target_progress_pct": 34.77
       }
     ]
   },
@@ -203792,6 +207032,14 @@
         "actual_price": 60.92,
         "monthly_accuracy_pct": 56.48,
         "target_progress_pct": -55.66
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 108.15,
+        "actual_price": 63.06,
+        "monthly_accuracy_pct": 58.31,
+        "target_progress_pct": -52.24
       }
     ]
   },
@@ -204291,6 +207539,14 @@
         "expected_price": 155.52,
         "actual_price": 166.93,
         "monthly_accuracy_pct": 92.67,
+        "target_progress_pct": 76.29
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 155.58,
+        "actual_price": 166.93,
+        "monthly_accuracy_pct": 92.7,
         "target_progress_pct": 76.29
       }
     ]
@@ -204792,6 +208048,14 @@
         "actual_price": 104.96,
         "monthly_accuracy_pct": 87.59,
         "target_progress_pct": 97.22
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 93.41,
+        "actual_price": 104.96,
+        "monthly_accuracy_pct": 87.64,
+        "target_progress_pct": 97.22
       }
     ]
   },
@@ -205291,6 +208555,14 @@
         "expected_price": 177.25,
         "actual_price": 119.63,
         "monthly_accuracy_pct": 67.49,
+        "target_progress_pct": -28.44
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 177.53,
+        "actual_price": 119.63,
+        "monthly_accuracy_pct": 67.38,
         "target_progress_pct": -28.44
       }
     ]
@@ -205792,6 +209064,14 @@
         "actual_price": 124.05,
         "monthly_accuracy_pct": 86.69,
         "target_progress_pct": -38.22
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 143.18,
+        "actual_price": 124.05,
+        "monthly_accuracy_pct": 86.64,
+        "target_progress_pct": -38.22
       }
     ]
   },
@@ -206291,6 +209571,14 @@
         "expected_price": 70.82,
         "actual_price": 70.85,
         "monthly_accuracy_pct": 99.96,
+        "target_progress_pct": 22.78
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 70.85,
+        "actual_price": 70.85,
+        "monthly_accuracy_pct": 100.0,
         "target_progress_pct": 22.78
       }
     ]
@@ -206792,6 +210080,14 @@
         "actual_price": 39.52,
         "monthly_accuracy_pct": 95.34,
         "target_progress_pct": -23.61
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 41.46,
+        "actual_price": 39.52,
+        "monthly_accuracy_pct": 95.31,
+        "target_progress_pct": -23.61
       }
     ]
   },
@@ -207291,6 +210587,14 @@
         "expected_price": 389.39,
         "actual_price": 430.33,
         "monthly_accuracy_pct": 89.49,
+        "target_progress_pct": 86.47
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 389.56,
+        "actual_price": 430.33,
+        "monthly_accuracy_pct": 89.53,
         "target_progress_pct": 86.47
       }
     ]
@@ -207792,6 +211096,14 @@
         "actual_price": 111.58,
         "monthly_accuracy_pct": 89.92,
         "target_progress_pct": 72.56
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 101.42,
+        "actual_price": 111.58,
+        "monthly_accuracy_pct": 89.98,
+        "target_progress_pct": 72.56
       }
     ]
   },
@@ -208291,6 +211603,14 @@
         "expected_price": 287.04,
         "actual_price": 264.38,
         "monthly_accuracy_pct": 92.11,
+        "target_progress_pct": -20.44
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 287.18,
+        "actual_price": 264.38,
+        "monthly_accuracy_pct": 92.06,
         "target_progress_pct": -20.44
       }
     ]
@@ -208792,6 +212112,14 @@
         "actual_price": 694.51,
         "monthly_accuracy_pct": 91.86,
         "target_progress_pct": 62.76
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 642.57,
+        "actual_price": 694.51,
+        "monthly_accuracy_pct": 91.92,
+        "target_progress_pct": 62.76
       }
     ]
   },
@@ -209291,6 +212619,14 @@
         "expected_price": 86.7,
         "actual_price": 81.81,
         "monthly_accuracy_pct": 94.36,
+        "target_progress_pct": -19.01
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 86.73,
+        "actual_price": 81.81,
+        "monthly_accuracy_pct": 94.33,
         "target_progress_pct": -19.01
       }
     ]
@@ -209792,6 +213128,14 @@
         "actual_price": 108.13,
         "monthly_accuracy_pct": 95.59,
         "target_progress_pct": -6.9
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 113.16,
+        "actual_price": 108.13,
+        "monthly_accuracy_pct": 95.55,
+        "target_progress_pct": -6.9
       }
     ]
   },
@@ -210283,6 +213627,14 @@
         "expected_price": 367.37,
         "actual_price": 461.91,
         "monthly_accuracy_pct": 74.26,
+        "target_progress_pct": 76.38
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 367.78,
+        "actual_price": 461.91,
+        "monthly_accuracy_pct": 74.41,
         "target_progress_pct": 76.38
       }
     ]
@@ -210784,6 +214136,14 @@
         "actual_price": 110.13,
         "monthly_accuracy_pct": 99.38,
         "target_progress_pct": 18.23
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 110.86,
+        "actual_price": 110.13,
+        "monthly_accuracy_pct": 99.34,
+        "target_progress_pct": 18.23
       }
     ]
   },
@@ -211276,6 +214636,14 @@
         "actual_price": 28.91,
         "monthly_accuracy_pct": 82.09,
         "target_progress_pct": -84.72
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 35.23,
+        "actual_price": 28.91,
+        "monthly_accuracy_pct": 82.05,
+        "target_progress_pct": -84.72
       }
     ]
   },
@@ -211767,6 +215135,14 @@
         "expected_price": 150.4,
         "actual_price": 140.14,
         "monthly_accuracy_pct": 93.18,
+        "target_progress_pct": -0.02
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 150.52,
+        "actual_price": 140.14,
+        "monthly_accuracy_pct": 93.1,
         "target_progress_pct": -0.02
       }
     ]
@@ -212268,6 +215644,14 @@
         "actual_price": 155.28,
         "monthly_accuracy_pct": 93.15,
         "target_progress_pct": 71.33
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 145.37,
+        "actual_price": 155.28,
+        "monthly_accuracy_pct": 93.19,
+        "target_progress_pct": 71.33
       }
     ]
   },
@@ -212768,6 +216152,14 @@
         "actual_price": 138.73,
         "monthly_accuracy_pct": 98.48,
         "target_progress_pct": 12.47
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 140.92,
+        "actual_price": 138.73,
+        "monthly_accuracy_pct": 98.44,
+        "target_progress_pct": 12.47
       }
     ]
   },
@@ -213259,6 +216651,14 @@
         "expected_price": 636.29,
         "actual_price": 627.51,
         "monthly_accuracy_pct": 98.62,
+        "target_progress_pct": 12.46
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 636.52,
+        "actual_price": 627.51,
+        "monthly_accuracy_pct": 98.58,
         "target_progress_pct": 12.46
       }
     ]
@@ -213760,6 +217160,14 @@
         "actual_price": 359.54,
         "monthly_accuracy_pct": 85.65,
         "target_progress_pct": 56.62
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 314.72,
+        "actual_price": 359.54,
+        "monthly_accuracy_pct": 85.76,
+        "target_progress_pct": 56.62
       }
     ]
   },
@@ -214259,6 +217667,14 @@
         "expected_price": 150.06,
         "actual_price": 175.15,
         "monthly_accuracy_pct": 83.28,
+        "target_progress_pct": 181.36
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 150.11,
+        "actual_price": 175.15,
+        "monthly_accuracy_pct": 83.32,
         "target_progress_pct": 181.36
       }
     ]
@@ -214760,6 +218176,14 @@
         "actual_price": 356.01,
         "monthly_accuracy_pct": 83.02,
         "target_progress_pct": -67.83
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 429.02,
+        "actual_price": 356.01,
+        "monthly_accuracy_pct": 82.98,
+        "target_progress_pct": -67.83
       }
     ]
   },
@@ -215259,6 +218683,14 @@
         "expected_price": 263.86,
         "actual_price": 275.03,
         "monthly_accuracy_pct": 95.77,
+        "target_progress_pct": 44.65
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 263.99,
+        "actual_price": 275.03,
+        "monthly_accuracy_pct": 95.82,
         "target_progress_pct": 44.65
       }
     ]
@@ -215760,6 +219192,14 @@
         "actual_price": 290.05,
         "monthly_accuracy_pct": 92.89,
         "target_progress_pct": 76.08
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 270.89,
+        "actual_price": 290.05,
+        "monthly_accuracy_pct": 92.93,
+        "target_progress_pct": 76.08
       }
     ]
   },
@@ -216259,6 +219699,14 @@
         "expected_price": 39.37,
         "actual_price": 33.33,
         "monthly_accuracy_pct": 84.66,
+        "target_progress_pct": -104.64
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 39.38,
+        "actual_price": 33.33,
+        "monthly_accuracy_pct": 84.63,
         "target_progress_pct": -104.64
       }
     ]
@@ -216760,6 +220208,14 @@
         "actual_price": 69.83,
         "monthly_accuracy_pct": 97.22,
         "target_progress_pct": 42.95
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 67.97,
+        "actual_price": 69.83,
+        "monthly_accuracy_pct": 97.26,
+        "target_progress_pct": 42.95
       }
     ]
   },
@@ -217259,6 +220715,14 @@
         "expected_price": 570.77,
         "actual_price": 532.75,
         "monthly_accuracy_pct": 93.34,
+        "target_progress_pct": -12.02
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 571.06,
+        "actual_price": 532.75,
+        "monthly_accuracy_pct": 93.29,
         "target_progress_pct": -12.02
       }
     ]
@@ -217760,6 +221224,14 @@
         "actual_price": 243.98,
         "monthly_accuracy_pct": 90.82,
         "target_progress_pct": 93.38
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 223.54,
+        "actual_price": 243.98,
+        "monthly_accuracy_pct": 90.86,
+        "target_progress_pct": 93.38
       }
     ]
   },
@@ -218259,6 +221731,14 @@
         "expected_price": 235.69,
         "actual_price": 235.0,
         "monthly_accuracy_pct": 99.71,
+        "target_progress_pct": 20.5
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 235.78,
+        "actual_price": 235.0,
+        "monthly_accuracy_pct": 99.67,
         "target_progress_pct": 20.5
       }
     ]
@@ -218760,6 +222240,14 @@
         "actual_price": 1448.99,
         "monthly_accuracy_pct": 94.72,
         "target_progress_pct": 53.82
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 1376.87,
+        "actual_price": 1448.99,
+        "monthly_accuracy_pct": 94.76,
+        "target_progress_pct": 53.82
       }
     ]
   },
@@ -219251,6 +222739,14 @@
         "expected_price": 15.36,
         "actual_price": 15.04,
         "monthly_accuracy_pct": 97.9,
+        "target_progress_pct": 9.77
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 15.37,
+        "actual_price": 15.04,
+        "monthly_accuracy_pct": 97.85,
         "target_progress_pct": 9.77
       }
     ]
@@ -219752,6 +223248,14 @@
         "actual_price": 424.05,
         "monthly_accuracy_pct": 78.22,
         "target_progress_pct": 168.57
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 348.35,
+        "actual_price": 424.05,
+        "monthly_accuracy_pct": 78.27,
+        "target_progress_pct": 168.57
       }
     ]
   },
@@ -220251,6 +223755,14 @@
         "expected_price": 193.91,
         "actual_price": 203.96,
         "monthly_accuracy_pct": 94.82,
+        "target_progress_pct": 50.56
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 194.0,
+        "actual_price": 203.96,
+        "monthly_accuracy_pct": 94.87,
         "target_progress_pct": 50.56
       }
     ]
@@ -220752,6 +224264,14 @@
         "actual_price": 87.44,
         "monthly_accuracy_pct": 98.44,
         "target_progress_pct": 34.01
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 86.13,
+        "actual_price": 87.44,
+        "monthly_accuracy_pct": 98.48,
+        "target_progress_pct": 34.01
       }
     ]
   },
@@ -221251,6 +224771,14 @@
         "expected_price": 15.5,
         "actual_price": 11.32,
         "monthly_accuracy_pct": 73.01,
+        "target_progress_pct": -80.68
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 15.52,
+        "actual_price": 11.32,
+        "monthly_accuracy_pct": 72.96,
         "target_progress_pct": -80.68
       }
     ]
@@ -221752,6 +225280,14 @@
         "actual_price": 218.39,
         "monthly_accuracy_pct": 95.63,
         "target_progress_pct": 45.39
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 209.34,
+        "actual_price": 218.39,
+        "monthly_accuracy_pct": 95.68,
+        "target_progress_pct": 45.39
       }
     ]
   },
@@ -222251,6 +225787,14 @@
         "expected_price": 595.27,
         "actual_price": 656.21,
         "monthly_accuracy_pct": 89.76,
+        "target_progress_pct": 83.69
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 595.53,
+        "actual_price": 656.21,
+        "monthly_accuracy_pct": 89.81,
         "target_progress_pct": 83.69
       }
     ]
@@ -222752,6 +226296,14 @@
         "actual_price": 188.05,
         "monthly_accuracy_pct": 99.75,
         "target_progress_pct": 24.9
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 187.64,
+        "actual_price": 188.05,
+        "monthly_accuracy_pct": 99.78,
+        "target_progress_pct": 24.9
       }
     ]
   },
@@ -223252,6 +226804,14 @@
         "actual_price": 484.15,
         "monthly_accuracy_pct": 89.11,
         "target_progress_pct": 58.89
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 436.91,
+        "actual_price": 484.15,
+        "monthly_accuracy_pct": 89.19,
+        "target_progress_pct": 58.89
       }
     ]
   },
@@ -223743,6 +227303,14 @@
         "expected_price": 291.94,
         "actual_price": 289.22,
         "monthly_accuracy_pct": 99.07,
+        "target_progress_pct": 17.87
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 292.12,
+        "actual_price": 289.22,
+        "monthly_accuracy_pct": 99.01,
         "target_progress_pct": 17.87
       }
     ]
@@ -224244,6 +227812,14 @@
         "actual_price": 665.79,
         "monthly_accuracy_pct": 90.85,
         "target_progress_pct": -15.35
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 733.32,
+        "actual_price": 665.79,
+        "monthly_accuracy_pct": 90.79,
+        "target_progress_pct": -15.35
       }
     ]
   },
@@ -224743,6 +228319,14 @@
         "expected_price": 554.08,
         "actual_price": 712.04,
         "monthly_accuracy_pct": 71.49,
+        "target_progress_pct": 212.8
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 554.3,
+        "actual_price": 712.05,
+        "monthly_accuracy_pct": 71.54,
         "target_progress_pct": 212.8
       }
     ]
@@ -225244,6 +228828,14 @@
         "actual_price": 528.14,
         "monthly_accuracy_pct": 92.07,
         "target_progress_pct": 98.58
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 489.46,
+        "actual_price": 528.14,
+        "monthly_accuracy_pct": 92.1,
+        "target_progress_pct": 98.58
       }
     ]
   },
@@ -225735,6 +229327,14 @@
         "expected_price": 25.52,
         "actual_price": 25.45,
         "monthly_accuracy_pct": 99.72,
+        "target_progress_pct": 20.41
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 25.53,
+        "actual_price": 25.45,
+        "monthly_accuracy_pct": 99.69,
         "target_progress_pct": 20.41
       }
     ]
@@ -226236,6 +229836,14 @@
         "actual_price": 312.3,
         "monthly_accuracy_pct": 91.41,
         "target_progress_pct": 90.19
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 287.69,
+        "actual_price": 312.3,
+        "monthly_accuracy_pct": 91.45,
+        "target_progress_pct": 90.19
       }
     ]
   },
@@ -226735,6 +230343,14 @@
         "expected_price": 36.59,
         "actual_price": 37.75,
         "monthly_accuracy_pct": 96.83,
+        "target_progress_pct": 38.23
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 36.61,
+        "actual_price": 37.75,
+        "monthly_accuracy_pct": 96.88,
         "target_progress_pct": 38.23
       }
     ]
@@ -227236,6 +230852,14 @@
         "actual_price": 43.76,
         "monthly_accuracy_pct": 96.39,
         "target_progress_pct": -0.86
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 45.42,
+        "actual_price": 43.76,
+        "monthly_accuracy_pct": 96.36,
+        "target_progress_pct": -0.86
       }
     ]
   },
@@ -227735,6 +231359,14 @@
         "expected_price": 107.73,
         "actual_price": 109.56,
         "monthly_accuracy_pct": 98.3,
+        "target_progress_pct": 37.95
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 107.76,
+        "actual_price": 109.56,
+        "monthly_accuracy_pct": 98.33,
         "target_progress_pct": 37.95
       }
     ]
@@ -228236,6 +231868,14 @@
         "actual_price": 104.67,
         "monthly_accuracy_pct": 95.8,
         "target_progress_pct": 55.43
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 100.48,
+        "actual_price": 104.67,
+        "monthly_accuracy_pct": 95.83,
+        "target_progress_pct": 55.43
       }
     ]
   },
@@ -228727,6 +232367,14 @@
         "expected_price": 200.2,
         "actual_price": 97.38,
         "monthly_accuracy_pct": 48.64,
+        "target_progress_pct": -116.8
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 200.39,
+        "actual_price": 97.38,
+        "monthly_accuracy_pct": 48.6,
         "target_progress_pct": -116.8
       }
     ]
@@ -229228,6 +232876,14 @@
         "actual_price": 287.73,
         "monthly_accuracy_pct": 95.35,
         "target_progress_pct": 45.21
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 275.08,
+        "actual_price": 287.73,
+        "monthly_accuracy_pct": 95.4,
+        "target_progress_pct": 45.21
       }
     ]
   },
@@ -229727,6 +233383,14 @@
         "expected_price": 67.36,
         "actual_price": 65.44,
         "monthly_accuracy_pct": 97.16,
+        "target_progress_pct": 1.02
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 67.38,
+        "actual_price": 65.44,
+        "monthly_accuracy_pct": 97.12,
         "target_progress_pct": 1.02
       }
     ]
@@ -230228,6 +233892,14 @@
         "actual_price": 66.46,
         "monthly_accuracy_pct": 94.62,
         "target_progress_pct": 65.82
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 63.09,
+        "actual_price": 66.46,
+        "monthly_accuracy_pct": 94.66,
+        "target_progress_pct": 65.82
       }
     ]
   },
@@ -230728,6 +234400,14 @@
         "actual_price": 228.38,
         "monthly_accuracy_pct": 93.5,
         "target_progress_pct": 69.04
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 214.52,
+        "actual_price": 228.38,
+        "monthly_accuracy_pct": 93.54,
+        "target_progress_pct": 69.04
       }
     ]
   },
@@ -231219,6 +234899,14 @@
         "expected_price": 133.74,
         "actual_price": 73.2,
         "monthly_accuracy_pct": 54.73,
+        "target_progress_pct": -86.11
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 133.88,
+        "actual_price": 73.2,
+        "monthly_accuracy_pct": 54.68,
         "target_progress_pct": -86.11
       }
     ]
@@ -231720,6 +235408,14 @@
         "actual_price": 710.59,
         "monthly_accuracy_pct": 91.0,
         "target_progress_pct": -41.58
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 781.12,
+        "actual_price": 710.59,
+        "monthly_accuracy_pct": 90.97,
+        "target_progress_pct": -41.58
       }
     ]
   },
@@ -232219,6 +235915,14 @@
         "expected_price": 27.06,
         "actual_price": 21.88,
         "monthly_accuracy_pct": 80.87,
+        "target_progress_pct": -72.84
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 27.07,
+        "actual_price": 21.88,
+        "monthly_accuracy_pct": 80.83,
         "target_progress_pct": -72.84
       }
     ]
@@ -232720,6 +236424,14 @@
         "actual_price": 116.13,
         "monthly_accuracy_pct": 92.04,
         "target_progress_pct": 74.5
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 107.61,
+        "actual_price": 116.13,
+        "monthly_accuracy_pct": 92.08,
+        "target_progress_pct": 74.5
       }
     ]
   },
@@ -233220,6 +236932,14 @@
         "actual_price": 77.15,
         "monthly_accuracy_pct": 78.89,
         "target_progress_pct": -65.08
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 97.86,
+        "actual_price": 77.15,
+        "monthly_accuracy_pct": 78.84,
+        "target_progress_pct": -65.08
       }
     ]
   },
@@ -233711,6 +237431,14 @@
         "expected_price": 79.36,
         "actual_price": 71.04,
         "monthly_accuracy_pct": 89.52,
+        "target_progress_pct": -16.03
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 79.41,
+        "actual_price": 71.04,
+        "monthly_accuracy_pct": 89.46,
         "target_progress_pct": -16.03
       }
     ]
@@ -234212,6 +237940,14 @@
         "actual_price": 360.56,
         "monthly_accuracy_pct": 66.05,
         "target_progress_pct": -111.5
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 546.21,
+        "actual_price": 360.56,
+        "monthly_accuracy_pct": 66.01,
+        "target_progress_pct": -111.5
       }
     ]
   },
@@ -234703,6 +238439,14 @@
         "expected_price": 240.43,
         "actual_price": 271.62,
         "monthly_accuracy_pct": 87.03,
+        "target_progress_pct": 41.62
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 240.77,
+        "actual_price": 271.62,
+        "monthly_accuracy_pct": 87.19,
         "target_progress_pct": 41.62
       }
     ]
@@ -235203,6 +238947,14 @@
         "expected_price": 93.08,
         "actual_price": 88.89,
         "monthly_accuracy_pct": 95.49,
+        "target_progress_pct": -11.11
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 93.12,
+        "actual_price": 88.89,
+        "monthly_accuracy_pct": 95.46,
         "target_progress_pct": -11.11
       }
     ]
@@ -236180,6 +239932,14 @@
         "actual_price": 78.12,
         "monthly_accuracy_pct": 90.55,
         "target_progress_pct": -29.37
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 86.32,
+        "actual_price": 78.12,
+        "monthly_accuracy_pct": 90.5,
+        "target_progress_pct": -29.37
       }
     ]
   },
@@ -236679,6 +240439,14 @@
         "expected_price": 179.48,
         "actual_price": 189.4,
         "monthly_accuracy_pct": 94.47,
+        "target_progress_pct": 59.95
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 179.55,
+        "actual_price": 189.4,
+        "monthly_accuracy_pct": 94.51,
         "target_progress_pct": 59.95
       }
     ]
@@ -237180,6 +240948,14 @@
         "actual_price": 561.14,
         "monthly_accuracy_pct": 93.89,
         "target_progress_pct": 75.24
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 528.99,
+        "actual_price": 561.14,
+        "monthly_accuracy_pct": 93.92,
+        "target_progress_pct": 75.24
       }
     ]
   },
@@ -237679,6 +241455,14 @@
         "expected_price": 101.28,
         "actual_price": 113.48,
         "monthly_accuracy_pct": 87.95,
+        "target_progress_pct": 124.73
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 101.31,
+        "actual_price": 113.48,
+        "monthly_accuracy_pct": 87.99,
         "target_progress_pct": 124.73
       }
     ]
@@ -238180,6 +241964,14 @@
         "actual_price": 1697.7,
         "monthly_accuracy_pct": 78.08,
         "target_progress_pct": 168.03
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 1393.05,
+        "actual_price": 1697.7,
+        "monthly_accuracy_pct": 78.13,
+        "target_progress_pct": 168.03
       }
     ]
   },
@@ -238680,6 +242472,14 @@
         "actual_price": 67.23,
         "monthly_accuracy_pct": 76.97,
         "target_progress_pct": -143.87
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 87.37,
+        "actual_price": 67.23,
+        "monthly_accuracy_pct": 76.94,
+        "target_progress_pct": -143.87
       }
     ]
   },
@@ -239171,6 +242971,14 @@
         "expected_price": 320.8,
         "actual_price": 368.93,
         "monthly_accuracy_pct": 85.0,
+        "target_progress_pct": 136.11
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 320.91,
+        "actual_price": 368.93,
+        "monthly_accuracy_pct": 85.04,
         "target_progress_pct": 136.11
       }
     ]
@@ -239672,6 +243480,14 @@
         "actual_price": 245.87,
         "monthly_accuracy_pct": 98.98,
         "target_progress_pct": 32.14
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 243.45,
+        "actual_price": 245.87,
+        "monthly_accuracy_pct": 99.01,
+        "target_progress_pct": 32.14
       }
     ]
   },
@@ -240171,6 +243987,14 @@
         "expected_price": 32.48,
         "actual_price": 33.11,
         "monthly_accuracy_pct": 98.05,
+        "target_progress_pct": 35.77
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 32.49,
+        "actual_price": 33.11,
+        "monthly_accuracy_pct": 98.09,
         "target_progress_pct": 35.77
       }
     ]
@@ -240672,6 +244496,14 @@
         "actual_price": 94.85,
         "monthly_accuracy_pct": 95.36,
         "target_progress_pct": 59.95
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 90.67,
+        "actual_price": 94.85,
+        "monthly_accuracy_pct": 95.39,
+        "target_progress_pct": 59.95
       }
     ]
   },
@@ -241171,6 +245003,14 @@
         "expected_price": 109.18,
         "actual_price": 98.3,
         "monthly_accuracy_pct": 90.04,
+        "target_progress_pct": -47.86
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 109.22,
+        "actual_price": 98.3,
+        "monthly_accuracy_pct": 90.0,
         "target_progress_pct": -47.86
       }
     ]
@@ -241672,6 +245512,14 @@
         "actual_price": 20.77,
         "monthly_accuracy_pct": 87.17,
         "target_progress_pct": -62.85
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 23.84,
+        "actual_price": 20.77,
+        "monthly_accuracy_pct": 87.14,
+        "target_progress_pct": -62.85
       }
     ]
   },
@@ -242171,6 +246019,14 @@
         "expected_price": 222.05,
         "actual_price": 229.2,
         "monthly_accuracy_pct": 96.78,
+        "target_progress_pct": 44.47
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 222.13,
+        "actual_price": 229.2,
+        "monthly_accuracy_pct": 96.82,
         "target_progress_pct": 44.47
       }
     ]
@@ -242672,6 +246528,14 @@
         "actual_price": 424.76,
         "monthly_accuracy_pct": 86.59,
         "target_progress_pct": 75.12
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 374.76,
+        "actual_price": 424.76,
+        "monthly_accuracy_pct": 86.66,
+        "target_progress_pct": 75.12
       }
     ]
   },
@@ -243171,6 +247035,14 @@
         "expected_price": 98.42,
         "actual_price": 90.63,
         "monthly_accuracy_pct": 92.09,
+        "target_progress_pct": -36.42
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 98.45,
+        "actual_price": 90.63,
+        "monthly_accuracy_pct": 92.06,
         "target_progress_pct": -36.42
       }
     ]
@@ -243672,6 +247544,14 @@
         "actual_price": 53.61,
         "monthly_accuracy_pct": 95.64,
         "target_progress_pct": 50.95
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 51.39,
+        "actual_price": 53.61,
+        "monthly_accuracy_pct": 95.68,
+        "target_progress_pct": 50.95
       }
     ]
   },
@@ -244171,6 +248051,14 @@
         "expected_price": 108.29,
         "actual_price": 109.4,
         "monthly_accuracy_pct": 98.98,
+        "target_progress_pct": 28.97
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 108.34,
+        "actual_price": 109.4,
+        "monthly_accuracy_pct": 99.02,
         "target_progress_pct": 28.97
       }
     ]
@@ -244672,6 +248560,14 @@
         "actual_price": 250.74,
         "monthly_accuracy_pct": 97.51,
         "target_progress_pct": 38.66
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 244.75,
+        "actual_price": 250.74,
+        "monthly_accuracy_pct": 97.55,
+        "target_progress_pct": 38.66
       }
     ]
   },
@@ -245171,6 +249067,14 @@
         "expected_price": 89.31,
         "actual_price": 84.87,
         "monthly_accuracy_pct": 95.03,
+        "target_progress_pct": -11.29
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 89.34,
+        "actual_price": 84.87,
+        "monthly_accuracy_pct": 95.0,
         "target_progress_pct": -11.29
       }
     ]
@@ -245672,6 +249576,14 @@
         "actual_price": 323.63,
         "monthly_accuracy_pct": 95.63,
         "target_progress_pct": 57.6
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 310.2,
+        "actual_price": 323.63,
+        "monthly_accuracy_pct": 95.67,
+        "target_progress_pct": 57.6
       }
     ]
   },
@@ -246171,6 +250083,14 @@
         "expected_price": 943.1,
         "actual_price": 1095.26,
         "monthly_accuracy_pct": 83.87,
+        "target_progress_pct": 149.0
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 943.42,
+        "actual_price": 1095.26,
+        "monthly_accuracy_pct": 83.91,
         "target_progress_pct": 149.0
       }
     ]
@@ -246672,6 +250592,14 @@
         "actual_price": 73.83,
         "monthly_accuracy_pct": 96.37,
         "target_progress_pct": -2.94
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 76.64,
+        "actual_price": 73.83,
+        "monthly_accuracy_pct": 96.33,
+        "target_progress_pct": -2.94
       }
     ]
   },
@@ -247171,6 +251099,14 @@
         "expected_price": 300.54,
         "actual_price": 303.1,
         "monthly_accuracy_pct": 99.15,
+        "target_progress_pct": 27.98
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 300.66,
+        "actual_price": 303.1,
+        "monthly_accuracy_pct": 99.19,
         "target_progress_pct": 27.98
       }
     ]
@@ -247672,6 +251608,14 @@
         "actual_price": 126.04,
         "monthly_accuracy_pct": 85.21,
         "target_progress_pct": 162.93
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 109.83,
+        "actual_price": 126.04,
+        "monthly_accuracy_pct": 85.24,
+        "target_progress_pct": 162.93
       }
     ]
   },
@@ -248172,6 +252116,14 @@
         "actual_price": 111.99,
         "monthly_accuracy_pct": 82.46,
         "target_progress_pct": 195.76
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 95.3,
+        "actual_price": 111.99,
+        "monthly_accuracy_pct": 82.49,
+        "target_progress_pct": 195.76
       }
     ]
   },
@@ -248663,6 +252615,14 @@
         "expected_price": 163.52,
         "actual_price": 245.96,
         "monthly_accuracy_pct": 49.58,
+        "target_progress_pct": 109.45
+      },
+      {
+        "date": "2026-12-04",
+        "month_number": 2.89,
+        "expected_price": 163.74,
+        "actual_price": 245.96,
+        "monthly_accuracy_pct": 49.79,
         "target_progress_pct": 109.45
       }
     ]
