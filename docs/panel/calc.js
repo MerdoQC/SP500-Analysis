@@ -30,6 +30,14 @@
       for (const t of tickers) out[sectorOf(t)] = (out[sectorOf(t)] || 0) + 100 / tickers.length;
       return Object.entries(out).sort((a, b) => b[1] - a[1]);
     },
+    /* Bir hissenin yöntem karnesi. `cells`: yöntem başına [sinyal, doğru, şans düzeyi]. */
+    methodTable(methods, cells, calibration, minimum) {
+      return Object.keys(methods).map((method, k) => {
+        const [signals, right, usual] = cells.slice(3 * k, 3 * k + 3), enough = signals >= minimum;
+        const past = signals ? right / signals * 100 : null, bin = enough ? calibration.find(b => past >= b.from && (past < b.to || b.to === 100)) : null;
+        return { method, signals, right, usual: signals ? usual : null, past, enough, expected: bin?.actual_pct ?? null };
+      }).sort((a, b) => b.enough - a.enough || (b.past ?? -1) - (a.past ?? -1) || b.signals - a.signals);
+    },
     indexed(series, start) { const base = series[start]; return series.slice(start).map(v => v == null || !base ? null : (v / base - 1) * 100); }
   };
   if (typeof module !== "undefined") module.exports = calc; else root.Calc = calc;

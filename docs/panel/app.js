@@ -9,7 +9,7 @@ const colored = (v, d) => `<span class="${tone(v)}">${pct(v, d)}</span>`;
 const day = d => d ? new Date(d.slice(0, 10) + "T12:00:00").toLocaleDateString("tr-TR", { day: "numeric", month: "short", year: "numeric" }) : "—";
 const COLORS = ["var(--s1)", "var(--s2)", "var(--s3)"];
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem("sp500." + k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem("sp500." + k, JSON.stringify(v)); } catch { /* gizli sekme */ } } };
-let rows = [], by = {}, perf, prices, model;
+let rows = [], by = {}, perf, prices, model, patterns;
 let watch = store.get("watch", []);
 const state = { q: "", cat: "", sector: "", onlyWatch: false, sort: "sp500_rank", desc: false, picked: null, sim: store.get("sim", null), cmp: store.get("cmp", null), start: 0, amount: 10000 };
 
@@ -70,8 +70,10 @@ function detail() {
   ${r.targets_invalid_reason ? `<p class="note">⚠ Hedef fiyatlar geçersiz: ${esc(r.targets_invalid_reason)}</p>` : ""}
   ${tiles([["Fiyat", usd(r.current_price)], ["Analist hedefi", usd(r.analyst_target_price)], ["Temel hedef", usd(r.fundamental_target_price)], ["Genel puan", num(r.final_score)]])}
   ${p ? lineChart(prices.dates, [{ name: "Kapanış", values: p, color: "var(--s1)" }], "$") : ""}
+  <details class="ta" ${state.taOpen ? "open" : ""}><summary>Teknik analiz: hangi yöntem ne kadar tuttu?</summary><div id="ta"></div></details>
   <h3>Puanın bileşenleri (0–100)</h3>${bars(parts.map(([name, v]) => ({ name, value: v ?? 0, text: num(v) })))}
   <h3>Göstergeler</h3><table><tbody>${[["İleri F/K", num(r.forward_pe)], ["Nakit akışı verimi", pct(r.fcf_yield_pct)], ["Hasılat büyümesi", pct(r.revenue_growth_pct)], ["Net marj", pct(r.net_margin_pct)], ["12 ay oynaklık", "%" + num(r.volatility_12m_pct)], ["12 ay en büyük düşüş", pct(r.max_drawdown_12m_pct)], ["Net borç / FAVÖK", num(r.net_debt_ebitda, 2)], ["Analist sayısı", num(r.analyst_count, 0)]].map(([a, b]) => `<tr><td>${a}</td><td>${b}</td></tr>`).join("")}</tbody></table>`;
+  const ta = $("details.ta"); ta.ontoggle = () => { state.taOpen = ta.open; store.set("taOpen", ta.open); if (ta.open) stockTechnical(r.ticker); };
 }
 const options = (list, sel, all) => `<option value="">${all}</option>` + list.map(v => `<option ${v === sel ? "selected" : ""}>${esc(v)}</option>`).join("");
 function hisseler() {
@@ -105,6 +107,53 @@ function karne() {
     <h3>Seçilen adayın yayın koşulları</h3><p>${Object.entries(m.gate.checks).map(([k, ok]) => `${ok ? "✓" : "✗"} ${esc(k)}`).join(" · ")}</p><p class="muted">Uyum: tahmin sırası ile gerçek sıra arasındaki korelasyon. 0 rastgeledir; 0,02–0,05 bu alanda anlamlı sayılır.</p></section>`;
   }
   view.innerHTML = html;
+}
+
+/* ---------- teknik analiz ---------- */
+state.term = store.get("term", "ay"); state.window = store.get("window", "1y"); state.taOpen = store.get("taOpen", false);
+let technical = null, active = null, loading = null;
+const loadTechnical = () => loading ??= Promise.all(["technical.json", "signals.json"].map(async f => { const r = await fetch(`../${f}`, { cache: "no-cache" }); if (!r.ok) throw Error(f); return r.json(); })).then(([a, b]) => { technical = a; active = b; }).catch(e => { loading = null; throw e; });
+const taSelects = () => `<div class="controls"><label>Sinyalden sonra<select data-ta="term">${Object.entries(technical.terms).map(([k, t]) => `<option value="${k}" ${k === state.term ? "selected" : ""}>${esc(t.label)} (${esc(t.chart)})</option>`).join("")}</select></label><label>İncelenen dönem<select data-ta="window">${Object.entries(technical.windows).map(([k, n]) => `<option value="${k}" ${k === state.window ? "selected" : ""}>${esc(n)}</option>`).join("")}</select></label></div>`;
+const direction = d => d > 0 ? '<span class="up">▲ yükseliş</span>' : '<span class="down">▼ düşüş</span>';
+function stockTechnical(ticker) {
+  const box = $("#ta"); if (!box) return;
+  if (!technical) { box.innerHTML = '<p class="muted">Yükleniyor…</p>'; loadTechnical().then(() => state.picked === ticker && stockTechnical(ticker)).catch(() => { box.innerHTML = '<p class="muted">Teknik analiz verisi henüz yok. "Tümünü güncelle" tuşu hazırlar.</p>'; }); return; }
+  const cells = technical.stocks[ticker]?.[state.term]?.[state.window];
+  if (!cells) { box.innerHTML = '<p class="muted">Bu hissenin fiyat geçmişi yetersiz.</p>'; return; }
+  const chart = state.term === "uc_ay" ? "haftalik" : "gunluk", list = Calc.methodTable(technical.methods, cells, technical.calibration[state.term][state.window], technical.min_signals);
+  const now = Object.fromEntries((active.signals[ticker] || []).filter(s => s[1] === chart).map(s => [s[0], s])), live = list.filter(x => now[x.method]), test = technical.best_pick_test[state.term][state.window], top = list[0];
+  box.innerHTML = `${taSelects()}
+  ${top.enough ? `<p>Bu dönemde en çok tutan: <b>${esc(technical.methods[top.method])}</b>, ${top.signals} sinyalin ${top.right}'i doğru (%${num(top.past, 0)}).${top.expected == null ? "" : ` Benzer başarı gösterenler sonraki 3 ayda <b>%${num(top.expected, 0)}</b> tuttu.`}</p>` : `<p>Bu dönemde hiçbir yöntem en az ${technical.min_signals} sinyal vermedi. Daha uzun bir dönem seçin.</p>`}
+  <h3>Son 5 seanstaki sinyaller</h3>${live.length ? `<ul class="plain">${live.map(x => `<li>${direction(now[x.method][2])} · ${esc(technical.methods[x.method])} <span class="muted">${day(now[x.method][3])}${x.expected == null ? ", geçmişi az" : `, gerçekçi beklenti %${num(x.expected, 0)}`}</span></li>`).join("")}</ul>` : '<p class="muted">Yok.</p>'}
+  <div class="scroll"><table><thead><tr><th>Yöntem</th><th>Geçmiş doğruluk</th><th>Şans düzeyi</th><th>Gerçekçi beklenti</th></tr></thead><tbody>${list.map(x => `<tr><td style="white-space:normal">${esc(technical.methods[x.method])}</td><td>${x.enough ? `<b>%${num(x.past, 0)}</b>` : x.signals ? '<span class="muted">az örnek</span>' : "—"}${x.signals ? `<span class="name">${x.right} / ${x.signals}</span>` : ""}</td><td>${x.usual == null ? "—" : "%" + num(x.usual, 0)}</td><td>${x.expected == null ? "—" : "%" + num(x.expected, 0)}</td></tr>`).join("")}</tbody></table></div>
+  <p class="muted" style="margin-top:8px"><b>Şans düzeyi</b>: aynı yönde rastgele işlem yapılsa tutacak oran. <b>Gerçekçi beklenti</b>: geçmişi bu kadar iyi olan yöntemlerin sonraki 3 ayda gerçekten tutma oranı.${test ? ` Her hissenin en iyi yöntemi geçmişte ortalama %${num(test.past_pct, 0)}, sonrasında %${num(test.next_pct, 0)} tuttu.` : ""}</p>`;
+}
+document.addEventListener("change", e => { const k = e.target.dataset?.ta; if (!k) return; state[k] = e.target.value; store.set(k, e.target.value); location.hash === "#teknik" ? teknik() : stockTechnical(state.picked); });
+function teknik() {
+  if (!technical) { view.innerHTML = '<section class="card"><p>Yükleniyor…</p></section>'; loadTechnical().then(() => location.hash === "#teknik" && teknik()).catch(() => { view.innerHTML = '<section class="card"><h2>Teknik yöntemler</h2><p>Karne henüz hazırlanmadı. "Tümünü güncelle" tuşu hazırlar.</p></section>'; }); return; }
+  const list = technical.ranking[state.term][state.window], test = technical.best_pick_test[state.term][state.window], sure = list.filter(x => x.reliable && x.accuracy_pct > x.usual_pct), bins = technical.calibration[state.term][state.window].filter(b => b.actual_pct != null);
+  view.innerHTML = `<section class="card"><h2>${sure.length ? `${sure.length} yöntem şanstan belirgin iyi` : "Bu seçimde şanstan belirgin iyi yöntem yok"}</h2><p class="muted">${Object.keys(technical.methods).length} yöntem, ${num(Object.keys(technical.stocks).length, 0)} hisse, ${day(technical.session)} itibarıyla.</p>${taSelects()}
+  <div class="scroll free"><table><thead><tr><th>Yöntem</th><th>Doğruluk</th><th>Şans düzeyi</th><th>Fark (puan)</th><th>Sinyal</th></tr></thead><tbody>${list.map(x => { const gap = x.accuracy_pct - x.usual_pct; return `<tr><td>${esc(technical.methods[x.method])}${x.reliable ? ' <span class="tag">güvenilir fark</span>' : ""}</td><td>%${num(x.accuracy_pct)}</td><td>%${num(x.usual_pct)}</td><td class="${tone(gap)}">${gap > 0 ? "+" : gap < 0 ? "−" : ""}${num(Math.abs(gap))}</td><td>${num(x.signals, 0)}</td></tr>`; }).join("")}</tbody></table></div></section>
+  <section class="card"><h2>Geçmişte %80 tutan yöntem sonra da tutuyor mu?</h2>${test ? `<p>Her hissenin o güne kadarki en iyi yöntemi seçildi. Geçmişte ortalama <b>%${num(test.past_pct)}</b> tutmuştu, sonraki 3 ayda <b>%${num(test.next_pct)}</b> tuttu. Şans düzeyi %${num(test.usual_pct)}.</p>` : ""}
+  <div class="scroll free"><table><thead><tr><th>Geçmiş doğruluk</th><th>Sonraki 3 ayda gerçekleşen</th><th>Şans düzeyi</th><th>Sinyal</th></tr></thead><tbody>${bins.map(b => `<tr><td>%${b.from}–${b.to}</td><td><b>%${num(b.actual_pct)}</b></td><td>%${num(b.usual_pct)}</td><td>${num(b.signals, 0)}</td></tr>`).join("")}</tbody></table></div><p class="muted" style="margin-top:8px">Hisse sayfasındaki "gerçekçi beklenti" bu tablodan gelir. Yalnızca bugünkü endeks üyeleri incelendiği için sonuçlar biraz iyimser olabilir.</p></section>`;
+}
+
+/* ---------- örüntüler ---------- */
+const VERDICT = { dogrulandi: "✓ Son 5 yılda da çalıştı", kayboldu: "✗ Eskiden vardı, son 5 yılda kayboldu", yok: "✗ Belirgin etki yok", yetersiz: "— Yeterli örnek yok" };
+state.horizon = 21; state.pattern = "iki_ayri_dusus"; state.kind = "";
+function oruntuler() {
+  const r = patterns;
+  if (!r) { view.innerHTML = '<section class="card"><h2>Örüntüler</h2><p>Henüz tarama yapılmadı. "Tümünü güncelle" tuşu taramayı başlatır.</p></section>'; return; }
+  const list = r.patterns.filter(p => p.horizon_days === state.horizon && (!state.kind || (state.kind === "bilanco") === p.uses_filings)), order = ["dogrulandi", "kayboldu", "yok", "yetersiz"];
+  list.sort((a, b) => order.indexOf(a.verdict) - order.indexOf(b.verdict) || Math.abs(b.validation?.t_stat ?? 0) - Math.abs(a.validation?.t_stat ?? 0));
+  const p = r.patterns.find(x => x.name === state.pattern && x.horizon_days === state.horizon), now = (r.recent[state.pattern] || []).filter(t => by[t]);
+  const side = (title, m) => m ? `<h3>${title}</h3>${tiles([["Kaç kez görüldü", num(m.events, 0)], ["Sonra yükselen", "%" + num(m.up_rate_pct)], ["Her zamanki yükselme oranı", "%" + num(m.usual_up_rate_pct)], ["Diğer hisselere göre", pct(m.excess_pct, 2), tone(m.excess_pct)]])}` : `<h3>${title}</h3><p class="muted">Güvenilir ölçüm için yeterli örnek yok.</p>`;
+  view.innerHTML = `<section class="card"><h2>${r.confirmed ? `${r.confirmed} örüntü son 5 yılda da doğrulandı` : "Hiçbir örüntü son 5 yılda doğrulanmadı"}</h2><p>${r.tests} sınama yapıldı. Örüntüler ${day(r.discovery_period[0])} – ${day(r.discovery_period[1])} arasında arandı, ${day(r.validation_period[0])} – ${day(r.validation_period[1])} arasında sınandı.</p><p class="muted">Bu kadar çok örüntü denenince bazıları şans eseri çalışmış görünür. Bu yüzden yalnızca iki dönemde de aynı yönde ve güçlü olanlar doğrulanmış sayılır.</p>
+  <div class="controls"><label>Sonraki süre<select id="horizon"><option value="21" ${state.horizon === 21 ? "selected" : ""}>1 ay</option><option value="63" ${state.horizon === 63 ? "selected" : ""}>3 ay</option></select></label><label>Tür<select id="kind"><option value="">Tümü</option><option value="grafik" ${state.kind === "grafik" ? "selected" : ""}>Yalnızca grafik</option><option value="bilanco" ${state.kind === "bilanco" ? "selected" : ""}>Bilanço ve çeyrek raporu</option></select></label></div></section>
+  <div class="split"><section class="card"><div class="scroll"><table><thead><tr><th>Örüntü</th><th>Son 5 yıl yükselme</th><th>Diğerlerine göre</th></tr></thead><tbody>${list.map(x => `<tr class="pick ${x.name === state.pattern ? "sel" : ""}" data-pattern="${esc(x.name)}"><td style="white-space:normal"><button class="link">${esc(x.label)}</button><span class="muted" style="display:block">${VERDICT[x.verdict]}</span></td><td>${x.validation ? "%" + num(x.validation.up_rate_pct) : "—"}</td><td>${x.validation ? colored(x.validation.excess_pct, 2) : "—"}</td></tr>`).join("")}</tbody></table></div></section>
+  <section class="card" id="patterndetail"><h2>${esc(p.label)}</h2><p>${VERDICT[p.verdict]}</p><p class="muted">Örüntüden sonraki ${state.horizon === 21 ? "1 ay" : "3 ay"}, ertesi günün kapanışından itibaren.</p>${side("Son 5 yıl", p.validation)}${side("Daha eski yıllar", p.discovery)}<h3>Son 5 seansta görülen hisseler</h3>${now.length ? `<p>${now.map(t => `<span class="tag">${esc(t)}</span>`).join(" ")}</p>` : '<p class="muted">Yok.</p>'}${p.verdict !== "dogrulandi" ? '<p class="note">Bu örüntü doğrulanmadı. Listeyi alım sinyali olarak kullanmayın.</p>' : ""}</section></div>`;
+  $("#horizon").onchange = e => { state.horizon = +e.target.value; oruntuler(); }; $("#kind").onchange = e => { state.kind = e.target.value; oruntuler(); };
+  view.querySelectorAll("[data-pattern]").forEach(row => row.onclick = () => { const top = $("#view .scroll").scrollTop; state.pattern = row.dataset.pattern; oruntuler(); $("#view .scroll").scrollTop = top; if (innerWidth <= 900) $("#patterndetail").scrollIntoView({ behavior: "smooth" }); });
 }
 
 /* ---------- simülatör ve karşılaştırma ---------- */
@@ -149,7 +198,7 @@ function hafta() {
 }
 
 /* ---------- gezinme ---------- */
-const tabs = { hisseler, karne, simulator, karsilastir, hafta };
+const tabs = { hisseler, karne, teknik, oruntuler, simulator, karsilastir, hafta };
 function show() {
   const tab = tabs[location.hash.slice(1)] ? location.hash.slice(1) : "hisseler";
   document.querySelectorAll("[data-tab]").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === tab));
@@ -166,7 +215,7 @@ view.addEventListener("click", e => {
 (async () => {
   try {
     const get = async (f, optional) => { const r = await fetch(`../${f}`, { cache: "no-cache" }); if (!r.ok) { if (optional) return null; throw Error(f); } return r.json(); };
-    [rows, perf, prices, model] = await Promise.all([get("latest_results.json"), get("performance.json"), get("prices.json"), get("model_report.json", true)]);
+    [rows, perf, prices, model, patterns] = await Promise.all([get("latest_results.json"), get("performance.json"), get("prices.json"), get("model_report.json", true), get("pattern_report.json", true)]);
     by = Object.fromEntries(rows.map(r => [r.ticker, r]));
     const last = perf.last_session, target = rows.map(r => r.targets_as_of || "2026-09-07").sort()[0], days = (a, b) => (new Date(b) - new Date(a)) / 864e5, notes = [];
     $("#stamp").textContent = `Son seans: ${day(last)} · ${rows.length} hisse`;

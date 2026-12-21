@@ -163,7 +163,7 @@ def publish(rows: list[dict], prices: Prices, actions: list[dict], stamp: str) -
     write_atomic(DATA_DIR / "performance.json", json.dumps(performance, ensure_ascii=False, indent=1, allow_nan=False))
     write_atomic(SITE_DATA_DIR / "performance.json", json.dumps(performance, **compact))
     write_atomic(SITE_DATA_DIR / "prices.json", json.dumps(site_prices(prices, actions), **compact))
-    for name in ("model_report.json",):
+    for name in ("model_report.json", "pattern_report.json"):
         if (DATA_DIR / name).exists():
             write_atomic(SITE_DATA_DIR / name, (DATA_DIR / name).read_text(encoding="utf-8"))
     return performance

@@ -11398,5 +11398,93 @@
   "signal": "NEUTRAL",
   "model_version": "3.0 (gölge)",
   "status": "SHADOW"
+ },
+ {
+  "forecast_id": "BE_2026-12-18",
+  "ticker": "BE",
+  "forecast_date": "2026-12-18",
+  "maturity_date": "2027-03-17",
+  "start_price": 212.87,
+  "score": -0.49383,
+  "signal": "WEAK",
+  "model_version": "3.1 (gölge)",
+  "status": "SHADOW"
+ },
+ {
+  "forecast_id": "ILMN_2026-12-18",
+  "ticker": "ILMN",
+  "forecast_date": "2026-12-18",
+  "maturity_date": "2027-03-17",
+  "start_price": 233.47,
+  "score": -0.47458,
+  "signal": "WEAK",
+  "model_version": "3.1 (gölge)",
+  "status": "SHADOW"
+ },
+ {
+  "forecast_id": "OKTA_2026-12-18",
+  "ticker": "OKTA",
+  "forecast_date": "2026-12-18",
+  "maturity_date": "2027-03-17",
+  "start_price": 223.88,
+  "score": -0.29605,
+  "signal": "NEUTRAL",
+  "model_version": "3.1 (gölge)",
+  "status": "SHADOW"
+ },
+ {
+  "forecast_id": "P_2026-12-18",
+  "ticker": "P",
+  "forecast_date": "2026-12-18",
+  "maturity_date": "2027-03-17",
+  "start_price": 133.66,
+  "score": -0.25658,
+  "signal": "NEUTRAL",
+  "model_version": "3.1 (gölge)",
+  "status": "SHADOW"
+ },
+ {
+  "forecast_id": "RKT_2026-12-18",
+  "ticker": "RKT",
+  "forecast_date": "2026-12-18",
+  "maturity_date": "2027-03-17",
+  "start_price": 15.59,
+  "score": -0.46753,
+  "signal": "WEAK",
+  "model_version": "3.1 (gölge)",
+  "status": "SHADOW"
+ },
+ {
+  "forecast_id": "SKYD_2026-12-18",
+  "ticker": "SKYD",
+  "forecast_date": "2026-12-18",
+  "maturity_date": "2027-03-17",
+  "start_price": 8.35,
+  "score": -0.38636,
+  "signal": "WEAK",
+  "model_version": "3.1 (gölge)",
+  "status": "SHADOW"
+ },
+ {
+  "forecast_id": "SN_2026-12-18",
+  "ticker": "SN",
+  "forecast_date": "2026-12-18",
+  "maturity_date": "2027-03-17",
+  "start_price": 253.02,
+  "score": -0.28125,
+  "signal": "NEUTRAL",
+  "model_version": "3.1 (gölge)",
+  "status": "SHADOW"
+ },
+ {
+  "forecast_id": "TWLO_2026-12-18",
+  "ticker": "TWLO",
+  "forecast_date": "2026-12-18",
+  "maturity_date": "2027-03-17",
+  "start_price": 168.91,
+  "score": -0.17763,
+  "signal": "NEUTRAL",
+  "model_version": "3.1 (gölge)",
+  "status": "SHADOW"
  }
 ]

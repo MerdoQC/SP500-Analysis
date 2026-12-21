@@ -32,9 +32,22 @@ Yeni paneldeki **Günlük güncelle** ve **Tümünü güncelle** tuşları bu i�
 1. Her tarihte model yalnızca sonucu o gün bilinen verilerle eğitilir ve o günkü endeks üyeleri kullanılır.
 2. Model, dönemin ilk %60'ında seçilir. Fark küçükse basit olan alınır.
 3. Seçilen model, ayrılmış son dönemde bir kez sınanır. Eşikler `ml/evaluate.py` içindeki `GATE` değerleridir.
-4. Eşiği geçemezse ML'nin puandaki ağırlığı sıfırdır. Tahmin "gölge" olarak kaydedilir ve yalnızca sonucu izlenir.
+4. Bilanço verisi SEC EDGAR'dan gelir ve yalnızca dosyalandığı günden sonra kullanılır (`ml/filings.py`). Sonradan düzeltilen rakamlar geçmişe taşınmaz.
+5. Eşiği geçemezse ML'nin puandaki ağırlığı sıfırdır. Tahmin "gölge" olarak kaydedilir ve yalnızca sonucu izlenir.
 
 Eşikleri sonuca bakarak değiştirmek sınamayı geçersiz kılar.
+
+### Grafik örüntüleri
+
+`ml/patterns.py` grafik formasyonlarını, çeyrek raporu olaylarını ve ikisinin birleşimlerini tarar. Örüntüler eski yıllarda aranır, son beş yılda sınanır. Aynı ayda görülen olaylar tek gözlem sayılır ve eşik deneme sayısına göre yükseltilir. Sonuç `data/pattern_report.json` dosyasında ve panelin **Örüntüler** sekmesindedir. SEC dosyalama günü kullanılır; kâr basın açıklaması çoğu zaman bundan birkaç gün öncedir.
+
+### Teknik yöntemler
+
+`ml/technical.py`, Fibonacci, RSI, MACD, Ichimoku gibi 24 yöntemi her hissede son 3 ay, 6 ay, 1 yıl ve 5 yıl için ölçer. Sinyaller her güncellemede, karne haftada bir ve tam güncellemede yenilenir. "Gerçekçi beklenti", geçmiş doğruluğu benzer olan yöntemlerin sonraki üç aydaki gerçek tutma oranıdır.
+
+### SEC iletişim ayarı
+
+SEC, otomatik erişimde ulaşılabilir bir e-posta ister. Depoda **Settings → Secrets and variables → Actions** altında `SEC_CONTACT` adlı bir secret oluşturun (örnek: `Ad Soyad ad@ornek.com`). Ayar yoksa tam güncelleme yine çalışır, ama bilanço kullanan modeller sınanmaz.
 
 ## Bilinen sınırlar
 
