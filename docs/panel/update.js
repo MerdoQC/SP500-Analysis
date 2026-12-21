@@ -3,7 +3,7 @@
 (() => {
   const API = "https://api.github.com/repos/MerdoQC/SP500-Analysis/actions", FLOW = `${API}/workflows/update-data.yml`, KEY = "sp500.github-key";
   const TOKEN_URL = "https://github.com/settings/personal-access-tokens/new?name=SP500+panel&description=SP500+panel+guncelleme+tuslari&expires_in=90&actions=write";
-  const MODES = { gunluk: ["Günlük güncelle", "Fiyatlar ve puanlar", "yaklaşık 2 dakika"], tam: ["Tümünü güncelle", "Fiyatlar, temel veriler, analist hedefleri ve model", "yaklaşık 10 dakika"] };
+  const MODES = { gunluk: ["Günlük güncelle", "Fiyatlar ve puanlar", "yaklaşık 3 dakika"], tam: ["Tümünü güncelle", "Fiyatlar, temel veriler, analist hedefleri ve model", "yaklaşık 15 dakika"] };
   const box = document.querySelector("#update"), dialog = document.querySelector("#keydialog"), wait = ms => new Promise(r => setTimeout(r, ms));
   let key = null, busy = false, pending = null;
   try { key = localStorage.getItem(KEY); } catch { /* depolama kapalı */ }
