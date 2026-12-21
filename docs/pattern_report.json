@@ -18,7 +18,7 @@
    "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
-    "events": 3613,
+    "events": 3612,
     "months": 95,
     "up_rate_pct": 59.9,
     "usual_up_rate_pct": 61.3,
@@ -27,13 +27,13 @@
     "t_stat": 2.05
    },
    "validation": {
-    "events": 3717,
+    "events": 3716,
     "months": 60,
     "up_rate_pct": 56.8,
     "usual_up_rate_pct": 56.9,
-    "mean_return_pct": 1.95,
-    "excess_pct": -0.1,
-    "t_stat": -0.28
+    "mean_return_pct": 1.94,
+    "excess_pct": -0.11,
+    "t_stat": -0.29
    },
    "verdict": "kayboldu",
    "direction": 1
@@ -44,7 +44,7 @@
    "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
-    "events": 3968,
+    "events": 3970,
     "months": 95,
     "up_rate_pct": 60.4,
     "usual_up_rate_pct": 63.7,
@@ -53,11 +53,11 @@
     "t_stat": -2.01
    },
    "validation": {
-    "events": 4072,
+    "events": 4073,
     "months": 60,
     "up_rate_pct": 53.2,
     "usual_up_rate_pct": 54.8,
-    "mean_return_pct": 1.08,
+    "mean_return_pct": 1.07,
     "excess_pct": 0.09,
     "t_stat": 0.25
    },
@@ -70,7 +70,7 @@
    "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
-    "events": 7474,
+    "events": 7476,
     "months": 95,
     "up_rate_pct": 58.2,
     "usual_up_rate_pct": 58.1,
@@ -95,7 +95,7 @@
    "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
-    "events": 11015,
+    "events": 11017,
     "months": 96,
     "up_rate_pct": 56.9,
     "usual_up_rate_pct": 58.1,
@@ -104,7 +104,7 @@
     "t_stat": -1.58
    },
    "validation": {
-    "events": 7845,
+    "events": 7846,
     "months": 60,
     "up_rate_pct": 52.5,
     "usual_up_rate_pct": 52.2,
@@ -445,7 +445,7 @@
    "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
-    "events": 2533,
+    "events": 2532,
     "months": 94,
     "up_rate_pct": 61.7,
     "usual_up_rate_pct": 61.7,
@@ -470,22 +470,22 @@
    "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
-    "events": 1333,
+    "events": 1334,
     "months": 90,
     "up_rate_pct": 63.8,
     "usual_up_rate_pct": 66.2,
     "mean_return_pct": 4.63,
-    "excess_pct": -0.32,
-    "t_stat": -0.51
+    "excess_pct": -0.34,
+    "t_stat": -0.54
    },
    "validation": {
     "events": 1569,
     "months": 60,
-    "up_rate_pct": 53.8,
-    "usual_up_rate_pct": 52.9,
-    "mean_return_pct": 1.62,
-    "excess_pct": 0.71,
-    "t_stat": 1.45
+    "up_rate_pct": 53.7,
+    "usual_up_rate_pct": 53.0,
+    "mean_return_pct": 1.61,
+    "excess_pct": 0.65,
+    "t_stat": 1.34
    },
    "verdict": "yok"
   },
@@ -495,13 +495,13 @@
    "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
-    "events": 991,
+    "events": 992,
     "months": 86,
     "up_rate_pct": 57.4,
     "usual_up_rate_pct": 60.9,
     "mean_return_pct": 2.08,
-    "excess_pct": 0.67,
-    "t_stat": 0.88
+    "excess_pct": 0.7,
+    "t_stat": 0.92
    },
    "validation": {
     "events": 1080,
@@ -545,13 +545,13 @@
    "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
-    "events": 2559,
+    "events": 2558,
     "months": 94,
     "up_rate_pct": 63.9,
     "usual_up_rate_pct": 64.1,
     "mean_return_pct": 2.77,
     "excess_pct": 0.02,
-    "t_stat": 0.09
+    "t_stat": 0.08
    },
    "validation": {
     "events": 2522,
@@ -575,7 +575,7 @@
     "up_rate_pct": 60.0,
     "usual_up_rate_pct": 58.4,
     "mean_return_pct": 1.23,
-    "excess_pct": 0.12,
+    "excess_pct": 0.13,
     "t_stat": 0.6
    },
    "validation": {
@@ -584,8 +584,8 @@
     "up_rate_pct": 55.5,
     "usual_up_rate_pct": 55.1,
     "mean_return_pct": 0.82,
-    "excess_pct": -0.22,
-    "t_stat": -0.71
+    "excess_pct": -0.21,
+    "t_stat": -0.69
    },
    "verdict": "yok"
   },
@@ -598,13 +598,13 @@
     "events": 2296,
     "months": 93,
     "up_rate_pct": 58.8,
-    "usual_up_rate_pct": 59.4,
-    "mean_return_pct": 1.22,
-    "excess_pct": 0.04,
-    "t_stat": 0.21
+    "usual_up_rate_pct": 59.3,
+    "mean_return_pct": 1.2,
+    "excess_pct": 0.03,
+    "t_stat": 0.17
    },
    "validation": {
-    "events": 2061,
+    "events": 2062,
     "months": 60,
     "up_rate_pct": 55.9,
     "usual_up_rate_pct": 54.8,
@@ -645,13 +645,13 @@
    "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
-    "events": 561,
+    "events": 563,
     "months": 90,
     "up_rate_pct": 51.7,
     "usual_up_rate_pct": 57.1,
     "mean_return_pct": 0.45,
-    "excess_pct": -1.05,
-    "t_stat": -2.14
+    "excess_pct": -1.06,
+    "t_stat": -2.16
    },
    "validation": {
     "events": 559,
@@ -897,10 +897,10 @@
    "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
-    "events": 974,
+    "events": 973,
     "months": 91,
     "up_rate_pct": 61.5,
-    "usual_up_rate_pct": 62.6,
+    "usual_up_rate_pct": 62.5,
     "mean_return_pct": 2.5,
     "excess_pct": 0.25,
     "t_stat": 0.66
@@ -947,13 +947,13 @@
    "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
-    "events": 730,
+    "events": 729,
     "months": 83,
-    "up_rate_pct": 62.9,
-    "usual_up_rate_pct": 65.7,
+    "up_rate_pct": 63.0,
+    "usual_up_rate_pct": 65.8,
     "mean_return_pct": 4.19,
-    "excess_pct": -0.2,
-    "t_stat": -0.33
+    "excess_pct": -0.24,
+    "t_stat": -0.39
    },
    "validation": {
     "events": 896,
@@ -972,22 +972,22 @@
    "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
-    "events": 563,
+    "events": 565,
     "months": 84,
     "up_rate_pct": 66.4,
     "usual_up_rate_pct": 66.8,
-    "mean_return_pct": 5.19,
-    "excess_pct": -0.12,
-    "t_stat": -0.15
+    "mean_return_pct": 5.18,
+    "excess_pct": -0.14,
+    "t_stat": -0.16
    },
    "validation": {
     "events": 667,
-    "months": 58,
-    "up_rate_pct": 55.3,
+    "months": 59,
+    "up_rate_pct": 55.2,
     "usual_up_rate_pct": 53.4,
-    "mean_return_pct": 2.12,
-    "excess_pct": 0.84,
-    "t_stat": 1.38
+    "mean_return_pct": 2.1,
+    "excess_pct": 0.68,
+    "t_stat": 1.12
    },
    "verdict": "yok"
   },
@@ -999,20 +999,20 @@
    "discovery": {
     "events": 413,
     "months": 80,
-    "up_rate_pct": 64.4,
-    "usual_up_rate_pct": 66.2,
+    "up_rate_pct": 64.6,
+    "usual_up_rate_pct": 66.3,
     "mean_return_pct": 4.17,
     "excess_pct": -1.13,
     "t_stat": -1.29
    },
    "validation": {
     "events": 443,
-    "months": 58,
-    "up_rate_pct": 53.0,
-    "usual_up_rate_pct": 52.3,
-    "mean_return_pct": 1.51,
-    "excess_pct": 0.06,
-    "t_stat": 0.09
+    "months": 59,
+    "up_rate_pct": 52.8,
+    "usual_up_rate_pct": 52.4,
+    "mean_return_pct": 1.47,
+    "excess_pct": -0.08,
+    "t_stat": -0.12
    },
    "verdict": "yok"
   },
@@ -1047,13 +1047,13 @@
    "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
-    "events": 464,
-    "months": 68,
-    "up_rate_pct": 52.4,
-    "usual_up_rate_pct": 58.2,
-    "mean_return_pct": 0.37,
-    "excess_pct": 0.86,
-    "t_stat": 0.8
+    "events": 465,
+    "months": 69,
+    "up_rate_pct": 52.3,
+    "usual_up_rate_pct": 58.1,
+    "mean_return_pct": 0.36,
+    "excess_pct": 0.83,
+    "t_stat": 0.79
    },
    "validation": {
     "events": 438,
@@ -1097,11 +1097,11 @@
    "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
-    "events": 1908,
+    "events": 1907,
     "months": 95,
     "up_rate_pct": 60.1,
-    "usual_up_rate_pct": 60.3,
-    "mean_return_pct": 2.54,
+    "usual_up_rate_pct": 60.2,
+    "mean_return_pct": 2.53,
     "excess_pct": 1.18,
     "t_stat": 3.04
    },
@@ -1132,13 +1132,13 @@
     "t_stat": -0.01
    },
    "validation": {
-    "events": 1518,
+    "events": 1517,
     "months": 60,
     "up_rate_pct": 57.6,
     "usual_up_rate_pct": 57.9,
     "mean_return_pct": 1.93,
-    "excess_pct": -0.75,
-    "t_stat": -0.88
+    "excess_pct": -0.76,
+    "t_stat": -0.89
    },
    "verdict": "yok"
   },
@@ -1449,7 +1449,7 @@
    "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
-    "events": 3562,
+    "events": 3561,
     "months": 93,
     "up_rate_pct": 67.6,
     "usual_up_rate_pct": 69.0,
@@ -1458,13 +1458,13 @@
     "t_stat": 1.21
    },
    "validation": {
-    "events": 3561,
+    "events": 3560,
     "months": 58,
     "up_rate_pct": 59.8,
     "usual_up_rate_pct": 60.1,
     "mean_return_pct": 5.62,
     "excess_pct": -0.2,
-    "t_stat": -0.3
+    "t_stat": -0.31
    },
    "verdict": "yok"
   },
@@ -1474,22 +1474,22 @@
    "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
-    "events": 3863,
+    "events": 3865,
     "months": 93,
-    "up_rate_pct": 66.1,
+    "up_rate_pct": 66.2,
     "usual_up_rate_pct": 70.1,
     "mean_return_pct": 7.4,
     "excess_pct": -0.46,
     "t_stat": -0.58
    },
    "validation": {
-    "events": 3835,
+    "events": 3836,
     "months": 58,
     "up_rate_pct": 53.8,
     "usual_up_rate_pct": 54.4,
-    "mean_return_pct": 3.34,
-    "excess_pct": 1.07,
-    "t_stat": 1.11
+    "mean_return_pct": 3.33,
+    "excess_pct": 1.06,
+    "t_stat": 1.1
    },
    "verdict": "yok"
   },
@@ -1499,13 +1499,13 @@
    "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
-    "events": 7323,
+    "events": 7325,
     "months": 93,
     "up_rate_pct": 62.4,
     "usual_up_rate_pct": 63.5,
     "mean_return_pct": 4.13,
     "excess_pct": 0.09,
-    "t_stat": 0.31
+    "t_stat": 0.32
    },
    "validation": {
     "events": 6427,
@@ -1524,22 +1524,22 @@
    "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
-    "events": 10731,
+    "events": 10733,
     "months": 94,
     "up_rate_pct": 61.4,
     "usual_up_rate_pct": 62.3,
-    "mean_return_pct": 3.0,
-    "excess_pct": -0.21,
-    "t_stat": -0.91
+    "mean_return_pct": 2.99,
+    "excess_pct": -0.22,
+    "t_stat": -0.92
    },
    "validation": {
-    "events": 7562,
+    "events": 7563,
     "months": 58,
     "up_rate_pct": 53.9,
     "usual_up_rate_pct": 53.9,
     "mean_return_pct": 1.95,
     "excess_pct": -0.1,
-    "t_stat": -0.4
+    "t_stat": -0.39
    },
    "verdict": "yok"
   },
@@ -1874,13 +1874,13 @@
    "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
-    "events": 2484,
+    "events": 2483,
     "months": 92,
     "up_rate_pct": 67.4,
     "usual_up_rate_pct": 68.1,
-    "mean_return_pct": 6.56,
+    "mean_return_pct": 6.55,
     "excess_pct": -0.18,
-    "t_stat": -0.24
+    "t_stat": -0.25
    },
    "validation": {
     "events": 2481,
@@ -1899,22 +1899,22 @@
    "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
-    "events": 1314,
+    "events": 1315,
     "months": 88,
     "up_rate_pct": 68.9,
-    "usual_up_rate_pct": 72.2,
+    "usual_up_rate_pct": 72.3,
     "mean_return_pct": 9.84,
-    "excess_pct": 0.03,
-    "t_stat": 0.03
+    "excess_pct": 0.04,
+    "t_stat": 0.04
    },
    "validation": {
     "events": 1518,
     "months": 58,
     "up_rate_pct": 55.9,
     "usual_up_rate_pct": 56.0,
-    "mean_return_pct": 4.53,
-    "excess_pct": 1.77,
-    "t_stat": 2.07
+    "mean_return_pct": 4.54,
+    "excess_pct": 1.75,
+    "t_stat": 2.05
    },
    "verdict": "yok"
   },
@@ -1924,13 +1924,13 @@
    "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
-    "events": 981,
+    "events": 982,
     "months": 84,
-    "up_rate_pct": 67.7,
+    "up_rate_pct": 67.6,
     "usual_up_rate_pct": 72.2,
-    "mean_return_pct": 10.33,
-    "excess_pct": 0.73,
-    "t_stat": 0.51
+    "mean_return_pct": 10.32,
+    "excess_pct": 0.78,
+    "t_stat": 0.55
    },
    "validation": {
     "events": 1014,
@@ -1974,7 +1974,7 @@
    "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
-    "events": 2495,
+    "events": 2494,
     "months": 92,
     "up_rate_pct": 69.5,
     "usual_up_rate_pct": 68.7,
@@ -2005,7 +2005,7 @@
     "usual_up_rate_pct": 61.6,
     "mean_return_pct": 2.65,
     "excess_pct": -0.56,
-    "t_stat": -1.54
+    "t_stat": -1.53
    },
    "validation": {
     "events": 1754,
@@ -2013,8 +2013,8 @@
     "up_rate_pct": 53.6,
     "usual_up_rate_pct": 53.5,
     "mean_return_pct": 1.38,
-    "excess_pct": -0.52,
-    "t_stat": -0.7
+    "excess_pct": -0.51,
+    "t_stat": -0.69
    },
    "verdict": "yok"
   },
@@ -2028,18 +2028,18 @@
     "months": 91,
     "up_rate_pct": 64.3,
     "usual_up_rate_pct": 64.4,
-    "mean_return_pct": 4.32,
-    "excess_pct": -0.16,
-    "t_stat": -0.38
+    "mean_return_pct": 4.3,
+    "excess_pct": -0.17,
+    "t_stat": -0.41
    },
    "validation": {
-    "events": 2022,
+    "events": 2023,
     "months": 58,
     "up_rate_pct": 60.8,
     "usual_up_rate_pct": 59.0,
-    "mean_return_pct": 3.9,
-    "excess_pct": -0.03,
-    "t_stat": -0.07
+    "mean_return_pct": 3.89,
+    "excess_pct": -0.04,
+    "t_stat": -0.08
    },
    "verdict": "yok"
   },
@@ -2074,13 +2074,13 @@
    "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
-    "events": 548,
+    "events": 550,
     "months": 88,
-    "up_rate_pct": 62.2,
+    "up_rate_pct": 62.4,
     "usual_up_rate_pct": 65.6,
-    "mean_return_pct": 4.54,
-    "excess_pct": -0.26,
-    "t_stat": -0.36
+    "mean_return_pct": 4.55,
+    "excess_pct": -0.27,
+    "t_stat": -0.37
    },
    "validation": {
     "events": 539,
@@ -2324,12 +2324,12 @@
    "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
-    "events": 969,
+    "events": 968,
     "months": 89,
-    "up_rate_pct": 66.3,
+    "up_rate_pct": 66.2,
     "usual_up_rate_pct": 68.5,
-    "mean_return_pct": 6.68,
-    "excess_pct": -0.94,
+    "mean_return_pct": 6.66,
+    "excess_pct": -0.95,
     "t_stat": -1.07
    },
    "validation": {
@@ -2353,7 +2353,7 @@
     "months": 88,
     "up_rate_pct": 63.8,
     "usual_up_rate_pct": 67.1,
-    "mean_return_pct": 5.85,
+    "mean_return_pct": 5.84,
     "excess_pct": -0.15,
     "t_stat": -0.16
    },
@@ -2374,13 +2374,13 @@
    "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
-    "events": 712,
+    "events": 711,
     "months": 81,
     "up_rate_pct": 71.2,
-    "usual_up_rate_pct": 73.3,
+    "usual_up_rate_pct": 73.4,
     "mean_return_pct": 10.19,
-    "excess_pct": 0.69,
-    "t_stat": 0.7
+    "excess_pct": 0.65,
+    "t_stat": 0.67
    },
    "validation": {
     "events": 861,
@@ -2399,22 +2399,22 @@
    "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
-    "events": 562,
+    "events": 564,
     "months": 83,
-    "up_rate_pct": 66.4,
+    "up_rate_pct": 66.5,
     "usual_up_rate_pct": 71.2,
-    "mean_return_pct": 9.67,
-    "excess_pct": -1.36,
-    "t_stat": -0.98
+    "mean_return_pct": 9.69,
+    "excess_pct": -1.35,
+    "t_stat": -0.97
    },
    "validation": {
     "events": 651,
-    "months": 56,
+    "months": 57,
     "up_rate_pct": 55.9,
     "usual_up_rate_pct": 56.5,
-    "mean_return_pct": 4.61,
-    "excess_pct": 0.92,
-    "t_stat": 1.04
+    "mean_return_pct": 4.62,
+    "excess_pct": 0.81,
+    "t_stat": 0.9
    },
    "verdict": "yok"
   },
@@ -2428,18 +2428,18 @@
     "months": 78,
     "up_rate_pct": 70.9,
     "usual_up_rate_pct": 73.1,
-    "mean_return_pct": 11.04,
+    "mean_return_pct": 11.02,
     "excess_pct": 0.35,
     "t_stat": 0.25
    },
    "validation": {
     "events": 432,
-    "months": 56,
+    "months": 57,
     "up_rate_pct": 55.1,
     "usual_up_rate_pct": 55.6,
-    "mean_return_pct": 2.93,
-    "excess_pct": -0.02,
-    "t_stat": -0.02
+    "mean_return_pct": 2.94,
+    "excess_pct": -0.11,
+    "t_stat": -0.09
    },
    "verdict": "yok"
   },
@@ -2474,13 +2474,13 @@
    "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
-    "events": 463,
-    "months": 67,
-    "up_rate_pct": 64.8,
+    "events": 464,
+    "months": 68,
+    "up_rate_pct": 64.7,
     "usual_up_rate_pct": 69.7,
-    "mean_return_pct": 9.06,
-    "excess_pct": 0.47,
-    "t_stat": 0.26
+    "mean_return_pct": 9.03,
+    "excess_pct": 0.35,
+    "t_stat": 0.19
    },
    "validation": {
     "events": 423,
@@ -2512,7 +2512,7 @@
     "months": 45,
     "up_rate_pct": 64.7,
     "usual_up_rate_pct": 62.2,
-    "mean_return_pct": 7.12,
+    "mean_return_pct": 7.13,
     "excess_pct": 0.64,
     "t_stat": 0.39
    },
@@ -2524,7 +2524,7 @@
    "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
-    "events": 1865,
+    "events": 1864,
     "months": 93,
     "up_rate_pct": 67.5,
     "usual_up_rate_pct": 68.1,
@@ -2558,13 +2558,13 @@
     "t_stat": 0.07
    },
    "validation": {
-    "events": 1482,
+    "events": 1481,
     "months": 58,
-    "up_rate_pct": 62.6,
+    "up_rate_pct": 62.5,
     "usual_up_rate_pct": 61.7,
     "mean_return_pct": 6.26,
-    "excess_pct": -0.72,
-    "t_stat": -0.52
+    "excess_pct": -0.73,
+    "t_stat": -0.53
    },
    "verdict": "yok"
   },
@@ -3810,5 +3810,5 @@
   "toplu_yonetici_satisi": []
  },
  "insider_until": "2026-09-30",
- "generated_at": "2026-12-21T16:07:52.640185+00:00"
+ "generated_at": "2026-12-21T16:24:00.854419+00:00"
 }
