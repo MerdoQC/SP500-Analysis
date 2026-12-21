@@ -1,5 +1,5 @@
 {
- "generated_from_data_stamp": "2026-12-21T10:27:58.676176+00:00",
+ "generated_from_data_stamp": "2026-12-21T10:39:38.066571+00:00",
  "last_session": "2026-12-18",
  "cohorts": [
   {
@@ -664,14 +664,19 @@
  "weekly": {
   "from": "2026-12-11",
   "to": "2026-12-18",
-  "average_pct": 1.59,
-  "advancers": 265,
-  "decliners": 228,
+  "average_pct": 1.78,
+  "advancers": 273,
+  "decliners": 229,
   "gainers": [
    {
     "ticker": "JBL",
     "company_name": "Jabil",
     "change_pct": 34.31
+   },
+   {
+    "ticker": "P",
+    "company_name": "Everpure",
+    "change_pct": 27.02
    },
    {
     "ticker": "FLEX",
@@ -687,11 +692,6 @@
     "ticker": "DDOG",
     "company_name": "Datadog",
     "change_pct": 22.84
-   },
-   {
-    "ticker": "AMD",
-    "company_name": "Advanced Micro Devices",
-    "change_pct": 22.02
    }
   ],
   "losers": [
@@ -724,7 +724,11 @@
   "sectors": [
    {
     "sector": "Information Technology",
-    "change_pct": 8.84
+    "change_pct": 9.07
+   },
+   {
+    "sector": "Communication Services",
+    "change_pct": 2.54
    },
    {
     "sector": "Utilities",
@@ -735,28 +739,24 @@
     "change_pct": 2.44
    },
    {
-    "sector": "Communication Services",
-    "change_pct": 1.79
+    "sector": "Health Care",
+    "change_pct": 0.86
+   },
+   {
+    "sector": "Industrials",
+    "change_pct": 0.72
    },
    {
     "sector": "Real Estate",
     "change_pct": 0.61
    },
    {
-    "sector": "Health Care",
-    "change_pct": 0.57
-   },
-   {
     "sector": "Financials",
     "change_pct": 0.54
    },
    {
-    "sector": "Industrials",
-    "change_pct": 0.48
-   },
-   {
     "sector": "Consumer Staples",
-    "change_pct": -0.78
+    "change_pct": -0.76
    },
    {
     "sector": "Materials",
@@ -764,7 +764,7 @@
    },
    {
     "sector": "Consumer Discretionary",
-    "change_pct": -1.92
+    "change_pct": -1.77
    }
   ]
  },
