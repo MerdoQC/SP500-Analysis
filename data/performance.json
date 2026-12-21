@@ -1,5 +1,5 @@
 {
- "generated_from_data_stamp": "2026-12-21T15:21:22.730141+00:00",
+ "generated_from_data_stamp": "2026-12-21T16:07:52.640185+00:00",
  "last_session": "2026-12-18",
  "cohorts": [
   {
@@ -768,6 +768,17 @@
    }
   ]
  },
+ "estimates": [
+  {
+   "date": "2026-12-18",
+   "last_session": "2026-12-18",
+   "count": 496,
+   "group_size": 99,
+   "raised_return_pct": null,
+   "lowered_return_pct": null,
+   "average_return_pct": null
+  }
+ ],
  "score_policy": {
   "ml_enabled": false,
   "weights": {
