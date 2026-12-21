@@ -1,6 +1,6 @@
 {
- "selected": "dusuk_oynaklik",
- "selected_label": "Düşük oynaklık",
+ "selected": "kalite",
+ "selected_label": "Kalite (bilanço)",
  "gate": {
   "passed": false,
   "checks": {
@@ -112,6 +112,118 @@
    }
   },
   {
+   "name": "deger",
+   "label": "Değer (bilanço)",
+   "reference_only": false,
+   "uses_filings": true,
+   "selection": {
+    "months": 61,
+    "mean_ic": -0.0154,
+    "t_stat": -0.39,
+    "ic_std": 0.2096,
+    "positive_months_pct": 37.7,
+    "quintile_spread_3m_pct": -0.26,
+    "top30_excess_3m_pct": -0.55,
+    "worst_year_ic": -0.2135,
+    "monthly_turnover_pct": 15.6
+   },
+   "holdout": {
+    "months": 39,
+    "mean_ic": 0.036,
+    "t_stat": 1.3,
+    "ic_std": 0.1182,
+    "positive_months_pct": 56.4,
+    "quintile_spread_3m_pct": 1.38,
+    "top30_excess_3m_pct": 0.76,
+    "worst_year_ic": -0.0458,
+    "monthly_turnover_pct": 17.4
+   }
+  },
+  {
+   "name": "kalite",
+   "label": "Kalite (bilanço)",
+   "reference_only": false,
+   "uses_filings": true,
+   "selection": {
+    "months": 61,
+    "mean_ic": 0.0228,
+    "t_stat": 1.86,
+    "ic_std": 0.0723,
+    "positive_months_pct": 67.2,
+    "quintile_spread_3m_pct": 0.65,
+    "top30_excess_3m_pct": 0.41,
+    "worst_year_ic": -0.0149,
+    "monthly_turnover_pct": 15.3
+   },
+   "holdout": {
+    "months": 39,
+    "mean_ic": -0.0178,
+    "t_stat": -1.29,
+    "ic_std": 0.0651,
+    "positive_months_pct": 28.2,
+    "quintile_spread_3m_pct": -0.42,
+    "top30_excess_3m_pct": -1.18,
+    "worst_year_ic": -0.0426,
+    "monthly_turnover_pct": 13.5
+   }
+  },
+  {
+   "name": "deger_kalite",
+   "label": "Değer + kalite (bilanço)",
+   "reference_only": false,
+   "uses_filings": true,
+   "selection": {
+    "months": 61,
+    "mean_ic": -0.0008,
+    "t_stat": -0.02,
+    "ic_std": 0.1788,
+    "positive_months_pct": 42.6,
+    "quintile_spread_3m_pct": -0.18,
+    "top30_excess_3m_pct": -0.04,
+    "worst_year_ic": -0.1767,
+    "monthly_turnover_pct": 16.8
+   },
+   "holdout": {
+    "months": 39,
+    "mean_ic": 0.0248,
+    "t_stat": 1.03,
+    "ic_std": 0.1062,
+    "positive_months_pct": 59.0,
+    "quintile_spread_3m_pct": 0.52,
+    "top30_excess_3m_pct": 0.14,
+    "worst_year_ic": -0.0526,
+    "monthly_turnover_pct": 16.0
+   }
+  },
+  {
+   "name": "deger_kalite_momentum",
+   "label": "Değer + kalite + momentum",
+   "reference_only": false,
+   "uses_filings": true,
+   "selection": {
+    "months": 61,
+    "mean_ic": -0.0333,
+    "t_stat": -1.59,
+    "ic_std": 0.1238,
+    "positive_months_pct": 47.5,
+    "quintile_spread_3m_pct": -1.38,
+    "top30_excess_3m_pct": -0.93,
+    "worst_year_ic": -0.0976,
+    "monthly_turnover_pct": 29.7
+   },
+   "holdout": {
+    "months": 39,
+    "mean_ic": 0.0409,
+    "t_stat": 1.89,
+    "ic_std": 0.0953,
+    "positive_months_pct": 56.4,
+    "quintile_spread_3m_pct": 1.78,
+    "top30_excess_3m_pct": 0.8,
+    "worst_year_ic": -0.0121,
+    "monthly_turnover_pct": 28.6
+   }
+  },
+  {
    "name": "ridge_sira",
    "label": "Ridge (sektöre göre sıra)",
    "reference_only": false,
@@ -123,7 +235,7 @@
     "ic_std": 0.1799,
     "positive_months_pct": 41.0,
     "quintile_spread_3m_pct": -1.72,
-    "top30_excess_3m_pct": -1.2,
+    "top30_excess_3m_pct": -1.21,
     "worst_year_ic": -0.1267,
     "monthly_turnover_pct": 49.2
    },
@@ -140,31 +252,87 @@
    }
   },
   {
+   "name": "ridge_bilanco",
+   "label": "Ridge + bilanço",
+   "reference_only": false,
+   "uses_filings": true,
+   "selection": {
+    "months": 61,
+    "mean_ic": -0.0315,
+    "t_stat": -1.16,
+    "ic_std": 0.1513,
+    "positive_months_pct": 49.2,
+    "quintile_spread_3m_pct": -0.99,
+    "top30_excess_3m_pct": -1.1,
+    "worst_year_ic": -0.088,
+    "monthly_turnover_pct": 31.6
+   },
+   "holdout": {
+    "months": 39,
+    "mean_ic": -0.0107,
+    "t_stat": -0.38,
+    "ic_std": 0.1355,
+    "positive_months_pct": 41.0,
+    "quintile_spread_3m_pct": 0.15,
+    "top30_excess_3m_pct": -0.06,
+    "worst_year_ic": -0.0624,
+    "monthly_turnover_pct": 34.0
+   }
+  },
+  {
    "name": "agac_sira",
    "label": "Sığ ağaçlar (sektöre göre sıra)",
    "reference_only": false,
    "uses_filings": false,
    "selection": {
     "months": 61,
-    "mean_ic": -0.0285,
+    "mean_ic": -0.0286,
     "t_stat": -1.55,
-    "ic_std": 0.1086,
+    "ic_std": 0.1088,
     "positive_months_pct": 34.4,
-    "quintile_spread_3m_pct": -0.65,
-    "top30_excess_3m_pct": -0.33,
-    "worst_year_ic": -0.0834,
-    "monthly_turnover_pct": 53.2
+    "quintile_spread_3m_pct": -0.68,
+    "top30_excess_3m_pct": -0.29,
+    "worst_year_ic": -0.0827,
+    "monthly_turnover_pct": 53.6
    },
    "holdout": {
     "months": 39,
-    "mean_ic": 0.0024,
-    "t_stat": 0.07,
-    "ic_std": 0.1572,
+    "mean_ic": 0.0016,
+    "t_stat": 0.05,
+    "ic_std": 0.1573,
     "positive_months_pct": 43.6,
-    "quintile_spread_3m_pct": 0.53,
-    "top30_excess_3m_pct": -0.35,
-    "worst_year_ic": -0.0644,
-    "monthly_turnover_pct": 41.1
+    "quintile_spread_3m_pct": 0.61,
+    "top30_excess_3m_pct": -0.44,
+    "worst_year_ic": -0.0633,
+    "monthly_turnover_pct": 41.2
+   }
+  },
+  {
+   "name": "agac_bilanco",
+   "label": "Sığ ağaçlar + bilanço",
+   "reference_only": false,
+   "uses_filings": true,
+   "selection": {
+    "months": 61,
+    "mean_ic": -0.0228,
+    "t_stat": -1.07,
+    "ic_std": 0.1194,
+    "positive_months_pct": 50.8,
+    "quintile_spread_3m_pct": -0.7,
+    "top30_excess_3m_pct": -0.72,
+    "worst_year_ic": -0.0837,
+    "monthly_turnover_pct": 36.1
+   },
+   "holdout": {
+    "months": 39,
+    "mean_ic": -0.0119,
+    "t_stat": -0.56,
+    "ic_std": 0.1003,
+    "positive_months_pct": 43.6,
+    "quintile_spread_3m_pct": -0.44,
+    "top30_excess_3m_pct": 1.52,
+    "worst_year_ic": -0.0271,
+    "monthly_turnover_pct": 32.2
    }
   },
   {
@@ -174,25 +342,53 @@
    "uses_filings": false,
    "selection": {
     "months": 61,
-    "mean_ic": -0.0474,
+    "mean_ic": -0.0473,
     "t_stat": -1.52,
     "ic_std": 0.1722,
-    "positive_months_pct": 41.0,
-    "quintile_spread_3m_pct": -1.39,
-    "top30_excess_3m_pct": -1.27,
-    "worst_year_ic": -0.112,
+    "positive_months_pct": 42.6,
+    "quintile_spread_3m_pct": -1.41,
+    "top30_excess_3m_pct": -1.31,
+    "worst_year_ic": -0.1115,
     "monthly_turnover_pct": 51.2
    },
    "holdout": {
     "months": 39,
-    "mean_ic": 0.0104,
-    "t_stat": 0.28,
+    "mean_ic": 0.0095,
+    "t_stat": 0.26,
     "ic_std": 0.172,
     "positive_months_pct": 48.7,
-    "quintile_spread_3m_pct": 0.98,
-    "top30_excess_3m_pct": 0.97,
-    "worst_year_ic": -0.0575,
-    "monthly_turnover_pct": 53.4
+    "quintile_spread_3m_pct": 1.01,
+    "top30_excess_3m_pct": 1.17,
+    "worst_year_ic": -0.057,
+    "monthly_turnover_pct": 52.7
+   }
+  },
+  {
+   "name": "topluluk_bilanco",
+   "label": "Topluluk + bilanço",
+   "reference_only": false,
+   "uses_filings": true,
+   "selection": {
+    "months": 61,
+    "mean_ic": -0.0437,
+    "t_stat": -1.57,
+    "ic_std": 0.1504,
+    "positive_months_pct": 49.2,
+    "quintile_spread_3m_pct": -1.28,
+    "top30_excess_3m_pct": -0.68,
+    "worst_year_ic": -0.13,
+    "monthly_turnover_pct": 36.7
+   },
+   "holdout": {
+    "months": 39,
+    "mean_ic": 0.0096,
+    "t_stat": 0.35,
+    "ic_std": 0.1241,
+    "positive_months_pct": 48.7,
+    "quintile_spread_3m_pct": 0.74,
+    "top30_excess_3m_pct": 1.09,
+    "worst_year_ic": -0.0548,
+    "monthly_turnover_pct": 30.7
    }
   },
   {
@@ -202,450 +398,489 @@
    "uses_filings": false,
    "selection": {
     "months": 61,
-    "mean_ic": 0.0146,
-    "t_stat": 0.85,
-    "ic_std": 0.1083,
-    "positive_months_pct": 57.4,
-    "quintile_spread_3m_pct": 0.7,
-    "top30_excess_3m_pct": 1.68,
-    "worst_year_ic": -0.0534,
-    "monthly_turnover_pct": 61.7
+    "mean_ic": 0.0176,
+    "t_stat": 0.99,
+    "ic_std": 0.1107,
+    "positive_months_pct": 54.1,
+    "quintile_spread_3m_pct": 0.78,
+    "top30_excess_3m_pct": 1.9,
+    "worst_year_ic": -0.0734,
+    "monthly_turnover_pct": 61.3
    },
    "holdout": {
     "months": 39,
-    "mean_ic": -0.0365,
-    "t_stat": -2.04,
-    "ic_std": 0.099,
-    "positive_months_pct": 33.3,
-    "quintile_spread_3m_pct": -1.05,
-    "top30_excess_3m_pct": 1.39,
-    "worst_year_ic": -0.0564,
-    "monthly_turnover_pct": 60.7
+    "mean_ic": -0.0379,
+    "t_stat": -2.06,
+    "ic_std": 0.0995,
+    "positive_months_pct": 35.9,
+    "quintile_spread_3m_pct": -0.96,
+    "top30_excess_3m_pct": 1.36,
+    "worst_year_ic": -0.0597,
+    "monthly_turnover_pct": 61.7
    }
   }
  ],
  "monthly_ic": [
   {
    "date": "2018-03-29",
-   "ic": -0.1049
+   "ic": 0.0629
   },
   {
    "date": "2018-04-30",
-   "ic": -0.1234
+   "ic": 0.0562
   },
   {
    "date": "2018-05-31",
-   "ic": -0.0301
+   "ic": 0.0213
   },
   {
    "date": "2018-06-29",
-   "ic": 0.0648
+   "ic": 0.0711
   },
   {
    "date": "2018-07-31",
-   "ic": 0.2036
+   "ic": 0.0934
   },
   {
    "date": "2018-08-31",
-   "ic": 0.257
+   "ic": 0.0634
   },
   {
    "date": "2018-09-28",
-   "ic": 0.2649
+   "ic": 0.1157
   },
   {
    "date": "2018-10-31",
-   "ic": 0.0027
+   "ic": 0.0074
   },
   {
    "date": "2018-11-30",
-   "ic": -0.0187
+   "ic": 0.0165
   },
   {
    "date": "2018-12-31",
-   "ic": -0.1435
+   "ic": -0.0383
   },
   {
    "date": "2019-01-31",
-   "ic": 0.021
+   "ic": -0.0471
   },
   {
    "date": "2019-02-28",
-   "ic": 0.2569
+   "ic": -0.0745
   },
   {
    "date": "2019-03-29",
-   "ic": 0.115
+   "ic": -0.1286
   },
   {
    "date": "2019-04-30",
-   "ic": 0.1828
+   "ic": 0.0234
   },
   {
    "date": "2019-05-31",
-   "ic": 0.1441
+   "ic": 0.0032
   },
   {
    "date": "2019-06-28",
-   "ic": 0.1837
+   "ic": 0.0354
   },
   {
    "date": "2019-07-31",
-   "ic": 0.0199
+   "ic": 0.0321
   },
   {
    "date": "2019-08-30",
-   "ic": -0.3288
+   "ic": 0.0131
   },
   {
    "date": "2019-09-30",
-   "ic": -0.3335
+   "ic": 0.0249
   },
   {
    "date": "2019-10-31",
-   "ic": -0.0587
+   "ic": -0.0702
   },
   {
    "date": "2019-11-29",
-   "ic": 0.1754
+   "ic": -0.0437
   },
   {
    "date": "2019-12-31",
-   "ic": 0.2896
+   "ic": 0.0532
   },
   {
    "date": "2020-01-31",
-   "ic": 0.1697
+   "ic": 0.1169
   },
   {
    "date": "2020-02-28",
-   "ic": 0.1073
+   "ic": 0.0816
   },
   {
    "date": "2020-03-31",
-   "ic": -0.2603
+   "ic": -0.0624
   },
   {
    "date": "2020-04-30",
-   "ic": 0.0296
+   "ic": -0.0031
   },
   {
    "date": "2020-05-29",
-   "ic": -0.1261
+   "ic": 0.062
   },
   {
    "date": "2020-06-30",
-   "ic": 0.0679
+   "ic": 0.0746
   },
   {
    "date": "2020-07-31",
-   "ic": -0.1911
+   "ic": 0.0037
   },
   {
    "date": "2020-08-31",
-   "ic": -0.4847
+   "ic": -0.1275
   },
   {
    "date": "2020-09-30",
-   "ic": -0.6015
+   "ic": -0.1115
   },
   {
    "date": "2020-10-30",
-   "ic": -0.6079
+   "ic": -0.1044
   },
   {
    "date": "2020-11-30",
-   "ic": -0.5777
+   "ic": -0.0462
   },
   {
    "date": "2020-12-31",
-   "ic": -0.4211
+   "ic": 0.0558
   },
   {
    "date": "2021-01-29",
-   "ic": -0.36
+   "ic": 0.0766
   },
   {
    "date": "2021-02-26",
-   "ic": 0.036
+   "ic": 0.1322
   },
   {
    "date": "2021-03-31",
-   "ic": 0.0428
+   "ic": 0.1193
   },
   {
    "date": "2021-04-30",
-   "ic": 0.23
+   "ic": 0.1638
   },
   {
    "date": "2021-05-28",
-   "ic": 0.1654
+   "ic": 0.175
   },
   {
    "date": "2021-06-30",
-   "ic": 0.0578
+   "ic": 0.0471
   },
   {
    "date": "2021-07-30",
-   "ic": -0.14
+   "ic": -0.0323
   },
   {
    "date": "2021-08-31",
-   "ic": -0.0261
+   "ic": 0.0138
   },
   {
    "date": "2021-09-30",
-   "ic": 0.1594
+   "ic": 0.1094
   },
   {
    "date": "2021-10-29",
-   "ic": 0.0913
+   "ic": 0.0829
   },
   {
    "date": "2021-11-30",
-   "ic": 0.0174
+   "ic": 0.0099
   },
   {
    "date": "2021-12-31",
-   "ic": 0.0018
+   "ic": -0.0522
   },
   {
    "date": "2022-01-31",
-   "ic": 0.1189
+   "ic": 0.037
   },
   {
    "date": "2022-02-28",
-   "ic": 0.2138
+   "ic": 0.1414
   },
   {
    "date": "2022-03-31",
-   "ic": 0.378
+   "ic": 0.1689
   },
   {
    "date": "2022-04-29",
-   "ic": -0.0034
+   "ic": -0.0224
   },
   {
    "date": "2022-05-31",
-   "ic": 0.1081
+   "ic": -0.0521
   },
   {
    "date": "2022-06-30",
-   "ic": -0.075
+   "ic": -0.0494
   },
   {
    "date": "2022-07-29",
-   "ic": 0.0529
+   "ic": 0.0183
   },
   {
    "date": "2022-08-31",
-   "ic": -0.0464
+   "ic": 0.0323
   },
   {
    "date": "2022-09-30",
-   "ic": 0.0146
+   "ic": 0.0635
   },
   {
    "date": "2022-10-31",
-   "ic": -0.2798
+   "ic": 0.0441
   },
   {
    "date": "2022-11-30",
-   "ic": -0.2284
+   "ic": -0.0466
   },
   {
    "date": "2022-12-30",
-   "ic": -0.2453
+   "ic": -0.0113
   },
   {
    "date": "2023-01-31",
-   "ic": 0.199
+   "ic": 0.0272
   },
   {
    "date": "2023-02-28",
-   "ic": 0.0516
+   "ic": 0.0113
   },
   {
    "date": "2023-03-31",
-   "ic": -0.1562
+   "ic": -0.0468
   },
   {
    "date": "2023-04-28",
-   "ic": -0.3545
+   "ic": -0.0679
   },
   {
    "date": "2023-05-31",
-   "ic": -0.1547
+   "ic": 0.0124
   },
   {
    "date": "2023-06-30",
-   "ic": 0.0905
+   "ic": 0.0822
   },
   {
    "date": "2023-07-31",
-   "ic": 0.4377
+   "ic": 0.1385
   },
   {
    "date": "2023-08-31",
-   "ic": 0.1732
+   "ic": 0.0179
   },
   {
    "date": "2023-09-29",
-   "ic": -0.2152
+   "ic": -0.0788
   },
   {
    "date": "2023-10-31",
-   "ic": -0.324
+   "ic": -0.0779
   },
   {
    "date": "2023-11-30",
-   "ic": -0.221
+   "ic": -0.0414
   },
   {
    "date": "2023-12-29",
-   "ic": 0.0085
+   "ic": -0.0202
   },
   {
    "date": "2024-01-31",
-   "ic": -0.1018
+   "ic": -0.1032
   },
   {
    "date": "2024-02-29",
-   "ic": -0.0239
+   "ic": -0.1068
   },
   {
    "date": "2024-03-28",
-   "ic": 0.0778
+   "ic": -0.0802
   },
   {
    "date": "2024-04-30",
-   "ic": 0.0337
+   "ic": 0.0146
   },
   {
    "date": "2024-05-31",
-   "ic": 0.1118
+   "ic": 0.0131
   },
   {
    "date": "2024-06-28",
-   "ic": -0.007
+   "ic": 0.007
   },
   {
    "date": "2024-07-31",
-   "ic": 0.0226
+   "ic": -0.108
   },
   {
    "date": "2024-08-30",
-   "ic": -0.0902
+   "ic": -0.0612
   },
   {
    "date": "2024-09-30",
-   "ic": -0.0155
+   "ic": -0.0678
   },
   {
    "date": "2024-10-31",
-   "ic": 0.0041
+   "ic": -0.0175
   },
   {
    "date": "2024-11-29",
-   "ic": 0.3118
+   "ic": -0.0018
   },
   {
    "date": "2024-12-31",
-   "ic": 0.4499
+   "ic": 0.0006
   },
   {
    "date": "2025-01-31",
-   "ic": 0.3076
+   "ic": -0.0249
   },
   {
    "date": "2025-02-28",
-   "ic": 0.0022
+   "ic": -0.0304
   },
   {
    "date": "2025-03-31",
-   "ic": -0.4025
+   "ic": -0.0574
   },
   {
    "date": "2025-04-30",
-   "ic": -0.4061
+   "ic": -0.054
   },
   {
    "date": "2025-05-30",
-   "ic": -0.3329
+   "ic": -0.0504
   },
   {
    "date": "2025-06-30",
-   "ic": -0.1781
+   "ic": -0.0442
   },
   {
    "date": "2025-07-31",
-   "ic": -0.2432
+   "ic": -0.0262
   },
   {
    "date": "2025-08-29",
-   "ic": -0.082
+   "ic": -0.0619
   },
   {
    "date": "2025-09-30",
-   "ic": -0.1722
+   "ic": -0.0032
   },
   {
    "date": "2025-10-31",
-   "ic": -0.0388
+   "ic": -0.0534
   },
   {
    "date": "2025-11-28",
-   "ic": -0.0276
+   "ic": -0.0467
   },
   {
    "date": "2025-12-31",
-   "ic": 0.0776
+   "ic": -0.0542
   },
   {
    "date": "2026-01-30",
-   "ic": -0.1284
+   "ic": -0.005
   },
   {
    "date": "2026-02-27",
-   "ic": -0.3106
+   "ic": -0.0126
   },
   {
    "date": "2026-03-31",
-   "ic": -0.2635
+   "ic": -0.0606
   },
   {
    "date": "2026-04-30",
-   "ic": 0.0476
+   "ic": -0.0377
   },
   {
    "date": "2026-05-29",
-   "ic": 0.2103
+   "ic": 0.0725
   },
   {
    "date": "2026-06-30",
-   "ic": 0.1782
+   "ic": 0.083
   },
   {
    "date": "2026-07-31",
-   "ic": 0.1387
+   "ic": 0.0765
   },
   {
    "date": "2026-08-31",
-   "ic": 0.3092
+   "ic": 0.1882
   }
  ],
  "version": "3.1",
  "status": "not_validated",
- "generated_at": "2026-12-21T13:55:10.198580+00:00",
+ "generated_at": "2026-12-21T14:05:51.624971+00:00",
  "horizon_sessions": 63,
  "data": {
-  "source": "Yahoo Finance fiyatları, tarihsel S&P 500 üyeliği",
+  "source": "Yahoo Finance fiyatları, SEC EDGAR bilançoları, tarihsel S&P 500 üyeliği",
   "panel_rows": 62475,
   "months": 144,
   "mean_member_coverage_pct": 86.1,
   "min_member_coverage_pct": 69.1,
-  "filing_coverage_pct": null,
-  "filing_missing": [],
+  "filing_coverage_pct": {
+   "earnings_yield": 97.0,
+   "fcf_yield": 95.6,
+   "book_to_price": 97.5,
+   "sales_yield": 92.2,
+   "gross_profitability": 58.9,
+   "return_on_assets": 98.2,
+   "accruals": 96.5,
+   "asset_growth": 98.4,
+   "revenue_growth": 90.5,
+   "earnings_change": 97.4,
+   "share_issuance": 97.0
+  },
+  "filing_missing": [
+   "NU",
+   "POM",
+   "SE",
+   "AES",
+   "ANSS",
+   "AVB",
+   "BBBY",
+   "CAM",
+   "CSRA",
+   "EA",
+   "EMC",
+   "EQR",
+   "FB",
+   "INFO",
+   "KVUE",
+   "LEG",
+   "LO",
+   "NFX",
+   "PCL",
+   "PCLN",
+   "PSKY",
+   "QRVO",
+   "SBNY",
+   "SPLS",
+   "TECH",
+   "WBD"
+  ],
   "note": "Yahoo'da artık bulunmayan eski üyeler eksiktir; hayatta kalma yanlılığı azalır ama bitmez."
  },
  "fundamentals_failed": [],
