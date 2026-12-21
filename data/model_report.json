@@ -4,10 +4,10 @@
  "gate": {
   "passed": false,
   "checks": {
-   "Yeterli ay sayısı": false,
-   "Ortalama sıra uyumu": true,
+   "Yeterli ay sayısı": true,
+   "Ortalama sıra uyumu": false,
    "İstatistiksel güç": false,
-   "Pozitif ay oranı": true,
+   "Pozitif ay oranı": false,
    "İlk 30 hissenin farkı": false
   },
   "thresholds": {
@@ -19,12 +19,12 @@
   }
  },
  "selection_period": [
-  "2015-05-29",
-  "2016-10-31"
+  "2018-03-29",
+  "2023-03-31"
  ],
  "holdout_period": [
-  "2017-01-31",
-  "2017-10-31"
+  "2023-06-30",
+  "2026-08-31"
  ],
  "models": [
   {
@@ -32,26 +32,26 @@
    "label": "Momentum (12-1 ay)",
    "reference_only": false,
    "selection": {
-    "months": 18,
-    "mean_ic": -0.0106,
-    "t_stat": -0.16,
-    "ic_std": 0.1994,
-    "positive_months_pct": 50.0,
-    "quintile_spread_3m_pct": -0.78,
-    "top30_excess_3m_pct": 0.41,
-    "worst_year_ic": -0.1341,
+    "months": 61,
+    "mean_ic": -0.0393,
+    "t_stat": -1.09,
+    "ic_std": 0.1939,
+    "positive_months_pct": 44.3,
+    "quintile_spread_3m_pct": -1.63,
+    "top30_excess_3m_pct": -1.17,
+    "worst_year_ic": -0.1264,
     "monthly_turnover_pct": 34.3
    },
    "holdout": {
-    "months": 10,
-    "mean_ic": 0.0734,
-    "t_stat": 3.34,
-    "ic_std": 0.0752,
-    "positive_months_pct": 80.0,
-    "quintile_spread_3m_pct": 1.72,
-    "top30_excess_3m_pct": 1.93,
-    "worst_year_ic": 0.0734,
-    "monthly_turnover_pct": 30.4
+    "months": 39,
+    "mean_ic": 0.0292,
+    "t_stat": 1.24,
+    "ic_std": 0.1156,
+    "positive_months_pct": 59.0,
+    "quintile_spread_3m_pct": 2.0,
+    "top30_excess_3m_pct": 2.98,
+    "worst_year_ic": -0.0015,
+    "monthly_turnover_pct": 31.8
    }
   },
   {
@@ -59,26 +59,26 @@
    "label": "Düşük oynaklık",
    "reference_only": false,
    "selection": {
-    "months": 18,
-    "mean_ic": 0.016,
-    "t_stat": 0.23,
-    "ic_std": 0.2094,
-    "positive_months_pct": 50.0,
-    "quintile_spread_3m_pct": -0.41,
-    "top30_excess_3m_pct": 0.34,
-    "worst_year_ic": -0.1386,
-    "monthly_turnover_pct": 12.0
+    "months": 61,
+    "mean_ic": -0.0242,
+    "t_stat": -0.57,
+    "ic_std": 0.2272,
+    "positive_months_pct": 57.4,
+    "quintile_spread_3m_pct": -1.58,
+    "top30_excess_3m_pct": -0.51,
+    "worst_year_ic": -0.2413,
+    "monthly_turnover_pct": 15.4
    },
    "holdout": {
-    "months": 10,
-    "mean_ic": 0.0541,
-    "t_stat": 1.41,
-    "ic_std": 0.1039,
-    "positive_months_pct": 80.0,
-    "quintile_spread_3m_pct": 0.94,
-    "top30_excess_3m_pct": -0.59,
-    "worst_year_ic": 0.0541,
-    "monthly_turnover_pct": 15.2
+    "months": 39,
+    "mean_ic": -0.0152,
+    "t_stat": -0.32,
+    "ic_std": 0.2179,
+    "positive_months_pct": 48.7,
+    "quintile_spread_3m_pct": -2.28,
+    "top30_excess_3m_pct": -0.73,
+    "worst_year_ic": -0.1247,
+    "monthly_turnover_pct": 12.7
    }
   },
   {
@@ -86,26 +86,26 @@
    "label": "Momentum + düşük risk",
    "reference_only": false,
    "selection": {
-    "months": 18,
-    "mean_ic": 0.0137,
-    "t_stat": 0.17,
-    "ic_std": 0.2395,
-    "positive_months_pct": 55.6,
-    "quintile_spread_3m_pct": -0.17,
-    "top30_excess_3m_pct": -0.24,
-    "worst_year_ic": -0.1556,
-    "monthly_turnover_pct": 25.3
+    "months": 61,
+    "mean_ic": -0.0265,
+    "t_stat": -0.6,
+    "ic_std": 0.2336,
+    "positive_months_pct": 54.1,
+    "quintile_spread_3m_pct": -1.66,
+    "top30_excess_3m_pct": -1.21,
+    "worst_year_ic": -0.2051,
+    "monthly_turnover_pct": 30.1
    },
    "holdout": {
-    "months": 10,
-    "mean_ic": 0.0888,
-    "t_stat": 2.73,
-    "ic_std": 0.0964,
-    "positive_months_pct": 80.0,
-    "quintile_spread_3m_pct": 1.96,
-    "top30_excess_3m_pct": 0.73,
-    "worst_year_ic": 0.0888,
-    "monthly_turnover_pct": 27.4
+    "months": 39,
+    "mean_ic": 0.0172,
+    "t_stat": 0.59,
+    "ic_std": 0.1389,
+    "positive_months_pct": 59.0,
+    "quintile_spread_3m_pct": 0.07,
+    "top30_excess_3m_pct": -0.67,
+    "worst_year_ic": -0.0575,
+    "monthly_turnover_pct": 28.8
    }
   },
   {
@@ -113,26 +113,26 @@
    "label": "Ridge (sektöre göre sıra)",
    "reference_only": false,
    "selection": {
-    "months": 18,
-    "mean_ic": -0.1129,
-    "t_stat": -2.07,
-    "ic_std": 0.1827,
-    "positive_months_pct": 38.9,
-    "quintile_spread_3m_pct": -3.93,
-    "top30_excess_3m_pct": -1.82,
-    "worst_year_ic": -0.1673,
-    "monthly_turnover_pct": 40.4
+    "months": 61,
+    "mean_ic": -0.0529,
+    "t_stat": -1.77,
+    "ic_std": 0.1798,
+    "positive_months_pct": 41.0,
+    "quintile_spread_3m_pct": -1.74,
+    "top30_excess_3m_pct": -1.2,
+    "worst_year_ic": -0.1266,
+    "monthly_turnover_pct": 49.2
    },
    "holdout": {
-    "months": 10,
-    "mean_ic": -0.085,
-    "t_stat": -2.78,
-    "ic_std": 0.0945,
-    "positive_months_pct": 30.0,
-    "quintile_spread_3m_pct": -2.21,
-    "top30_excess_3m_pct": -2.89,
-    "worst_year_ic": -0.085,
-    "monthly_turnover_pct": 63.3
+    "months": 39,
+    "mean_ic": -0.0053,
+    "t_stat": -0.11,
+    "ic_std": 0.2208,
+    "positive_months_pct": 46.2,
+    "quintile_spread_3m_pct": 0.71,
+    "top30_excess_3m_pct": 0.65,
+    "worst_year_ic": -0.0791,
+    "monthly_turnover_pct": 45.0
    }
   },
   {
@@ -140,26 +140,26 @@
    "label": "Sığ ağaçlar (sektöre göre sıra)",
    "reference_only": false,
    "selection": {
-    "months": 18,
-    "mean_ic": -0.0676,
-    "t_stat": -1.64,
-    "ic_std": 0.1407,
-    "positive_months_pct": 33.3,
-    "quintile_spread_3m_pct": -2.25,
-    "top30_excess_3m_pct": -2.27,
-    "worst_year_ic": -0.1357,
-    "monthly_turnover_pct": 55.3
+    "months": 61,
+    "mean_ic": -0.0283,
+    "t_stat": -1.53,
+    "ic_std": 0.109,
+    "positive_months_pct": 32.8,
+    "quintile_spread_3m_pct": -0.68,
+    "top30_excess_3m_pct": -0.36,
+    "worst_year_ic": -0.0834,
+    "monthly_turnover_pct": 53.9
    },
    "holdout": {
-    "months": 10,
-    "mean_ic": -0.0225,
-    "t_stat": -0.94,
-    "ic_std": 0.07,
-    "positive_months_pct": 30.0,
-    "quintile_spread_3m_pct": -0.28,
-    "top30_excess_3m_pct": -1.19,
-    "worst_year_ic": -0.0225,
-    "monthly_turnover_pct": 58.5
+    "months": 39,
+    "mean_ic": 0.0019,
+    "t_stat": 0.06,
+    "ic_std": 0.1576,
+    "positive_months_pct": 43.6,
+    "quintile_spread_3m_pct": 0.7,
+    "top30_excess_3m_pct": -0.35,
+    "worst_year_ic": -0.0636,
+    "monthly_turnover_pct": 41.6
    }
   },
   {
@@ -167,26 +167,26 @@
    "label": "Topluluk (üçünün ortalaması)",
    "reference_only": false,
    "selection": {
-    "months": 18,
-    "mean_ic": -0.0554,
-    "t_stat": -0.93,
-    "ic_std": 0.1876,
-    "positive_months_pct": 50.0,
-    "quintile_spread_3m_pct": -2.52,
-    "top30_excess_3m_pct": -0.93,
-    "worst_year_ic": -0.1638,
-    "monthly_turnover_pct": 41.4
+    "months": 61,
+    "mean_ic": -0.0471,
+    "t_stat": -1.51,
+    "ic_std": 0.1725,
+    "positive_months_pct": 42.6,
+    "quintile_spread_3m_pct": -1.4,
+    "top30_excess_3m_pct": -1.26,
+    "worst_year_ic": -0.1122,
+    "monthly_turnover_pct": 51.2
    },
    "holdout": {
-    "months": 10,
-    "mean_ic": -0.0206,
-    "t_stat": -0.81,
-    "ic_std": 0.0823,
-    "positive_months_pct": 50.0,
-    "quintile_spread_3m_pct": -0.2,
-    "top30_excess_3m_pct": -0.12,
-    "worst_year_ic": -0.0206,
-    "monthly_turnover_pct": 66.7
+    "months": 39,
+    "mean_ic": 0.01,
+    "t_stat": 0.27,
+    "ic_std": 0.1721,
+    "positive_months_pct": 48.7,
+    "quintile_spread_3m_pct": 1.21,
+    "top30_excess_3m_pct": 0.79,
+    "worst_year_ic": -0.057,
+    "monthly_turnover_pct": 53.2
    }
   },
   {
@@ -194,159 +194,451 @@
    "label": "Eski yaklaşım (mutlak getiri)",
    "reference_only": true,
    "selection": {
-    "months": 18,
-    "mean_ic": -0.0047,
-    "t_stat": -0.13,
-    "ic_std": 0.1204,
-    "positive_months_pct": 61.1,
-    "quintile_spread_3m_pct": -0.61,
-    "top30_excess_3m_pct": -0.72,
-    "worst_year_ic": -0.0756,
-    "monthly_turnover_pct": 66.5
+    "months": 61,
+    "mean_ic": 0.0168,
+    "t_stat": 0.98,
+    "ic_std": 0.1089,
+    "positive_months_pct": 52.5,
+    "quintile_spread_3m_pct": 0.74,
+    "top30_excess_3m_pct": 1.87,
+    "worst_year_ic": -0.0668,
+    "monthly_turnover_pct": 61.8
    },
    "holdout": {
-    "months": 10,
-    "mean_ic": -0.0104,
-    "t_stat": -0.7,
-    "ic_std": 0.0562,
-    "positive_months_pct": 50.0,
-    "quintile_spread_3m_pct": -0.21,
-    "top30_excess_3m_pct": 0.3,
-    "worst_year_ic": -0.0104,
-    "monthly_turnover_pct": 60.7
+    "months": 39,
+    "mean_ic": -0.0435,
+    "t_stat": -2.5,
+    "ic_std": 0.0998,
+    "positive_months_pct": 33.3,
+    "quintile_spread_3m_pct": -1.19,
+    "top30_excess_3m_pct": 1.46,
+    "worst_year_ic": -0.0636,
+    "monthly_turnover_pct": 59.5
    }
   }
  ],
  "monthly_ic": [
   {
-   "date": "2015-05-29",
-   "ic": 0.2101
+   "date": "2018-03-29",
+   "ic": -0.1049
   },
   {
-   "date": "2015-06-30",
-   "ic": 0.3119
+   "date": "2018-04-30",
+   "ic": -0.1234
   },
   {
-   "date": "2015-07-31",
-   "ic": 0.2125
+   "date": "2018-05-31",
+   "ic": -0.0301
   },
   {
-   "date": "2015-08-31",
-   "ic": 0.1221
+   "date": "2018-06-29",
+   "ic": 0.0648
   },
   {
-   "date": "2015-09-30",
-   "ic": 0.0537
+   "date": "2018-07-31",
+   "ic": 0.2037
   },
   {
-   "date": "2015-10-30",
-   "ic": 0.3311
+   "date": "2018-08-31",
+   "ic": 0.257
   },
   {
-   "date": "2015-11-30",
-   "ic": 0.2406
+   "date": "2018-09-28",
+   "ic": 0.2649
   },
   {
-   "date": "2015-12-31",
-   "ic": 0.1912
+   "date": "2018-10-31",
+   "ic": 0.0027
   },
   {
-   "date": "2016-01-29",
-   "ic": -0.1628
+   "date": "2018-11-30",
+   "ic": -0.0187
   },
   {
-   "date": "2016-02-29",
-   "ic": -0.2007
+   "date": "2018-12-31",
+   "ic": -0.1435
   },
   {
-   "date": "2016-03-31",
-   "ic": 0.114
+   "date": "2019-01-31",
+   "ic": 0.021
   },
   {
-   "date": "2016-04-29",
-   "ic": -0.0064
+   "date": "2019-02-28",
+   "ic": 0.2569
   },
   {
-   "date": "2016-05-31",
-   "ic": -0.0633
+   "date": "2019-03-29",
+   "ic": 0.115
   },
   {
-   "date": "2016-06-30",
-   "ic": -0.3355
+   "date": "2019-04-30",
+   "ic": 0.1828
   },
   {
-   "date": "2016-07-29",
-   "ic": -0.2148
+   "date": "2019-05-31",
+   "ic": 0.1441
   },
   {
-   "date": "2016-08-31",
-   "ic": -0.2418
+   "date": "2019-06-28",
+   "ic": 0.1837
   },
   {
-   "date": "2016-09-30",
-   "ic": -0.0994
+   "date": "2019-07-31",
+   "ic": 0.0199
   },
   {
-   "date": "2016-10-31",
-   "ic": -0.1752
+   "date": "2019-08-30",
+   "ic": -0.3288
   },
   {
-   "date": "2016-11-30",
-   "ic": 0.0051
+   "date": "2019-09-30",
+   "ic": -0.3335
   },
   {
-   "date": "2016-12-30",
-   "ic": 0.0421
+   "date": "2019-10-31",
+   "ic": -0.0587
   },
   {
-   "date": "2017-01-31",
-   "ic": 0.1328
+   "date": "2019-11-29",
+   "ic": 0.1754
   },
   {
-   "date": "2017-02-28",
-   "ic": 0.1692
+   "date": "2019-12-31",
+   "ic": 0.2896
   },
   {
-   "date": "2017-03-31",
-   "ic": 0.1363
+   "date": "2020-01-31",
+   "ic": 0.1697
   },
   {
-   "date": "2017-04-28",
-   "ic": 0.0528
+   "date": "2020-02-28",
+   "ic": 0.1073
   },
   {
-   "date": "2017-05-31",
-   "ic": 0.1004
+   "date": "2020-03-31",
+   "ic": -0.2603
   },
   {
-   "date": "2017-06-30",
-   "ic": 0.0086
+   "date": "2020-04-30",
+   "ic": 0.0296
   },
   {
-   "date": "2017-07-31",
-   "ic": 0.1432
+   "date": "2020-05-29",
+   "ic": -0.1261
   },
   {
-   "date": "2017-08-31",
-   "ic": -0.0408
+   "date": "2020-06-30",
+   "ic": 0.0679
   },
   {
-   "date": "2017-09-29",
-   "ic": 0.001
+   "date": "2020-07-31",
+   "ic": -0.1911
   },
   {
-   "date": "2017-10-31",
-   "ic": -0.1626
+   "date": "2020-08-31",
+   "ic": -0.4847
+  },
+  {
+   "date": "2020-09-30",
+   "ic": -0.6015
+  },
+  {
+   "date": "2020-10-30",
+   "ic": -0.6079
+  },
+  {
+   "date": "2020-11-30",
+   "ic": -0.5777
+  },
+  {
+   "date": "2020-12-31",
+   "ic": -0.4211
+  },
+  {
+   "date": "2021-01-29",
+   "ic": -0.36
+  },
+  {
+   "date": "2021-02-26",
+   "ic": 0.036
+  },
+  {
+   "date": "2021-03-31",
+   "ic": 0.0428
+  },
+  {
+   "date": "2021-04-30",
+   "ic": 0.23
+  },
+  {
+   "date": "2021-05-28",
+   "ic": 0.1654
+  },
+  {
+   "date": "2021-06-30",
+   "ic": 0.0578
+  },
+  {
+   "date": "2021-07-30",
+   "ic": -0.14
+  },
+  {
+   "date": "2021-08-31",
+   "ic": -0.0261
+  },
+  {
+   "date": "2021-09-30",
+   "ic": 0.1594
+  },
+  {
+   "date": "2021-10-29",
+   "ic": 0.0913
+  },
+  {
+   "date": "2021-11-30",
+   "ic": 0.0174
+  },
+  {
+   "date": "2021-12-31",
+   "ic": 0.0018
+  },
+  {
+   "date": "2022-01-31",
+   "ic": 0.1189
+  },
+  {
+   "date": "2022-02-28",
+   "ic": 0.2138
+  },
+  {
+   "date": "2022-03-31",
+   "ic": 0.378
+  },
+  {
+   "date": "2022-04-29",
+   "ic": -0.0034
+  },
+  {
+   "date": "2022-05-31",
+   "ic": 0.1081
+  },
+  {
+   "date": "2022-06-30",
+   "ic": -0.075
+  },
+  {
+   "date": "2022-07-29",
+   "ic": 0.0529
+  },
+  {
+   "date": "2022-08-31",
+   "ic": -0.0464
+  },
+  {
+   "date": "2022-09-30",
+   "ic": 0.0146
+  },
+  {
+   "date": "2022-10-31",
+   "ic": -0.2798
+  },
+  {
+   "date": "2022-11-30",
+   "ic": -0.2284
+  },
+  {
+   "date": "2022-12-30",
+   "ic": -0.2453
+  },
+  {
+   "date": "2023-01-31",
+   "ic": 0.199
+  },
+  {
+   "date": "2023-02-28",
+   "ic": 0.0516
+  },
+  {
+   "date": "2023-03-31",
+   "ic": -0.1562
+  },
+  {
+   "date": "2023-04-28",
+   "ic": -0.3545
+  },
+  {
+   "date": "2023-05-31",
+   "ic": -0.1547
+  },
+  {
+   "date": "2023-06-30",
+   "ic": 0.0905
+  },
+  {
+   "date": "2023-07-31",
+   "ic": 0.4377
+  },
+  {
+   "date": "2023-08-31",
+   "ic": 0.1732
+  },
+  {
+   "date": "2023-09-29",
+   "ic": -0.2152
+  },
+  {
+   "date": "2023-10-31",
+   "ic": -0.324
+  },
+  {
+   "date": "2023-11-30",
+   "ic": -0.221
+  },
+  {
+   "date": "2023-12-29",
+   "ic": 0.0085
+  },
+  {
+   "date": "2024-01-31",
+   "ic": -0.1018
+  },
+  {
+   "date": "2024-02-29",
+   "ic": -0.0239
+  },
+  {
+   "date": "2024-03-28",
+   "ic": 0.0778
+  },
+  {
+   "date": "2024-04-30",
+   "ic": 0.0337
+  },
+  {
+   "date": "2024-05-31",
+   "ic": 0.1118
+  },
+  {
+   "date": "2024-06-28",
+   "ic": -0.007
+  },
+  {
+   "date": "2024-07-31",
+   "ic": 0.0226
+  },
+  {
+   "date": "2024-08-30",
+   "ic": -0.0902
+  },
+  {
+   "date": "2024-09-30",
+   "ic": -0.0155
+  },
+  {
+   "date": "2024-10-31",
+   "ic": 0.0041
+  },
+  {
+   "date": "2024-11-29",
+   "ic": 0.3118
+  },
+  {
+   "date": "2024-12-31",
+   "ic": 0.4499
+  },
+  {
+   "date": "2025-01-31",
+   "ic": 0.3076
+  },
+  {
+   "date": "2025-02-28",
+   "ic": 0.0022
+  },
+  {
+   "date": "2025-03-31",
+   "ic": -0.4025
+  },
+  {
+   "date": "2025-04-30",
+   "ic": -0.4061
+  },
+  {
+   "date": "2025-05-30",
+   "ic": -0.3329
+  },
+  {
+   "date": "2025-06-30",
+   "ic": -0.1781
+  },
+  {
+   "date": "2025-07-31",
+   "ic": -0.2432
+  },
+  {
+   "date": "2025-08-29",
+   "ic": -0.082
+  },
+  {
+   "date": "2025-09-30",
+   "ic": -0.1722
+  },
+  {
+   "date": "2025-10-31",
+   "ic": -0.0388
+  },
+  {
+   "date": "2025-11-28",
+   "ic": -0.0276
+  },
+  {
+   "date": "2025-12-31",
+   "ic": 0.0776
+  },
+  {
+   "date": "2026-01-30",
+   "ic": -0.1284
+  },
+  {
+   "date": "2026-02-27",
+   "ic": -0.3106
+  },
+  {
+   "date": "2026-03-31",
+   "ic": -0.2635
+  },
+  {
+   "date": "2026-04-30",
+   "ic": 0.0476
+  },
+  {
+   "date": "2026-05-29",
+   "ic": 0.2103
+  },
+  {
+   "date": "2026-06-30",
+   "ic": 0.1782
+  },
+  {
+   "date": "2026-07-31",
+   "ic": 0.1387
+  },
+  {
+   "date": "2026-08-31",
+   "ic": 0.3092
   }
  ],
- "version": "3.0-on-sinama",
- "status": "preliminary",
- "generated_at": "2026-12-21",
+ "version": "3.0",
+ "status": "not_validated",
+ "generated_at": "2026-12-21T10:27:58.676176+00:00",
  "horizon_sessions": 63,
  "data": {
-  "source": "Açık veri: 505 hisse, Şubat 2013 – Şubat 2018, tarihsel S&P 500 üyeliği",
-  "panel_rows": 21313,
-  "months": 48,
-  "note": "Ön sınama. Eğitim için 12 ay kullanıldı ve temettüler dahil değil; asıl karar aylık iş 13 yıllık veriyle çalışınca verilir."
- }
+  "source": "Yahoo Finance, tarihsel S&P 500 üyeliği",
+  "panel_rows": 62475,
+  "months": 144,
+  "mean_member_coverage_pct": 86.1,
+  "min_member_coverage_pct": 69.1,
+  "note": "Yahoo'da artık bulunmayan eski üyeler eksiktir; hayatta kalma yanlılığı azalır ama bitmez."
+ },
+ "fundamentals_failed": [],
+ "fundamentals_refreshed": true
 }
