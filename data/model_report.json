@@ -13,7 +13,7 @@
   "thresholds": {
    "min_months": 24,
    "min_ic": 0.01,
-   "min_t": 1.65,
+   "min_t": 1.96,
    "min_positive_pct": 55.0,
    "min_top_excess_pct": 0.0
   }
@@ -31,6 +31,7 @@
    "name": "momentum",
    "label": "Momentum (12-1 ay)",
    "reference_only": false,
+   "uses_filings": false,
    "selection": {
     "months": 61,
     "mean_ic": -0.0393,
@@ -58,6 +59,7 @@
    "name": "dusuk_oynaklik",
    "label": "Düşük oynaklık",
    "reference_only": false,
+   "uses_filings": false,
    "selection": {
     "months": 61,
     "mean_ic": -0.0242,
@@ -85,6 +87,7 @@
    "name": "momentum_dusuk_risk",
    "label": "Momentum + düşük risk",
    "reference_only": false,
+   "uses_filings": false,
    "selection": {
     "months": 61,
     "mean_ic": -0.0265,
@@ -93,7 +96,7 @@
     "positive_months_pct": 54.1,
     "quintile_spread_3m_pct": -1.66,
     "top30_excess_3m_pct": -1.21,
-    "worst_year_ic": -0.2051,
+    "worst_year_ic": -0.205,
     "monthly_turnover_pct": 30.1
    },
    "holdout": {
@@ -112,15 +115,16 @@
    "name": "ridge_sira",
    "label": "Ridge (sektöre göre sıra)",
    "reference_only": false,
+   "uses_filings": false,
    "selection": {
     "months": 61,
     "mean_ic": -0.0529,
     "t_stat": -1.77,
     "ic_std": 0.1798,
     "positive_months_pct": 41.0,
-    "quintile_spread_3m_pct": -1.74,
-    "top30_excess_3m_pct": -1.2,
-    "worst_year_ic": -0.1266,
+    "quintile_spread_3m_pct": -1.72,
+    "top30_excess_3m_pct": -1.21,
+    "worst_year_ic": -0.1267,
     "monthly_turnover_pct": 49.2
    },
    "holdout": {
@@ -139,81 +143,84 @@
    "name": "agac_sira",
    "label": "Sığ ağaçlar (sektöre göre sıra)",
    "reference_only": false,
+   "uses_filings": false,
    "selection": {
     "months": 61,
-    "mean_ic": -0.0283,
+    "mean_ic": -0.0284,
     "t_stat": -1.53,
-    "ic_std": 0.109,
-    "positive_months_pct": 32.8,
-    "quintile_spread_3m_pct": -0.68,
-    "top30_excess_3m_pct": -0.36,
-    "worst_year_ic": -0.0834,
-    "monthly_turnover_pct": 53.9
+    "ic_std": 0.1094,
+    "positive_months_pct": 34.4,
+    "quintile_spread_3m_pct": -0.65,
+    "top30_excess_3m_pct": -0.28,
+    "worst_year_ic": -0.0825,
+    "monthly_turnover_pct": 53.3
    },
    "holdout": {
     "months": 39,
-    "mean_ic": 0.0019,
-    "t_stat": 0.06,
-    "ic_std": 0.1576,
+    "mean_ic": 0.0028,
+    "t_stat": 0.08,
+    "ic_std": 0.1575,
     "positive_months_pct": 43.6,
-    "quintile_spread_3m_pct": 0.7,
-    "top30_excess_3m_pct": -0.35,
-    "worst_year_ic": -0.0636,
-    "monthly_turnover_pct": 41.6
+    "quintile_spread_3m_pct": 0.46,
+    "top30_excess_3m_pct": -0.2,
+    "worst_year_ic": -0.0625,
+    "monthly_turnover_pct": 42.0
    }
   },
   {
    "name": "topluluk",
    "label": "Topluluk (üçünün ortalaması)",
    "reference_only": false,
+   "uses_filings": false,
    "selection": {
     "months": 61,
-    "mean_ic": -0.0471,
-    "t_stat": -1.51,
-    "ic_std": 0.1725,
+    "mean_ic": -0.0472,
+    "t_stat": -1.52,
+    "ic_std": 0.1726,
     "positive_months_pct": 42.6,
     "quintile_spread_3m_pct": -1.4,
-    "top30_excess_3m_pct": -1.26,
-    "worst_year_ic": -0.1122,
-    "monthly_turnover_pct": 51.2
+    "top30_excess_3m_pct": -1.25,
+    "worst_year_ic": -0.1115,
+    "monthly_turnover_pct": 51.0
    },
    "holdout": {
     "months": 39,
-    "mean_ic": 0.01,
-    "t_stat": 0.27,
-    "ic_std": 0.1721,
+    "mean_ic": 0.0104,
+    "t_stat": 0.28,
+    "ic_std": 0.1726,
     "positive_months_pct": 48.7,
-    "quintile_spread_3m_pct": 1.21,
-    "top30_excess_3m_pct": 0.79,
-    "worst_year_ic": -0.057,
-    "monthly_turnover_pct": 53.2
+    "quintile_spread_3m_pct": 1.14,
+    "top30_excess_3m_pct": 1.06,
+    "worst_year_ic": -0.0565,
+    "monthly_turnover_pct": 53.0
    }
   },
   {
    "name": "v2_tarzi",
    "label": "Eski yaklaşım (mutlak getiri)",
    "reference_only": true,
+   "uses_filings": false,
    "selection": {
     "months": 61,
-    "mean_ic": 0.0168,
-    "t_stat": 0.98,
-    "ic_std": 0.1089,
-    "positive_months_pct": 52.5,
-    "quintile_spread_3m_pct": 0.74,
-    "top30_excess_3m_pct": 1.87,
-    "worst_year_ic": -0.0668,
-    "monthly_turnover_pct": 61.8
+    "mean_ic": 0.0161,
+    "t_stat": 0.94,
+    "ic_std": 0.1092,
+    "positive_months_pct": 55.7,
+    "quintile_spread_3m_pct": 0.84,
+    "top30_excess_3m_pct": 1.88,
+    "worst_year_ic": -0.0707,
+    "monthly_turnover_pct": 60.8
    },
    "holdout": {
     "months": 39,
-    "mean_ic": -0.0435,
-    "t_stat": -2.5,
-    "ic_std": 0.0998,
-    "positive_months_pct": 33.3,
-    "quintile_spread_3m_pct": -1.19,
-    "top30_excess_3m_pct": 1.46,
-    "worst_year_ic": -0.0636,
-    "monthly_turnover_pct": 59.5
+    "mean_ic": -0.0403,
+    "t_stat": -2.3,
+    "ic_std": 0.1008,
+    "positive_months_pct": 30.8,
+    "quintile_spread_3m_pct": -1.0,
+    "top30_excess_3m_pct": 1.3,
+    "worst_year_ic": -0.0593,
+    "monthly_turnover_pct": 60.4
    }
   }
  ],
@@ -256,7 +263,7 @@
   },
   {
    "date": "2018-12-31",
-   "ic": -0.1435
+   "ic": -0.1436
   },
   {
    "date": "2019-01-31",
@@ -627,16 +634,18 @@
    "ic": 0.3092
   }
  ],
- "version": "3.0",
+ "version": "3.1",
  "status": "not_validated",
- "generated_at": "2026-12-21T10:27:58.676176+00:00",
+ "generated_at": "2026-12-21T12:15:45.335450+00:00",
  "horizon_sessions": 63,
  "data": {
-  "source": "Yahoo Finance, tarihsel S&P 500 üyeliği",
+  "source": "Yahoo Finance fiyatları, tarihsel S&P 500 üyeliği",
   "panel_rows": 62475,
   "months": 144,
   "mean_member_coverage_pct": 86.1,
   "min_member_coverage_pct": 69.1,
+  "filing_coverage_pct": null,
+  "filing_missing": [],
   "note": "Yahoo'da artık bulunmayan eski üyeler eksiktir; hayatta kalma yanlılığı azalır ama bitmez."
  },
  "fundamentals_failed": [],
