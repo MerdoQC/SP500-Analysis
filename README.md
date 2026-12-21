@@ -19,9 +19,13 @@ S&P 500 şirketlerini temel değerleme, analist hedefleri ve sınanmış model s
 | İş | Zaman | Ne yapar |
 |---|---|---|
 | Günlük güncelleme | Hafta içi kapanış sonrası ve ertesi sabah | Yalnızca kapanmış seansları ekler, kaçanları tamamlar, bölünmeleri düzeltir |
-| Aylık model | Ayın 2'si | Modelleri 13 yıllık veriyle sınar, temel veriyi ve puanları yeniler |
+| Tam güncelleme | Ayın 2'si | Modelleri 13 yıllık veriyle sınar, temel veriyi ve puanları yeniler |
 
-İkisi de **Actions → Run workflow** ile elle çalıştırılabilir.
+İkisi de aynı iş akışıdır (`update-data.yml`, `kapsam`: `gunluk` veya `tam`).
+
+### Panelden güncelleme
+
+Yeni paneldeki **Günlük güncelle** ve **Tümünü güncelle** tuşları bu işi başlatır. İlk kullanımda yalnızca bu depoya ve yalnızca **Actions: Read and write** iznine sahip, süreli bir GitHub anahtarı (fine-grained token) istenir. Anahtar tarayıcıda saklanır, depoya yazılmaz. `merdoqc.github.io` altındaki diğer siteleriniz aynı tarayıcı deposunu paylaşır; bu yüzden anahtara başka izin vermeyin.
 
 ## Model kuralı
 

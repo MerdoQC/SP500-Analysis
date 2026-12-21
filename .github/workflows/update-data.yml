@@ -1,28 +1,37 @@
 name: Günlük S&P 500 Fiyat Güncellemesi
+run-name: ${{ (inputs.kapsam == 'tam' || github.event.schedule == '37 9 2 * *') && 'Tam güncelleme' || 'Günlük güncelleme' }}
 
 on:
   workflow_dispatch:
+    inputs:
+      kapsam:
+        description: "gunluk: fiyatlar ve puanlar. tam: ayrıca temel veri, analist hedefleri ve model."
+        type: choice
+        options: [gunluk, tam]
+        default: gunluk
   schedule:
     # Kapanıştan sonra ve gecikme ihtimaline karşı ertesi sabah. Yalnızca kapanmış seanslar yazılır,
     # kaçan seanslar sonraki çalıştırmada tamamlanır.
     - cron: "43 22 * * 1-5"
     - cron: "23 6 * * 2-6"
+    # Ayın 2'sinde tam güncelleme.
+    - cron: "37 9 2 * *"
 
 permissions:
   contents: write
 
 concurrency:
-  group: sp500-data
+  group: sp500-data-${{ github.ref_name }}
   cancel-in-progress: false
 
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -30,12 +39,17 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Kapanmış seansları al
         run: python -m backend.update_data
+      - name: Temel veriyi, analist hedeflerini ve modeli yenile
+        if: inputs.kapsam == 'tam' || github.event.schedule == '37 9 2 * *'
+        run: python -m ml.monthly
       - name: Değişiklikleri kaydet
+        env:
+          BRANCH: ${{ github.ref_name }}
         run: |
           git config user.name "sp500-analysis-bot"
           git config user.email "sp500-analysis-bot@users.noreply.github.com"
           git add data docs
           git diff --cached --quiet && exit 0
-          git commit -m "Günlük piyasa fiyatları güncellendi"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          git commit -m "Piyasa verileri güncellendi"
+          git pull --rebase origin "$BRANCH"
+          git push origin "HEAD:$BRANCH"
