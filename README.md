@@ -45,6 +45,12 @@ Eşikleri sonuca bakarak değiştirmek sınamayı geçersiz kılar.
 
 `ml/technical.py`, Fibonacci, RSI, MACD, Ichimoku gibi 24 yöntemi her hissede son 3 ay, 6 ay, 1 yıl ve 5 yıl için ölçer. Sinyaller her güncellemede, karne haftada bir ve tam güncellemede yenilenir. "Gerçekçi beklenti", geçmiş doğruluğu benzer olan yöntemlerin sonraki üç aydaki gerçek tutma oranıdır.
 
+### Hisse karnesi, yönetici işlemleri ve kâr tahminleri
+
+- **Karne** (`docs/panel/calc.js`, `reportCard`): 14 basit kontrol. Eksik veri eksi sayılmaz, puanı değiştirmez.
+- **Yönetici işlemleri** (`ml/insiders.py`): SEC'in çeyreklik Form 4 setlerinden açık piyasa alım satımları örüntü taramasında sınanır. Son 6 ay Yahoo'dan gösterilir.
+- **Kâr tahmini değişimi** (`backend/estimates.py`): ücretsiz geçmişi olmadığı için ayda bir kaydedilir ve canlı izlenir; puana girmez.
+
 ### SEC iletişim ayarı
 
 SEC, otomatik erişimde ulaşılabilir bir e-posta ister. Depoda **Settings → Secrets and variables → Actions** altında `SEC_CONTACT` adlı bir secret oluşturun (örnek: `Ad Soyad ad@ornek.com`). Ayar yoksa tam güncelleme yine çalışır, ama bilanço kullanan modeller sınanmaz.

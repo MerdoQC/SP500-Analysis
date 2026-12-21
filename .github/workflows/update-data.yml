@@ -39,6 +39,12 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Kapanmış seansları al
         run: python -m backend.update_data
+      - uses: actions/cache@v5
+        if: inputs.kapsam == 'tam' || github.event.schedule == '37 9 2 * *'
+        with:
+          path: .cache/insiders
+          key: insiders-${{ github.run_id }}
+          restore-keys: insiders-
       - name: Temel veriyi, analist hedeflerini ve modeli yenile
         if: inputs.kapsam == 'tam' || github.event.schedule == '37 9 2 * *'
         env:

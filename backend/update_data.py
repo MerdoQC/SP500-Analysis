@@ -11,6 +11,7 @@ import pandas as pd
 
 from backend.corporate_actions import (apply_to_row, load_actions, merge_actions, save_actions,
                                        suspicious_moves)
+from backend.estimates import track_estimates
 from backend.market_calendar import is_session_complete
 from backend.performance import build_performance
 from backend.price_store import Prices, load_prices, save_prices
@@ -155,6 +156,7 @@ def publish(rows: list[dict], prices: Prices, actions: list[dict], stamp: str) -
     rows = score_rows([r | {"ml_status": r.get("ml_status") or "NOT_VALIDATED"} for r in rows], enabled, max(prices))
     forecasts = json.loads(FORECAST_FILE.read_text(encoding="utf-8")) if FORECAST_FILE.exists() else []
     performance = build_performance(forecasts, rows, prices, actions, stamp)
+    performance["estimates"] = track_estimates(prices, actions)
     performance["score_policy"] = {"ml_enabled": enabled, "weights": weights(enabled)}
     compact = {"ensure_ascii": False, "separators": (",", ":"), "allow_nan": False}
     latest = json.dumps(rows, ensure_ascii=False, indent=1, allow_nan=False)

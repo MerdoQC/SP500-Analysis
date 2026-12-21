@@ -42,9 +42,14 @@ REPORT_PATTERNS = {
     "uc_ceyrek_artis": "Üç çeyrek üst üste kâr artışı", "uc_ceyrek_azalis": "Üç çeyrek üst üste kâr düşüşü",
     "rapor_gelir_ve_kar": "Çeyrek raporu: gelir ve kâr birlikte arttı", "iyi_rapor_dusen_fiyat": "Kâr arttı ama hisse rapor öncesi 1 ayda %5+ düştü",
 }
+INSIDER_PATTERNS = {
+    "yonetici_alimi": "Yönetici kendi parasıyla hisse aldı (100 bin $+)", "buyuk_yonetici_alimi": "Büyük yönetici alımı (1 milyon $+)",
+    "toplu_yonetici_alimi": "30 günde en az 3 yönetici aldı", "dususte_yonetici_alimi": "Hisse 3 ayda %10+ düşmüşken yönetici aldı",
+    "toplu_yonetici_satisi": "30 günde 5+ yönetici sattı, alan yok (10 milyon $+)",
+}
 CONDITIONS = {"kar_artiyor": "son çeyrek kârı artıyor", "kar_dusuyor": "son çeyrek kârı düşüyor", "ucuz": "bilançosuna göre ucuz"}
 COMBINED = ("iki_ayri_dusus", "uc_ayri_dusus", "ust_uste_iki_dusus", "sert_dusus", "rsi_asiri_satim", "yillik_dip")
-LABELS = PATTERNS | REPORT_PATTERNS | {f"{p}+{c}": f"{PATTERNS[p]} + {text}" for p in COMBINED for c, text in CONDITIONS.items()}
+LABELS = PATTERNS | REPORT_PATTERNS | INSIDER_PATTERNS | {f"{p}+{c}": f"{PATTERNS[p]} + {text}" for p in COMBINED for c, text in CONDITIONS.items()}
 REPORT_VALID_SESSIONS = 100
 
 
@@ -222,6 +227,36 @@ def add_reports(found: dict, close: pd.DataFrame, filings: pd.DataFrame, monthly
     return out
 
 
+def add_insiders(found: dict, close: pd.DataFrame, insiders: pd.DataFrame) -> dict:
+    """Yönetici işlemleri; SEC'e bildirildiği günden sonraki ilk seansta bilinir sayılır."""
+    shape = close.shape
+    out = dict(found) | {name: np.zeros(shape, bool) for name in INSIDER_PATTERNS}
+    change = (close / close.shift(63) - 1).to_numpy()
+    for ticker, table in insiders.groupby("ticker"):
+        if ticker not in close.columns:
+            continue
+        j = close.columns.get_loc(ticker)
+        table = table.sort_values("filed")
+        filed, buys, sells = table["filed"].to_numpy("datetime64[ns]"), table["buy_value"].to_numpy(), table["sell_value"].to_numpy()
+        owners, sellers = table["owner"].to_numpy(), table["sellers"].to_numpy()
+        for day in np.unique(filed):
+            i = int(close.index.searchsorted(pd.Timestamp(day), side="right"))
+            if i >= shape[0] or day < close.index[0].to_datetime64():
+                continue
+            today = filed == day
+            month = (filed <= day) & (filed > day - np.timedelta64(30, "D"))
+            bought = buys[today].sum()
+            if bought > 0:
+                out["yonetici_alimi"][i, j] |= bought >= 1e5
+                out["buyuk_yonetici_alimi"][i, j] |= bought >= 1e6
+                out["dususte_yonetici_alimi"][i, j] |= bought >= 1e5 and change[i, j] <= -0.10
+                out["toplu_yonetici_alimi"][i, j] |= len(set(owners[month & (buys > 0)])) >= 3
+            elif sellers[month].sum() >= 5 and sells[month].sum() >= 1e7:
+                quarter = (filed <= day) & (filed > day - np.timedelta64(90, "D"))
+                out["toplu_yonetici_satisi"][i, j] |= not (buys[quarter] > 0).any()
+    return out
+
+
 def _cooldown(table: np.ndarray) -> np.ndarray:
     kept = np.zeros_like(table)
     for j in range(table.shape[1]):
@@ -253,11 +288,14 @@ def _measure(mask, future, excess, months, horizon, baseline_up) -> dict | None:
             "t_stat": round(_t_statistic(monthly, max(1, horizon // 21)), 2)}
 
 
-def scan(close: pd.DataFrame, volume: pd.DataFrame, members=None, filings=None, monthly=None) -> dict:
+def scan(close: pd.DataFrame, volume: pd.DataFrame, members=None, filings=None, monthly=None, insiders=None) -> dict:
     """Bütün örüntüleri iki dönemde ölçer; karar yalnızca doğrulama dönemine dayanır."""
     found = detect(close, volume)
     if filings is not None:
         found = add_reports(found, close, filings, monthly)
+    if insiders is not None:
+        found = add_insiders(found, close, insiders)
+    kind = lambda name: "grafik" if name in PATTERNS else "yonetici" if name in INSIDER_PATTERNS else "bilanco"
     detected = {name: _cooldown(table) for name, table in found.items()}
     index = close.index
     eligible = close.notna().to_numpy()
@@ -277,7 +315,7 @@ def scan(close: pd.DataFrame, volume: pd.DataFrame, members=None, filings=None, 
             early, late = table.copy(), table.copy()
             early[max(cut - horizon - 1, 0):] = False  # sonucu doğrulama dönemine taşan olaylar keşfe girmez
             late[:cut] = False
-            results.append({"name": name, "label": LABELS[name], "uses_filings": name not in PATTERNS, "horizon_days": horizon,
+            results.append({"name": name, "label": LABELS[name], "kind": kind(name), "horizon_days": horizon,
                             "discovery": _measure(early, future, excess, months, horizon, baseline_up),
                             "validation": _measure(late, future, excess, months, horizon, baseline_up)})
     promising = [r for r in results if r["discovery"] and r["validation"] and abs(r["discovery"]["t_stat"]) >= DISCOVERY_T]

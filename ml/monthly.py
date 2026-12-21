@@ -16,6 +16,7 @@ import requests
 
 from backend.corporate_actions import load_actions, merge_actions, save_actions
 from backend.fundamentals import fetch_all, value_companies
+from backend.estimates import save_snapshot
 from backend.market_calendar import is_session_complete
 from backend.price_store import load_prices, save_prices
 from backend.update_data import (DATA_DIR, FORECAST_FILE, HISTORY_START, LATEST_JSON, detected_splits, download_market,
@@ -23,6 +24,7 @@ from backend.update_data import (DATA_DIR, FORECAST_FILE, HISTORY_START, LATEST_
 from ml.evaluate import compare, walk_forward
 from ml.features import HORIZON, MIN_HISTORY, build_panel, month_end_sessions
 from ml.filings import FILING_FEATURES, cik_map, fetch_filings, filing_features
+from ml.insiders import load_insiders
 from ml.models import MODELS
 from ml.patterns import chart_features, scan
 
@@ -140,6 +142,16 @@ def load_filings(universe, symbols, quote, splits):
         return None, []
 
 
+def load_insider_trades(universe, symbols):
+    try:
+        listed = cik_map(universe.set_index("yf_ticker")["cik"].astype(int).to_dict())
+        first_year = pd.Timestamp.now().year - YEARS
+        return load_insiders({s: listed[s] for s in symbols if s in listed}, first_year)
+    except (requests.RequestException, RuntimeError, KeyError, ValueError) as error:
+        print(f"UYARI: yönetici işlemleri alınamadı: {error}")
+        return None
+
+
 def main() -> None:
     now = datetime.now(timezone.utc)
     universe = current_universe()
@@ -219,9 +231,13 @@ def main() -> None:
                             "filing_cross_check": cross_check(latest, fundamentals) if filings and fundamentals else None,
                             "note": "Yahoo'da artık bulunmayan eski üyeler eksiktir; hayatta kalma yanlılığı azalır ama bitmez."},
                    "fundamentals_failed": failed, "fundamentals_refreshed": fresh})
+    save_snapshot(rows, prices, session)
     write_atomic(FORECAST_FILE, json.dumps(forecasts, ensure_ascii=False, indent=1))
     month_ends = pd.DatetimeIndex([*month_end_sessions(close.index), as_of]).unique()
-    patterns = scan(close, volume, members, filings[0] if filings else None, filing_features(*filings, month_ends) if filings else None)
+    insiders = load_insider_trades(universe, close.columns)
+    patterns = scan(close, volume, members, filings[0] if filings else None, filing_features(*filings, month_ends) if filings else None,
+                    insiders)
+    patterns["insider_until"] = None if insiders is None else insiders["filed"].max().date().isoformat()
     patterns["recent"] = {k: [names[s] for s in v if s in names] for k, v in patterns["recent"].items()}
     write_atomic(PATTERN_REPORT, json.dumps(patterns | {"generated_at": stamp}, ensure_ascii=False, indent=1, allow_nan=False))
     write_atomic(REPORT, json.dumps(report, ensure_ascii=False, indent=1))
