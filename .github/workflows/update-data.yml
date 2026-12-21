@@ -44,6 +44,10 @@ jobs:
         env:
           SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
         run: python -m ml.monthly
+      - name: Teknik analiz sinyalleri ve yöntem karnesi
+        # Bu adım başarısız olursa fiyat güncellemesi yine kaydedilir.
+        continue-on-error: true
+        run: python -m ml.technical ${{ (inputs.kapsam == 'tam' || github.event.schedule == '37 9 2 * *') && '--full' || '' }}
       - name: Değişiklikleri kaydet
         env:
           BRANCH: ${{ github.ref_name }}
