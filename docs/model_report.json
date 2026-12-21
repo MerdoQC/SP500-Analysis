@@ -1,0 +1,352 @@
+{
+ "selected": "dusuk_oynaklik",
+ "selected_label": "Düşük oynaklık",
+ "gate": {
+  "passed": false,
+  "checks": {
+   "Yeterli ay sayısı": false,
+   "Ortalama sıra uyumu": true,
+   "İstatistiksel güç": false,
+   "Pozitif ay oranı": true,
+   "İlk 30 hissenin farkı": false
+  },
+  "thresholds": {
+   "min_months": 24,
+   "min_ic": 0.01,
+   "min_t": 1.65,
+   "min_positive_pct": 55.0,
+   "min_top_excess_pct": 0.0
+  }
+ },
+ "selection_period": [
+  "2015-05-29",
+  "2016-10-31"
+ ],
+ "holdout_period": [
+  "2017-01-31",
+  "2017-10-31"
+ ],
+ "models": [
+  {
+   "name": "momentum",
+   "label": "Momentum (12-1 ay)",
+   "reference_only": false,
+   "selection": {
+    "months": 18,
+    "mean_ic": -0.0106,
+    "t_stat": -0.16,
+    "ic_std": 0.1994,
+    "positive_months_pct": 50.0,
+    "quintile_spread_3m_pct": -0.78,
+    "top30_excess_3m_pct": 0.41,
+    "worst_year_ic": -0.1341,
+    "monthly_turnover_pct": 34.3
+   },
+   "holdout": {
+    "months": 10,
+    "mean_ic": 0.0734,
+    "t_stat": 3.34,
+    "ic_std": 0.0752,
+    "positive_months_pct": 80.0,
+    "quintile_spread_3m_pct": 1.72,
+    "top30_excess_3m_pct": 1.93,
+    "worst_year_ic": 0.0734,
+    "monthly_turnover_pct": 30.4
+   }
+  },
+  {
+   "name": "dusuk_oynaklik",
+   "label": "Düşük oynaklık",
+   "reference_only": false,
+   "selection": {
+    "months": 18,
+    "mean_ic": 0.016,
+    "t_stat": 0.23,
+    "ic_std": 0.2094,
+    "positive_months_pct": 50.0,
+    "quintile_spread_3m_pct": -0.41,
+    "top30_excess_3m_pct": 0.34,
+    "worst_year_ic": -0.1386,
+    "monthly_turnover_pct": 12.0
+   },
+   "holdout": {
+    "months": 10,
+    "mean_ic": 0.0541,
+    "t_stat": 1.41,
+    "ic_std": 0.1039,
+    "positive_months_pct": 80.0,
+    "quintile_spread_3m_pct": 0.94,
+    "top30_excess_3m_pct": -0.59,
+    "worst_year_ic": 0.0541,
+    "monthly_turnover_pct": 15.2
+   }
+  },
+  {
+   "name": "momentum_dusuk_risk",
+   "label": "Momentum + düşük risk",
+   "reference_only": false,
+   "selection": {
+    "months": 18,
+    "mean_ic": 0.0137,
+    "t_stat": 0.17,
+    "ic_std": 0.2395,
+    "positive_months_pct": 55.6,
+    "quintile_spread_3m_pct": -0.17,
+    "top30_excess_3m_pct": -0.24,
+    "worst_year_ic": -0.1556,
+    "monthly_turnover_pct": 25.3
+   },
+   "holdout": {
+    "months": 10,
+    "mean_ic": 0.0888,
+    "t_stat": 2.73,
+    "ic_std": 0.0964,
+    "positive_months_pct": 80.0,
+    "quintile_spread_3m_pct": 1.96,
+    "top30_excess_3m_pct": 0.73,
+    "worst_year_ic": 0.0888,
+    "monthly_turnover_pct": 27.4
+   }
+  },
+  {
+   "name": "ridge_sira",
+   "label": "Ridge (sektöre göre sıra)",
+   "reference_only": false,
+   "selection": {
+    "months": 18,
+    "mean_ic": -0.1129,
+    "t_stat": -2.07,
+    "ic_std": 0.1827,
+    "positive_months_pct": 38.9,
+    "quintile_spread_3m_pct": -3.93,
+    "top30_excess_3m_pct": -1.82,
+    "worst_year_ic": -0.1673,
+    "monthly_turnover_pct": 40.4
+   },
+   "holdout": {
+    "months": 10,
+    "mean_ic": -0.085,
+    "t_stat": -2.78,
+    "ic_std": 0.0945,
+    "positive_months_pct": 30.0,
+    "quintile_spread_3m_pct": -2.21,
+    "top30_excess_3m_pct": -2.89,
+    "worst_year_ic": -0.085,
+    "monthly_turnover_pct": 63.3
+   }
+  },
+  {
+   "name": "agac_sira",
+   "label": "Sığ ağaçlar (sektöre göre sıra)",
+   "reference_only": false,
+   "selection": {
+    "months": 18,
+    "mean_ic": -0.0676,
+    "t_stat": -1.64,
+    "ic_std": 0.1407,
+    "positive_months_pct": 33.3,
+    "quintile_spread_3m_pct": -2.25,
+    "top30_excess_3m_pct": -2.27,
+    "worst_year_ic": -0.1357,
+    "monthly_turnover_pct": 55.3
+   },
+   "holdout": {
+    "months": 10,
+    "mean_ic": -0.0225,
+    "t_stat": -0.94,
+    "ic_std": 0.07,
+    "positive_months_pct": 30.0,
+    "quintile_spread_3m_pct": -0.28,
+    "top30_excess_3m_pct": -1.19,
+    "worst_year_ic": -0.0225,
+    "monthly_turnover_pct": 58.5
+   }
+  },
+  {
+   "name": "topluluk",
+   "label": "Topluluk (üçünün ortalaması)",
+   "reference_only": false,
+   "selection": {
+    "months": 18,
+    "mean_ic": -0.0554,
+    "t_stat": -0.93,
+    "ic_std": 0.1876,
+    "positive_months_pct": 50.0,
+    "quintile_spread_3m_pct": -2.52,
+    "top30_excess_3m_pct": -0.93,
+    "worst_year_ic": -0.1638,
+    "monthly_turnover_pct": 41.4
+   },
+   "holdout": {
+    "months": 10,
+    "mean_ic": -0.0206,
+    "t_stat": -0.81,
+    "ic_std": 0.0823,
+    "positive_months_pct": 50.0,
+    "quintile_spread_3m_pct": -0.2,
+    "top30_excess_3m_pct": -0.12,
+    "worst_year_ic": -0.0206,
+    "monthly_turnover_pct": 66.7
+   }
+  },
+  {
+   "name": "v2_tarzi",
+   "label": "Eski yaklaşım (mutlak getiri)",
+   "reference_only": true,
+   "selection": {
+    "months": 18,
+    "mean_ic": -0.0047,
+    "t_stat": -0.13,
+    "ic_std": 0.1204,
+    "positive_months_pct": 61.1,
+    "quintile_spread_3m_pct": -0.61,
+    "top30_excess_3m_pct": -0.72,
+    "worst_year_ic": -0.0756,
+    "monthly_turnover_pct": 66.5
+   },
+   "holdout": {
+    "months": 10,
+    "mean_ic": -0.0104,
+    "t_stat": -0.7,
+    "ic_std": 0.0562,
+    "positive_months_pct": 50.0,
+    "quintile_spread_3m_pct": -0.21,
+    "top30_excess_3m_pct": 0.3,
+    "worst_year_ic": -0.0104,
+    "monthly_turnover_pct": 60.7
+   }
+  }
+ ],
+ "monthly_ic": [
+  {
+   "date": "2015-05-29",
+   "ic": 0.2101
+  },
+  {
+   "date": "2015-06-30",
+   "ic": 0.3119
+  },
+  {
+   "date": "2015-07-31",
+   "ic": 0.2125
+  },
+  {
+   "date": "2015-08-31",
+   "ic": 0.1221
+  },
+  {
+   "date": "2015-09-30",
+   "ic": 0.0537
+  },
+  {
+   "date": "2015-10-30",
+   "ic": 0.3311
+  },
+  {
+   "date": "2015-11-30",
+   "ic": 0.2406
+  },
+  {
+   "date": "2015-12-31",
+   "ic": 0.1912
+  },
+  {
+   "date": "2016-01-29",
+   "ic": -0.1628
+  },
+  {
+   "date": "2016-02-29",
+   "ic": -0.2007
+  },
+  {
+   "date": "2016-03-31",
+   "ic": 0.114
+  },
+  {
+   "date": "2016-04-29",
+   "ic": -0.0064
+  },
+  {
+   "date": "2016-05-31",
+   "ic": -0.0633
+  },
+  {
+   "date": "2016-06-30",
+   "ic": -0.3355
+  },
+  {
+   "date": "2016-07-29",
+   "ic": -0.2148
+  },
+  {
+   "date": "2016-08-31",
+   "ic": -0.2418
+  },
+  {
+   "date": "2016-09-30",
+   "ic": -0.0994
+  },
+  {
+   "date": "2016-10-31",
+   "ic": -0.1752
+  },
+  {
+   "date": "2016-11-30",
+   "ic": 0.0051
+  },
+  {
+   "date": "2016-12-30",
+   "ic": 0.0421
+  },
+  {
+   "date": "2017-01-31",
+   "ic": 0.1328
+  },
+  {
+   "date": "2017-02-28",
+   "ic": 0.1692
+  },
+  {
+   "date": "2017-03-31",
+   "ic": 0.1363
+  },
+  {
+   "date": "2017-04-28",
+   "ic": 0.0528
+  },
+  {
+   "date": "2017-05-31",
+   "ic": 0.1004
+  },
+  {
+   "date": "2017-06-30",
+   "ic": 0.0086
+  },
+  {
+   "date": "2017-07-31",
+   "ic": 0.1432
+  },
+  {
+   "date": "2017-08-31",
+   "ic": -0.0408
+  },
+  {
+   "date": "2017-09-29",
+   "ic": 0.001
+  },
+  {
+   "date": "2017-10-31",
+   "ic": -0.1626
+  }
+ ],
+ "version": "3.0-on-sinama",
+ "status": "preliminary",
+ "generated_at": "2026-12-21",
+ "horizon_sessions": 63,
+ "data": {
+  "source": "Açık veri: 505 hisse, Şubat 2013 – Şubat 2018, tarihsel S&P 500 üyeliği",
+  "panel_rows": 21313,
+  "months": 48,
+  "note": "Ön sınama. Eğitim için 12 ay kullanıldı ve temettüler dahil değil; asıl karar aylık iş 13 yıllık veriyle çalışınca verilir."
+ }
+}

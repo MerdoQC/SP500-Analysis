@@ -2,65 +2,40 @@ name: Günlük S&P 500 Fiyat Güncellemesi
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'backend/update_data.py'
-
   schedule:
-    # ABD'de Pazartesi-Cuma kapanışından sonra çalışır.
-    # 22:30 UTC = Türkiye saatiyle ertesi gün 01:30
-    - cron: "30 22 * * 1-5"
+    # Kapanıştan sonra ve gecikme ihtimaline karşı ertesi sabah. Yalnızca kapanmış seanslar yazılır,
+    # kaçan seanslar sonraki çalıştırmada tamamlanır.
+    - cron: "43 22 * * 1-5"
+    - cron: "23 6 * * 2-6"
 
 permissions:
   contents: write
 
-# Aynı anda iki güncellemenin çalışmasını engeller.
 concurrency:
-  group: sp500-daily-data-update
+  group: sp500-data
   cancel-in-progress: false
 
 jobs:
   update:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 30
     steps:
-      - name: Projeyi indir
-        uses: actions/checkout@v7
+      - uses: actions/checkout@v4
         with:
-          fetch-depth: 0
-
-      - name: Python kur
-        uses: actions/setup-python@v7
+          ref: main
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-          cache: "pip"
-
-      - name: Gerekli paketleri kur
-        run: pip install -r requirements.txt
-
-      - name: Güncel borsa fiyatlarını çek
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Kapanmış seansları al
         run: python -m backend.update_data
-
-      - name: Güncel veriyi siteye aktar
-        run: cp data/latest_results.json docs/latest_results.json
-
-      - name: Güncellenen verileri GitHub'a kaydet
+      - name: Değişiklikleri kaydet
         run: |
           git config user.name "sp500-analysis-bot"
           git config user.email "sp500-analysis-bot@users.noreply.github.com"
-
-          git add \
-            data/latest_results.json \
-            data/history \
-            data/forecasts \
-            docs/latest_results.json
-
-          if git diff --cached --quiet; then
-            echo "Kaydedilecek veri değişikliği bulunamadı."
-            exit 0
-          fi
-
+          git add data docs
+          git diff --cached --quiet && exit 0
           git commit -m "Günlük piyasa fiyatları güncellendi"
           git pull --rebase origin main
           git push origin HEAD:main

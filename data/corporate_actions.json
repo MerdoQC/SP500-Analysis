@@ -1,0 +1,17 @@
+[
+  {
+    "ticker": "CTVA",
+    "date": "2026-10-01",
+    "type": "spin_off",
+    "note": "Tohum işi Vylor (VYLR) olarak ayrıldı; eski hedefler artık karşılaştırılamaz.",
+    "source": "https://www.corteva.com/uk/news-and-resources/Corteva-Begins-New-Chapter.html"
+  },
+  {
+    "ticker": "SNDK",
+    "date": "2026-11-20",
+    "type": "split",
+    "ratio": 8,
+    "note": "8'e 1 bölünme",
+    "source": "https://www.sec.gov/Archives/edgar/data/0002023554/000162828026068243/sndk-20261029.htm"
+  }
+]

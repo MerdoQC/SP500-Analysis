@@ -1,73 +1,51 @@
 # S&P 500 Analysis
 
-S&P 500 şirketlerini temel değerleme, analist hedefleri ve makine öğrenmesi sinyalleriyle karşılaştıran karar paneli.
+S&P 500 şirketlerini temel değerleme, analist hedefleri ve sınanmış model sinyalleriyle karşılaştıran karar paneli.
+
+- Önceki panel: `https://merdoqc.github.io/SP500-Analysis/`
+- Yeni panel: `https://merdoqc.github.io/SP500-Analysis/panel/`
 
 ## Klasörler
 
-- `frontend/`: React/JSX dashboard.
-- `backend/`: FastAPI ve veri güncelleme kodu.
-- `backend/models/`: Colab'dan alınan eğitilmiş modeller.
-- `data/`: Güncel sonuç, tahmin kayıtları ve tarihli snapshot'lar.
-- `.github/workflows/`: Manuel/zamanlanmış veri güncellemesi ve dashboard kontrolü.
+- `backend/`: günlük güncelleme, bölünme düzeltmesi, puanlama, performans ölçümü ve FastAPI.
+- `ml/`: ortak özellik kodu, aday modeller, ileriye yürüyen sınama ve aylık iş.
+- `data/prices/`: ayda bir CSV olarak ham kapanışlar. `data/corporate_actions.json`: bölünme ve ayrılmalar.
+- `data/forecasts/forecasts.json`: yayınlanmış tahminler. Sonradan değiştirilmez; sonuçlar `data/performance.json` dosyasında hesaplanır.
+- `docs/`: GitHub Pages sitesi. `docs/panel/` derleme gerektirmeyen kaynak koddur. Önceki panelin kaynak kodu depoda yoktur.
+- `notebooks/` ve `backend/models/`: Rev 2 arşivi; güncel akışta kullanılmaz.
 
-## Mevcut durum — Rev 2.1
+## Otomatik işler
 
-- 503 şirketlik Rev 2 snapshot dahildir.
-- Temel ve analist hedefleri net fiyat olarak gösterilebilir.
-- `notebooks/amerikan_borsa_sp500_rev2.ipynb` doğrudan 12 aylık getiri ve hedef fiyat üretmek üzere hazırlanmıştır.
-- Notebook ilk kez çalıştırılınca Rev 2 model paketi oluşturulur; paketteki `regression_model_v2.joblib` ve `model_metadata_v2.json` dosyaları `backend/models/` klasörüne eklenmelidir.
-- `backend/update_data.py` şimdilik güncel fiyatları yeniler ve ilk snapshot'taki mutlak hedefleri korur. Tam temel/analist güncellemesi Rev 2 aşamasında eklenecektir.
+| İş | Zaman | Ne yapar |
+|---|---|---|
+| Günlük güncelleme | Hafta içi kapanış sonrası ve ertesi sabah | Yalnızca kapanmış seansları ekler, kaçanları tamamlar, bölünmeleri düzeltir |
+| Aylık model | Ayın 2'si | Modelleri 13 yıllık veriyle sınar, temel veriyi ve puanları yeniler |
 
-## Rev 2'yi devreye alma
+İkisi de **Actions → Run workflow** ile elle çalıştırılabilir.
 
-1. `notebooks/amerikan_borsa_sp500_rev2.ipynb` dosyasını Colab'a yükleyin.
-2. **Çalışma Zamanı → Tümünü çalıştır** seçin.
-3. Son hücrenin indirdiği `sp500_rev2_export.zip` dosyasını açın.
-4. `regression_model_v2.joblib`, `classification_model.joblib` ve `model_metadata_v2.json` dosyalarını `backend/models/` içine koyun.
-5. `latest_results_v2.json` dosyasını `data/latest_results.json` ve `frontend/public/latest_results.json` olarak kopyalayın.
-6. `forecasts_initial.json` dosyasını `data/forecasts/forecasts.json` olarak ekleyin.
+## Model kuralı
 
-## GitHub'a yükleme
+1. Her tarihte model yalnızca sonucu o gün bilinen verilerle eğitilir ve o günkü endeks üyeleri kullanılır.
+2. Model, dönemin ilk %60'ında seçilir. Fark küçükse basit olan alınır.
+3. Seçilen model, ayrılmış son dönemde bir kez sınanır. Eşikler `ml/evaluate.py` içindeki `GATE` değerleridir.
+4. Eşiği geçemezse ML'nin puandaki ağırlığı sıfırdır. Tahmin "gölge" olarak kaydedilir ve yalnızca sonucu izlenir.
 
-1. ZIP'i bilgisayarında aç.
-2. İçindeki bütün dosya ve klasörleri `MerdoQC/SP500-Analysis` deposunun köküne yükle.
-3. **Settings → Pages → Source** bölümünde **GitHub Actions** seç.
-4. Actions sekmesinde **GitHub Pages'e yayınla** iş akışını çalıştır.
-5. Güncelleme yalnızca repo sahibi tarafından **S&P 500 verilerini güncelle → Run workflow** ile yapılabilir. Ziyaretçiler yalnızca sonuçları görür.
+Eşikleri sonuca bakarak değiştirmek sınamayı geçersiz kılar.
 
-Günlük iş akışı yalnızca gerçek piyasa fiyatlarını ve tahmin takibini yeniler; başlangıçtaki ML hedef fiyatının üzerine yazmaz. Yeni ML tahmin serisi aylık Colab çalıştırmasından sonra eklenir.
+## Bilinen sınırlar
 
-## GitHub Pages adresi
+- Yahoo'da artık bulunmayan eski üyeler sınamada eksiktir. Kapsam oranı `data/model_report.json` dosyasında yazar.
+- Şirket ayrılmaları otomatik tanınmaz. %40'ı aşan açıklanamayan değişimler "doğrulayın" uyarısı alır; ayrılma ise `corporate_actions.json` dosyasına elle eklenir.
+- Panel yatırım tavsiyesi değildir.
 
-Yayın tamamlandığında adres `https://merdoqc.github.io/SP500-Analysis/` olur.
-
-## Yerel dashboard
+## Yerel çalıştırma
 
 ```bash
-cd frontend
-npm install
-npm run dev
-```
-
-## Yerel Python API
-
-```bash
-python -m venv .venv
 pip install -r requirements.txt
-uvicorn backend.api:app --reload
+python -m unittest discover -s tests -v
+python -m backend.update_data            # fiyatları güncelle
+python -m backend.update_data --offline  # eldeki arşivden yeniden üret
+python -m http.server -d docs            # http://localhost:8000/panel/
 ```
 
-## Yetkilendirme
-
-`POST /refresh` isteği `X-Refresh-Token` başlığını kontrol eder. `REFRESH_TOKEN` sunucu ortam değişkeninde tutulmalıdır; frontend koduna veya GitHub deposuna yazılmamalıdır.
-
-## ML takip mantığı
-
-İlk ML tahmini daha sonra değiştirilmez. Her ay gerçek fiyat için beklenen bileşik rota hesaplanır:
-
-```text
-beklenen_fiyat = başlangıç_fiyatı × (hedef_fiyat / başlangıç_fiyatı)^(geçen_ay / 12)
-aylık_uyum = 100 - |gerçek_fiyat - beklenen_fiyat| / beklenen_fiyat × 100
-```
-
-12 ay tamamlandığında aynı karşılaştırma final tahmin doğruluğu olur.
+API: `uvicorn backend.api:app --reload`. `POST /refresh`, `X-Refresh-Token` başlığını `REFRESH_TOKEN` ortam değişkeniyle karşılaştırır.

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S&amp;P 500 Analiz Paneli</title>
+<meta name="description" content="S&P 500 hisseleri, model karnesi, portföy simülatörü ve haftalık özet.">
+<link rel="icon" href="../favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div><h1>S&amp;P 500 Analiz</h1><p id="stamp" class="muted">Veriler yükleniyor…</p></div>
+  <nav role="tablist" aria-label="Bölümler">
+    <button role="tab" data-tab="hisseler">Hisseler</button>
+    <button role="tab" data-tab="karne">Model karnesi</button>
+    <button role="tab" data-tab="simulator">Simülatör</button>
+    <button role="tab" data-tab="karsilastir">Karşılaştır</button>
+    <button role="tab" data-tab="hafta">Haftalık özet</button>
+  </nav>
+</header>
+<div id="notices"></div>
+<main id="view" tabindex="-1"></main>
+<footer class="muted">Bu panel yatırım tavsiyesi değildir. Puanlar hisseleri kendi aralarında karşılaştırır, getiri garantisi vermez. <a href="../">Önceki panel</a></footer>
+<div id="tip" role="status" hidden></div>
+<script src="calc.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
