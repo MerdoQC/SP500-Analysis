@@ -5,9 +5,11 @@ import numpy as np
 import pandas as pd
 from sklearn.ensemble import HistGradientBoostingRegressor
 from sklearn.linear_model import Ridge
+from sklearn.neighbors import NearestNeighbors
 
 from ml.features import FEATURES
 from ml.filings import FILING_FEATURES
+from ml.patterns import CHART_FEATURES, PATH_FEATURES
 
 ALL_FEATURES = FEATURES + FILING_FEATURES
 RAW = [f"raw_{name}" for name in FEATURES]
@@ -69,6 +71,46 @@ class Ensemble:
         return np.mean(ranks, axis=0) - 0.5
 
 
+def last_five_years(frame):
+    return frame[frame["date"] > frame["date"].max() - pd.DateOffset(years=5)]
+
+
+class SimilarCharts:
+    """Son altı ayın grafiğini önceki beş yılın bütün grafikleriyle kıyaslar; benzeyenlerin sonraki getirisini kullanır."""
+
+    def __init__(self, neighbors=200):
+        self.neighbors = neighbors
+
+    def fit(self, frame):
+        frame = last_five_years(frame)
+        self.index = NearestNeighbors(n_neighbors=min(self.neighbors, len(frame)), algorithm="brute").fit(frame[PATH_FEATURES].to_numpy())
+        self.target = frame["target"].to_numpy()
+        return self
+
+    def predict(self, frame):
+        return self.target[self.index.kneighbors(frame[PATH_FEATURES].to_numpy(), return_distance=False)].mean(axis=1)
+
+
+class ChartTrees(BoostedRank):
+    """Teknik göstergeler ve grafik biçiminden örüntü öğrenir; son beş yılla eğitilir."""
+
+    def __init__(self):
+        super().__init__(features=FEATURES + CHART_FEATURES + PATH_FEATURES)
+
+    def fit(self, frame):
+        return super().fit(last_five_years(frame))
+
+
+class ChartFilingTrees(BoostedRank):
+    """Grafik örüntüsü, teknik göstergeler ve bilanço birlikte; son beş yılla eğitilir."""
+
+    def __init__(self):
+        super().__init__(features=ALL_FEATURES + CHART_FEATURES + PATH_FEATURES)
+
+    def fit(self, frame):
+        return super().fit(last_five_years(frame))
+
+
 class V2Style:
     """Eski yaklaşımın karşılığı: ham göstergeler, mutlak getiri hedefi, derin ağaçlar."""
 
@@ -114,11 +156,18 @@ MODELS = {
     "agac_bilanco": lambda: BoostedRank(features=ALL_FEATURES),
     "topluluk": Ensemble,
     "topluluk_bilanco": lambda: Ensemble(ALL_FEATURES, "deger_kalite_momentum"),
+    "benzer_grafik": SimilarCharts,
+    "grafik_agac": ChartTrees,
+    "grafik_bilanco_agac": ChartFilingTrees,
     "v2_tarzi": V2Style,
 }
 NEEDS_FILINGS = {"deger", "kalite", "deger_kalite", "deger_kalite_momentum", "ridge_bilanco", "agac_bilanco", "topluluk_bilanco"}
+NEEDS_CHARTS = {"benzer_grafik", "grafik_agac", "grafik_bilanco_agac"}
+NEEDS_FILINGS |= {"grafik_bilanco_agac"}
 REFERENCE_ONLY = {"v2_tarzi"}
 LABELS = {
+    "grafik_bilanco_agac": "Grafik + bilanço ağaçları (son 5 yıl)",
+    "benzer_grafik": "Benzer grafikler (son 5 yıl)", "grafik_agac": "Grafik örüntüsü ağaçları (son 5 yıl)",
     "deger": "Değer (bilanço)", "kalite": "Kalite (bilanço)", "deger_kalite": "Değer + kalite (bilanço)",
     "deger_kalite_momentum": "Değer + kalite + momentum", "ridge_bilanco": "Ridge + bilanço",
     "agac_bilanco": "Sığ ağaçlar + bilanço", "topluluk_bilanco": "Topluluk + bilanço",

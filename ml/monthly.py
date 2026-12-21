@@ -24,12 +24,14 @@ from ml.evaluate import compare, walk_forward
 from ml.features import HORIZON, MIN_HISTORY, build_panel, month_end_sessions
 from ml.filings import FILING_FEATURES, cik_map, fetch_filings, filing_features
 from ml.models import MODELS
+from ml.patterns import chart_features, scan
 
 MEMBERS_URL = ("https://raw.githubusercontent.com/fja05680/sp500/master/"
                "S%26P%20500%20Historical%20Components%20%26%20Changes%20(Updated).csv")
 WIKI_URL = "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
 REPORT = DATA_DIR / "model_report.json"
-VERSION = "3.1"
+VERSION = "3.2"
+PATTERN_REPORT = DATA_DIR / "pattern_report.json"
 MIN_FILING_COVERAGE = 0.70
 YEARS = 13
 HEADERS = {"User-Agent": "Mozilla/5.0 (SP500-Analysis)"}
@@ -75,7 +77,8 @@ def download_history(symbols: list[str], start: str) -> tuple[pd.DataFrame, ...]
 def research(close, volume, market, sectors, members, min_train_months=None, filings=None) -> tuple[pd.DataFrame, pd.DataFrame, dict]:
     dates = [d for d in month_end_sessions(close.index) if close.index.get_loc(d) >= MIN_HISTORY]
     known = filing_features(*filings, dates) if filings else None
-    panel = build_panel(close, volume, market, sectors, pd.DatetimeIndex(dates), members, filings=known)
+    panel = build_panel(close, volume, market, sectors, pd.DatetimeIndex(dates), members, filings=known,
+                        charts=chart_features(close, dates))
     scored = walk_forward(panel, **({"min_train_months": min_train_months} if min_train_months else {}))
     return panel, scored, compare(scored)
 
@@ -84,7 +87,8 @@ def predict_latest(panel, close, volume, market, sectors, tickers, model_name, a
     """Araştırmada kullanılan özellik kodunun aynısını son seansa uygular."""
     model = MODELS[model_name]().fit(panel[panel["target"].notna()])
     today = build_panel(close, volume, market, sectors, pd.DatetimeIndex([as_of]), lambda _: tickers,
-                        filings=filing_features(*filings, [as_of]) if filings else None)
+                        filings=filing_features(*filings, [as_of]) if filings else None,
+                        charts=chart_features(close, [as_of]))
     today["score"] = model.predict(today)
     today["percentile"] = today["score"].rank(pct=True) * 100
     today["signal"] = "NEUTRAL"
@@ -216,6 +220,10 @@ def main() -> None:
                             "note": "Yahoo'da artık bulunmayan eski üyeler eksiktir; hayatta kalma yanlılığı azalır ama bitmez."},
                    "fundamentals_failed": failed, "fundamentals_refreshed": fresh})
     write_atomic(FORECAST_FILE, json.dumps(forecasts, ensure_ascii=False, indent=1))
+    month_ends = pd.DatetimeIndex([*month_end_sessions(close.index), as_of]).unique()
+    patterns = scan(close, volume, members, filings[0] if filings else None, filing_features(*filings, month_ends) if filings else None)
+    patterns["recent"] = {k: [names[s] for s in v if s in names] for k, v in patterns["recent"].items()}
+    write_atomic(PATTERN_REPORT, json.dumps(patterns | {"generated_at": stamp}, ensure_ascii=False, indent=1, allow_nan=False))
     write_atomic(REPORT, json.dumps(report, ensure_ascii=False, indent=1))
     publish(refresh_rows(rows, prices, actions, stamp), prices, actions, stamp)
     print(json.dumps({"seçilen": report["selected"], "eşik": report["gate"], "temel veri alınamayan": len(failed)}, ensure_ascii=False, indent=2))

@@ -10,6 +10,7 @@ import numpy as np
 import pandas as pd
 
 from ml.filings import FILING_FEATURES
+from ml.patterns import CHART_FEATURES, PATH_FEATURES
 
 FEATURES = ["ret_1m", "ret_3m", "ret_6m", "mom_12_1", "vol_12m", "vol_3m", "beta_12m", "idio_vol_12m",
             "dist_high_12m", "sma200_gap", "volume_change_3m", "max_daily_1m"]
@@ -58,7 +59,8 @@ def sector_rank(values: pd.Series, groups: list) -> pd.Series:
 
 
 def build_panel(close: pd.DataFrame, volume: pd.DataFrame, market: pd.Series, sectors: dict[str, str],
-                dates: pd.DatetimeIndex, members=None, horizon: int = HORIZON, filings: pd.DataFrame | None = None) -> pd.DataFrame:
+                dates: pd.DatetimeIndex, members=None, horizon: int = HORIZON, filings: pd.DataFrame | None = None,
+                charts: pd.DataFrame | None = None) -> pd.DataFrame:
     """Satır: (tarih, hisse). `members(tarih)` verilirse yalnızca o günkü endeks üyeleri alınır.
 
     `filings`, `filing_features` çıktısıdır; bilançosu olmayan hisse nötr (0) sıra alır.
@@ -86,6 +88,11 @@ def build_panel(close: pd.DataFrame, volume: pd.DataFrame, market: pd.Series, se
         panel["date"] = panel["date"].astype("datetime64[ns]")
         panel = panel.merge(filings, on=["date", "ticker"], how="left", validate="one_to_one")
         names += FILING_FEATURES
+    if charts is not None:
+        panel["date"] = panel["date"].astype("datetime64[ns]")
+        panel = panel.merge(charts.assign(date=charts["date"].astype("datetime64[ns]")), on=["date", "ticker"], how="left", validate="one_to_one")
+        panel[PATH_FEATURES] = panel[PATH_FEATURES].fillna(0.0)
+        names += CHART_FEATURES
     keys = [panel["date"], panel["sector"]]
     for name in names:
         panel[f"raw_{name}"] = panel[name]

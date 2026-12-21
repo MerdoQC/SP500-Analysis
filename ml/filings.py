@@ -72,6 +72,37 @@ def trailing_year(values: dict, end: int) -> float | None:
     return None
 
 
+def single_quarter(values: dict, end: int) -> float | None:
+    """Tek çeyreğin değeri; dördüncü çeyrek yıllık eksi dokuz aydan bulunur."""
+    for (s, e), v in values.items():
+        if e == end and 80 <= e - s <= 100:
+            return v
+    for (s, e), annual in values.items():
+        if e == end and 350 <= e - s <= 380:
+            for (ys, ye), nine in values.items():
+                if abs(ys - s) <= 7 and 255 <= ye - ys <= 290:
+                    return annual - nine
+    return None
+
+
+def _quarter(concepts: dict, names: list[str], largest: bool = False) -> tuple[int, float, float] | None:
+    """(çeyrek sonu, değer, geçen yılın aynı çeyreği)"""
+    best = None
+    for name in names:
+        values = concepts.get(name)
+        if not values:
+            continue
+        ends = {e for _, e in values}
+        end = max(ends)
+        prior_end = next((e for e in ends if abs(e - (end - 365)) <= 10), None)
+        now, before = single_quarter(values, end), single_quarter(values, prior_end) if prior_end else None
+        if now is None or before is None:
+            continue
+        if best is None or end > best[0] or (largest and end == best[0] and now > best[1]):
+            best = (end, now, before)
+    return best
+
+
 def _flow(concepts: dict, names: list[str], largest: bool = False) -> tuple[int, float, float | None] | None:
     """(dönem sonu, son 12 ay, bir yıl önceki 12 ay); en güncel dönemi olan kavram kullanılır.
 
@@ -154,6 +185,10 @@ def company_history(facts: dict) -> pd.DataFrame:
             found = _stock(concepts, names)
             if found:
                 row[f"{label}_end"], row[label], row[f"{label}_prior"] = found
+        for label in ("net_income", "revenue"):
+            found = _quarter(concepts, FLOWS[label], largest=label == "revenue")
+            if found:
+                row[f"{label}_q_end"], row[f"{label}_q"], row[f"{label}_q_prior"] = found
         diluted, prior = _diluted(concepts.get(DILUTED))
         row["shares"] = cover or diluted
         row["shares_growth"] = diluted / prior - 1 if diluted and prior and prior > 0 else None

@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 
 from ml.features import HORIZON
-from ml.models import LABELS, MODELS, NEEDS_FILINGS, REFERENCE_ONLY
+from ml.models import LABELS, MODELS, NEEDS_CHARTS, NEEDS_FILINGS, REFERENCE_ONLY
 
 RETRAIN_EVERY = 3
 MIN_TRAIN_MONTHS = 36
@@ -16,15 +16,17 @@ SELECTION_SHARE = 0.60
 COST_PER_SIDE = 0.001
 PORTFOLIO = 30
 # Yayın eşiği, sonuçlar görülmeden belirlendi. Yalnızca ayrılmış son dönemde ölçülür.
-# Bilanço modelleri aynı sınav dönemini ikinci kez kullandığı için t eşiği 1,65 yerine 1,96 (0,05 / 2).
-GATE = {"min_months": 24, "min_ic": 0.01, "min_t": 1.96, "min_positive_pct": 55.0, "min_top_excess_pct": 0.0}
+# Bilanço modelleri aynı sınav dönemini ikinci kez kullandığı için t eşiği 1,65 yerine 1,96 (0,05 / 2),
+# grafik modelleri üçüncü kez kullandığı için 2,13 (0,05 / 3) oldu.
+GATE = {"min_months": 24, "min_ic": 0.01, "min_t": 2.13, "min_positive_pct": 55.0, "min_top_excess_pct": 0.0}
 
 
 def walk_forward(panel: pd.DataFrame, factories=None, min_train_months=MIN_TRAIN_MONTHS) -> pd.DataFrame:
     """Her tarihte yalnızca sonucu o tarihte belli olmuş satırlarla eğitir."""
     if factories is None:
         has_filings = "earnings_yield" in panel
-        factories = {n: f for n, f in MODELS.items() if has_filings or n not in NEEDS_FILINGS}
+        factories = {n: f for n, f in MODELS.items() if (has_filings or n not in NEEDS_FILINGS)
+                     and ("path_00" in panel or n not in NEEDS_CHARTS)}
     dates = sorted(panel["date"].unique())
     labeled = panel[panel["target"].notna()]
     outputs, fitted = [], {}

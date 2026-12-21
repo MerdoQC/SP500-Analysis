@@ -37,6 +37,10 @@ Yeni paneldeki **Günlük güncelle** ve **Tümünü güncelle** tuşları bu i�
 
 Eşikleri sonuca bakarak değiştirmek sınamayı geçersiz kılar.
 
+### Grafik örüntüleri
+
+`ml/patterns.py` grafik formasyonlarını, çeyrek raporu olaylarını ve ikisinin birleşimlerini tarar. Örüntüler eski yıllarda aranır, son beş yılda sınanır. Aynı ayda görülen olaylar tek gözlem sayılır ve eşik deneme sayısına göre yükseltilir. Sonuç `data/pattern_report.json` dosyasında ve panelin **Örüntüler** sekmesindedir. SEC dosyalama günü kullanılır; kâr basın açıklaması çoğu zaman bundan birkaç gün öncedir.
+
 ### SEC iletişim ayarı
 
 SEC, otomatik erişimde ulaşılabilir bir e-posta ister. Depoda **Settings → Secrets and variables → Actions** altında `SEC_CONTACT` adlı bir secret oluşturun (örnek: `Ad Soyad ad@ornek.com`). Ayar yoksa tam güncelleme yine çalışır, ama bilanço kullanan modeller sınanmaz.

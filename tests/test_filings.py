@@ -6,7 +6,7 @@ import pandas as pd
 
 from ml.evaluate import compare, walk_forward
 from ml.features import build_panel, month_end_sessions
-from ml.filings import FILING_FEATURES, company_history, fetch_filings, filing_features, is_real_split, sec_headers
+from ml.filings import FILING_FEATURES, company_history, fetch_filings, filing_features, is_real_split, sec_headers, single_quarter
 from ml.models import MODELS
 from tests.test_ml import market_data
 
@@ -38,6 +38,10 @@ class HistoryTests(unittest.TestCase):
         broken["facts"]["us-gaap"]["NetIncomeLoss"]["units"]["USD"] += [fact(None, "2020-03-31", 7, "2020-05-01")]
         broken["facts"]["us-gaap"]["Assets"]["units"]["USD"] += [fact("2020-01-01", "2020-06-30", 7, "2020-05-01")]
         pd.testing.assert_frame_equal(company_history(broken), company_history(company()))
+
+    def test_single_quarters(self):
+        values = {(0, 90): 10, (0, 272): 33, (0, 365): 50, (366, 456): 12}
+        self.assertEqual([single_quarter(values, e) for e in (90, 365, 456, 272)], [10, 17, 12, None])
 
     def test_total_revenue_beats_partial_line(self):
         data = company()

@@ -9,7 +9,7 @@ const colored = (v, d) => `<span class="${tone(v)}">${pct(v, d)}</span>`;
 const day = d => d ? new Date(d.slice(0, 10) + "T12:00:00").toLocaleDateString("tr-TR", { day: "numeric", month: "short", year: "numeric" }) : "—";
 const COLORS = ["var(--s1)", "var(--s2)", "var(--s3)"];
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem("sp500." + k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem("sp500." + k, JSON.stringify(v)); } catch { /* gizli sekme */ } } };
-let rows = [], by = {}, perf, prices, model;
+let rows = [], by = {}, perf, prices, model, patterns;
 let watch = store.get("watch", []);
 const state = { q: "", cat: "", sector: "", onlyWatch: false, sort: "sp500_rank", desc: false, picked: null, sim: store.get("sim", null), cmp: store.get("cmp", null), start: 0, amount: 10000 };
 
@@ -107,6 +107,24 @@ function karne() {
   view.innerHTML = html;
 }
 
+/* ---------- örüntüler ---------- */
+const VERDICT = { dogrulandi: "✓ Son 5 yılda da çalıştı", kayboldu: "✗ Eskiden vardı, son 5 yılda kayboldu", yok: "✗ Belirgin etki yok", yetersiz: "— Yeterli örnek yok" };
+state.horizon = 21; state.pattern = "iki_ayri_dusus"; state.kind = "";
+function oruntuler() {
+  const r = patterns;
+  if (!r) { view.innerHTML = '<section class="card"><h2>Örüntüler</h2><p>Henüz tarama yapılmadı. "Tümünü güncelle" tuşu taramayı başlatır.</p></section>'; return; }
+  const list = r.patterns.filter(p => p.horizon_days === state.horizon && (!state.kind || (state.kind === "bilanco") === p.uses_filings)), order = ["dogrulandi", "kayboldu", "yok", "yetersiz"];
+  list.sort((a, b) => order.indexOf(a.verdict) - order.indexOf(b.verdict) || Math.abs(b.validation?.t_stat ?? 0) - Math.abs(a.validation?.t_stat ?? 0));
+  const p = r.patterns.find(x => x.name === state.pattern && x.horizon_days === state.horizon), now = (r.recent[state.pattern] || []).filter(t => by[t]);
+  const side = (title, m) => m ? `<h3>${title}</h3>${tiles([["Kaç kez görüldü", num(m.events, 0)], ["Sonra yükselen", "%" + num(m.up_rate_pct)], ["Her zamanki yükselme oranı", "%" + num(m.usual_up_rate_pct)], ["Diğer hisselere göre", pct(m.excess_pct, 2), tone(m.excess_pct)]])}` : `<h3>${title}</h3><p class="muted">Güvenilir ölçüm için yeterli örnek yok.</p>`;
+  view.innerHTML = `<section class="card"><h2>${r.confirmed ? `${r.confirmed} örüntü son 5 yılda da doğrulandı` : "Hiçbir örüntü son 5 yılda doğrulanmadı"}</h2><p>${r.tests} sınama yapıldı. Örüntüler ${day(r.discovery_period[0])} – ${day(r.discovery_period[1])} arasında arandı, ${day(r.validation_period[0])} – ${day(r.validation_period[1])} arasında sınandı.</p><p class="muted">Bu kadar çok örüntü denenince bazıları şans eseri çalışmış görünür. Bu yüzden yalnızca iki dönemde de aynı yönde ve güçlü olanlar doğrulanmış sayılır.</p>
+  <div class="controls"><label>Sonraki süre<select id="horizon"><option value="21" ${state.horizon === 21 ? "selected" : ""}>1 ay</option><option value="63" ${state.horizon === 63 ? "selected" : ""}>3 ay</option></select></label><label>Tür<select id="kind"><option value="">Tümü</option><option value="grafik" ${state.kind === "grafik" ? "selected" : ""}>Yalnızca grafik</option><option value="bilanco" ${state.kind === "bilanco" ? "selected" : ""}>Bilanço ve çeyrek raporu</option></select></label></div></section>
+  <div class="split"><section class="card"><div class="scroll"><table><thead><tr><th>Örüntü</th><th>Son 5 yıl yükselme</th><th>Diğerlerine göre</th></tr></thead><tbody>${list.map(x => `<tr class="pick ${x.name === state.pattern ? "sel" : ""}" data-pattern="${esc(x.name)}"><td style="white-space:normal"><button class="link">${esc(x.label)}</button><span class="muted" style="display:block">${VERDICT[x.verdict]}</span></td><td>${x.validation ? "%" + num(x.validation.up_rate_pct) : "—"}</td><td>${x.validation ? colored(x.validation.excess_pct, 2) : "—"}</td></tr>`).join("")}</tbody></table></div></section>
+  <section class="card" id="patterndetail"><h2>${esc(p.label)}</h2><p>${VERDICT[p.verdict]}</p><p class="muted">Örüntüden sonraki ${state.horizon === 21 ? "1 ay" : "3 ay"}, ertesi günün kapanışından itibaren.</p>${side("Son 5 yıl", p.validation)}${side("Daha eski yıllar", p.discovery)}<h3>Son 5 seansta görülen hisseler</h3>${now.length ? `<p>${now.map(t => `<span class="tag">${esc(t)}</span>`).join(" ")}</p>` : '<p class="muted">Yok.</p>'}${p.verdict !== "dogrulandi" ? '<p class="note">Bu örüntü doğrulanmadı. Listeyi alım sinyali olarak kullanmayın.</p>' : ""}</section></div>`;
+  $("#horizon").onchange = e => { state.horizon = +e.target.value; oruntuler(); }; $("#kind").onchange = e => { state.kind = e.target.value; oruntuler(); };
+  view.querySelectorAll("[data-pattern]").forEach(row => row.onclick = () => { const top = $("#view .scroll").scrollTop; state.pattern = row.dataset.pattern; oruntuler(); $("#view .scroll").scrollTop = top; if (innerWidth <= 900) $("#patterndetail").scrollIntoView({ behavior: "smooth" }); });
+}
+
 /* ---------- simülatör ve karşılaştırma ---------- */
 function picker(list, max, key, redraw) {
   const add = $("#add"), go = () => { const t = add.value.trim().toUpperCase().split(/\s/)[0]; if (!by[t]) { $("#msg").textContent = t ? `${t} listede yok.` : ""; return; } if (!list.includes(t) && list.length < max) { list.push(t); store.set(key, list); redraw(); $("#add").focus(); } else $("#msg").textContent = list.includes(t) ? `${t} zaten ekli.` : `En fazla ${max} hisse eklenebilir.`; };
@@ -149,7 +167,7 @@ function hafta() {
 }
 
 /* ---------- gezinme ---------- */
-const tabs = { hisseler, karne, simulator, karsilastir, hafta };
+const tabs = { hisseler, karne, oruntuler, simulator, karsilastir, hafta };
 function show() {
   const tab = tabs[location.hash.slice(1)] ? location.hash.slice(1) : "hisseler";
   document.querySelectorAll("[data-tab]").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === tab));
@@ -166,7 +184,7 @@ view.addEventListener("click", e => {
 (async () => {
   try {
     const get = async (f, optional) => { const r = await fetch(`../${f}`, { cache: "no-cache" }); if (!r.ok) { if (optional) return null; throw Error(f); } return r.json(); };
-    [rows, perf, prices, model] = await Promise.all([get("latest_results.json"), get("performance.json"), get("prices.json"), get("model_report.json", true)]);
+    [rows, perf, prices, model, patterns] = await Promise.all([get("latest_results.json"), get("performance.json"), get("prices.json"), get("model_report.json", true), get("pattern_report.json", true)]);
     by = Object.fromEntries(rows.map(r => [r.ticker, r]));
     const last = perf.last_session, target = rows.map(r => r.targets_as_of || "2026-09-07").sort()[0], days = (a, b) => (new Date(b) - new Date(a)) / 864e5, notes = [];
     $("#stamp").textContent = `Son seans: ${day(last)} · ${rows.length} hisse`;
