@@ -74,6 +74,14 @@ class RefreshTests(unittest.TestCase):
         self.assertEqual(sorted(merged), ["2026-11-18", "2026-11-19"])
         self.assertEqual(merged["2026-11-18"]["AAA"], 801.0)
 
+    def test_day_copied_from_previous_session_is_repaired(self):
+        names = [f"T{i}" for i in range(100)]
+        close = pd.DataFrame([[100.0] * 100, [103.0] * 100], pd.to_datetime(["2026-11-18", "2026-11-19"]), names)
+        archive = {"2026-11-18": dict.fromkeys(names, 100.0) | {"T0": 90.0}, "2026-11-19": dict.fromkeys(names, 100.0)}
+        merged = merge_sessions(archive, close, {n: n for n in names}, datetime(2026, 12, 1, tzinfo=timezone.utc))
+        self.assertEqual(merged["2026-11-19"]["T5"], 103.0)
+        self.assertEqual(merged["2026-11-18"]["T0"], 90.0)
+
     def test_partial_download_is_rejected(self):
         partial = self.close.assign(AAA=float("nan"))
         self.assertEqual(merge_sessions({}, partial, self.symbols, datetime(2026, 12, 1, tzinfo=timezone.utc)), {})

@@ -26,6 +26,7 @@ BENCHMARK = "SPY"
 HISTORY_START = "2026-09-01"
 MIN_SUCCESS_RATIO = 0.80
 STALE_AFTER_DAYS = 5
+WRONG_DAY_SHARE = 0.20
 
 
 class RefreshError(RuntimeError):
@@ -72,7 +73,10 @@ def detected_splits(splits: pd.DataFrame, symbols: dict[str, str]) -> list[dict]
 
 def merge_sessions(prices: Prices, close: pd.DataFrame, symbols: dict[str, str],
                    now: datetime | None = None) -> Prices:
-    """Yalnızca kapanmış seansları ekler; arşivdeki mevcut fiyatların üzerine yazmaz."""
+    """Kapanmış seansları ekler. Arşivdeki gün, kaynaktan toplu halde sapıyorsa o gün düzeltilir.
+
+    Tek tük farklar (sonradan düzeltilen kapanışlar) arşivdeki değeri değiştirmez.
+    """
     merged = {day: dict(values) for day, values in prices.items()}
     for stamp, row in close.iterrows():
         session = pd.Timestamp(stamp).date()
@@ -83,6 +87,11 @@ def merge_sessions(prices: Prices, close: pd.DataFrame, symbols: dict[str, str],
         if len(valid) < MIN_SUCCESS_RATIO * len(symbols):
             continue
         target = merged.setdefault(session.isoformat(), {})
+        shared = [t for t in valid if t in target]
+        wrong = sum(abs(target[t] / valid[t] - 1) > 0.003 for t in shared)
+        if len(shared) >= 50 and wrong > WRONG_DAY_SHARE * len(shared):
+            print(f"Arşiv düzeltildi: {session} ({wrong}/{len(shared)} hisse farklıydı)")
+            target.update(valid)
         for ticker, value in valid.items():
             target.setdefault(ticker, value)
     return merged
