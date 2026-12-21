@@ -39,6 +39,12 @@ class HistoryTests(unittest.TestCase):
         broken["facts"]["us-gaap"]["Assets"]["units"]["USD"] += [fact("2020-01-01", "2020-06-30", 7, "2020-05-01")]
         pd.testing.assert_frame_equal(company_history(broken), company_history(company()))
 
+    def test_total_revenue_beats_partial_line(self):
+        data = company()
+        year = lambda v: {"units": {"USD": [fact("2019-01-01", "2019-12-31", v, "2020-02-10", "10-K")]}}
+        data["facts"]["us-gaap"] |= {"RevenueFromContractWithCustomerExcludingAssessedTax": year(5), "Revenues": year(400)}
+        self.assertEqual(company_history(data).set_index("filed").loc["2020-02-10", "revenue"], 400)
+
     def test_known_only_after_filing_day_and_expires(self):
         index = pd.to_datetime(["2020-02-10", "2020-02-11", "2020-05-01", "2020-05-04", "2021-06-01"])
         price = pd.DataFrame({"X": 10.0}, index)

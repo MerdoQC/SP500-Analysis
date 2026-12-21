@@ -72,8 +72,12 @@ def trailing_year(values: dict, end: int) -> float | None:
     return None
 
 
-def _flow(concepts: dict, names: list[str]) -> tuple[int, float, float | None] | None:
-    """(dönem sonu, son 12 ay, bir yıl önceki 12 ay); en güncel dönemi olan kavram kullanılır."""
+def _flow(concepts: dict, names: list[str], largest: bool = False) -> tuple[int, float, float | None] | None:
+    """(dönem sonu, son 12 ay, bir yıl önceki 12 ay); en güncel dönemi olan kavram kullanılır.
+
+    `largest`: aynı dönemde birden çok gelir kalemi varsa toplam olan (en büyüğü) alınır.
+    Kira veya prim geliri olan şirketlerde "müşteri sözleşmesi geliri" yalnızca bir alt kalemdir.
+    """
     best = None
     for name in names:
         values = concepts.get(name)
@@ -81,10 +85,12 @@ def _flow(concepts: dict, names: list[str]) -> tuple[int, float, float | None] |
             continue
         ends = sorted({e for _, e in values}, reverse=True)
         for end in [e for e in ends if e >= ends[0] - 140]:
-            if best and end <= best[0]:
+            if best and (end < best[0] or (end == best[0] and not largest)):
                 break
             total = trailing_year(values, end)
             if total is not None:
+                if best and end == best[0] and total <= best[1]:
+                    break
                 prior_end = next((e for e in ends if abs(e - (end - 365)) <= 10), None)
                 best = (end, total, trailing_year(values, prior_end) if prior_end else None)
                 break
@@ -141,7 +147,7 @@ def company_history(facts: dict) -> pd.DataFrame:
                 concepts[name][key] = value
         row = {"filed": pd.Timestamp(filed)}
         for label, names in FLOWS.items():
-            found = _flow(concepts, names)
+            found = _flow(concepts, names, largest=label == "revenue")
             if found:
                 row[f"{label}_end"], row[label], row[f"{label}_prior"] = found
         for label, names in STOCKS.items():
