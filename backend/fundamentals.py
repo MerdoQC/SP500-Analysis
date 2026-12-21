@@ -18,6 +18,9 @@ def summarize_insiders(table, today=None) -> dict:
         return {}
     since = (today or pd.Timestamp.now()) - pd.Timedelta(days=183)
     recent = table[pd.to_datetime(table["Start Date"]) >= since]
+    if "Position" in recent:  # yalnızca büyük ortak olanlar yönetici sayılmaz
+        role = recent["Position"].fillna("").str.lower()
+        recent = recent[~(role.str.contains("beneficial owner") & ~role.str.contains("director|officer|president|chair"))]
     text, value = recent["Text"].fillna("").str.lower(), pd.to_numeric(recent["Value"], errors="coerce").fillna(0)
     buys, sells = text.str.startswith("purchase"), text.str.startswith("sale")
     return {"insider_buyers_6m": int(recent.loc[buys, "Insider"].nunique()), "insider_buy_value_6m": float(value[buys].sum()),

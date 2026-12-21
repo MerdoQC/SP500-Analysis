@@ -55,6 +55,14 @@ class InsiderTests(unittest.TestCase):
                          {"insider_buyers_6m": 1, "insider_buy_value_6m": 1000.0, "insider_sellers_6m": 1, "insider_sell_value_6m": 500.0})
 
 
+    def test_large_shareholder_is_not_a_manager(self):
+        table = pd.DataFrame({"Text": ["Purchase at price 1"] * 3, "Insider": ["Fon", "Kurul", "CEO"], "Value": [9e8, 2e5, 1e5],
+                              "Position": ["Beneficial Owner of more than 10% of a Class of Security", "Director and Beneficial Owner of more than 10%", "Chief Executive Officer"],
+                              "Start Date": pd.Timestamp("2026-12-01")})
+        out = summarize_insiders(table, pd.Timestamp("2026-12-21"))
+        self.assertEqual((out["insider_buyers_6m"], out["insider_buy_value_6m"]), (2, 3e5))
+
+
 class EstimateTests(unittest.TestCase):
     def test_change_and_tiny_earnings(self):
         trend = pd.DataFrame({"current": [5.5, 1.0], "30daysAgo": [5.0, 0.1], "90daysAgo": [4.0, np.nan]}, index=["+1y", "0y"])
