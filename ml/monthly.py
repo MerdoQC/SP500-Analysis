@@ -106,6 +106,22 @@ def merge_forecasts(existing: list[dict], new: list[dict]) -> list[dict]:
     return existing + [f for f in new if (f["ticker"], f["forecast_date"][:7]) not in seen]
 
 
+def cross_check(latest: pd.DataFrame, companies: dict[str, dict]) -> dict:
+    """SEC'ten hesaplanan son değerleri Yahoo'nun yayınladıklarıyla karşılaştırır."""
+    pairs = {"net_margin_pct": latest["raw_earnings_yield"] / latest["raw_sales_yield"] * 100,
+             "fcf_yield_pct": latest["raw_fcf_yield"] * 100, "revenue_growth_pct": latest["raw_revenue_growth"] * 100}
+    result = {}
+    for name, ours in pairs.items():
+        theirs = pd.Series({s: c.get(name) for s, c in companies.items()}, dtype=float)
+        both = pd.DataFrame({"sec": ours, "yahoo": theirs}).dropna()
+        if len(both) >= 30:
+            result[name] = {"companies": len(both), "rank_correlation": round(float(both["sec"].rank().corr(both["yahoo"].rank())), 3),
+                            "median_abs_difference": round(float((both["sec"] - both["yahoo"]).abs().median()), 2),
+                            "largest_gaps": {s: [round(float(v), 1) for v in both.loc[s]]
+                                             for s in (both["sec"] - both["yahoo"]).abs().nlargest(8).index}}
+    return result
+
+
 def load_filings(universe, symbols, quote, splits):
     """SEC verisi alınamazsa iş durmaz; bilanço kullanan modeller o ay sınanmaz."""
     try:
@@ -196,6 +212,7 @@ def main() -> None:
                             "mean_member_coverage_pct": round(float(covered.mean() * 100), 1),
                             "min_member_coverage_pct": round(float(covered.min() * 100), 1),
                             "filing_coverage_pct": filing_coverage, "filing_missing": missing,
+                            "filing_cross_check": cross_check(latest, fundamentals) if filings and fundamentals else None,
                             "note": "Yahoo'da artık bulunmayan eski üyeler eksiktir; hayatta kalma yanlılığı azalır ama bitmez."},
                    "fundamentals_failed": failed, "fundamentals_refreshed": fresh})
     write_atomic(FORECAST_FILE, json.dumps(forecasts, ensure_ascii=False, indent=1))
