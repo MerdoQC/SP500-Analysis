@@ -37,6 +37,10 @@ Yeni paneldeki **Günlük güncelle** ve **Tümünü güncelle** tuşları bu i�
 
 Eşikleri sonuca bakarak değiştirmek sınamayı geçersiz kılar.
 
+### SEC iletişim ayarı
+
+SEC, otomatik erişimde ulaşılabilir bir e-posta ister. Depoda **Settings → Secrets and variables → Actions** altında `SEC_CONTACT` adlı bir secret oluşturun (örnek: `Ad Soyad ad@ornek.com`). Ayar yoksa tam güncelleme yine çalışır, ama bilanço kullanan modeller sınanmaz.
+
 ## Bilinen sınırlar
 
 - Yahoo'da artık bulunmayan eski üyeler sınamada eksiktir. Kapsam oranı `data/model_report.json` dosyasında yazar.

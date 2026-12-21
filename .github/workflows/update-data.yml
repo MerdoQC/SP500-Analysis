@@ -41,6 +41,8 @@ jobs:
         run: python -m backend.update_data
       - name: Temel veriyi, analist hedeflerini ve modeli yenile
         if: inputs.kapsam == 'tam' || github.event.schedule == '37 9 2 * *'
+        env:
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
         run: python -m ml.monthly
       - name: Değişiklikleri kaydet
         env:

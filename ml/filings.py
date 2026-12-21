@@ -5,19 +5,27 @@ dosyalanmadan önceki tarihlerde görünmez.
 """
 from __future__ import annotations
 
+import os
 import time
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from fractions import Fraction
-from threading import Lock
+from threading import Event, Lock
 
 import numpy as np
 import pandas as pd
 import requests
 
 # SEC, otomatik erişimde kimlik belirtilmesini ve saniyede en çok 10 isteği şart koşar.
-SEC_HEADERS = {"User-Agent": "SP500-Analysis sp500-analysis-bot@users.noreply.github.com", "Accept-Encoding": "gzip, deflate"}
+def sec_headers() -> dict[str, str]:
+    """Ulaşılabilir bir iletişim e-postası SEC_CONTACT ayarından okunur; koda ve kayda yazılmaz."""
+    contact = os.environ.get("SEC_CONTACT", "").strip()
+    if "@" not in contact:
+        raise RuntimeError("SEC_CONTACT ayarı yok (örnek: Ad Soyad ad@ornek.com)")
+    return {"User-Agent": f"SP500-Analysis {contact}", "Accept-Encoding": "gzip, deflate"}
+
+
 FACTS_URL = "https://data.sec.gov/api/xbrl/companyfacts/CIK{:010d}.json"
 TICKERS_URL = "https://www.sec.gov/files/company_tickers.json"
 REQUESTS_PER_SECOND = 7
@@ -141,16 +149,21 @@ def company_history(facts: dict) -> pd.DataFrame:
 
 def cik_map(current: dict[str, int]) -> dict[str, int]:
     """Güncel üyeler için Wikipedia, eskiler için SEC'in kod listesi."""
-    response = requests.get(TICKERS_URL, headers=SEC_HEADERS, timeout=30)
+    response = requests.get(TICKERS_URL, headers=sec_headers(), timeout=30)
     response.raise_for_status()
     listed = {v["ticker"].upper(): int(v["cik_str"]) for v in response.json().values()}
     return listed | current
 
 
 def fetch_filings(ciks: dict[str, int]) -> tuple[pd.DataFrame, list[str]]:
+    headers = sec_headers()
     session, lock, clock = requests.Session(), Lock(), [0.0]
 
+    refused = Event()
+
     def one(cik):
+        if refused.is_set():
+            return cik, None
         for attempt in range(4):
             with lock:
                 pause = clock[0] + 1 / REQUESTS_PER_SECOND - time.monotonic()
@@ -158,8 +171,11 @@ def fetch_filings(ciks: dict[str, int]) -> tuple[pd.DataFrame, list[str]]:
                     time.sleep(pause)
                 clock[0] = time.monotonic()
             try:
-                response = session.get(FACTS_URL.format(cik), headers=SEC_HEADERS, timeout=60)
+                response = session.get(FACTS_URL.format(cik), headers=headers, timeout=60)
                 if response.status_code == 404:
+                    return cik, None
+                if response.status_code == 403:  # erişim reddi: ısrar edilmez
+                    refused.set()
                     return cik, None
                 response.raise_for_status()
                 return cik, company_history(response.json())
@@ -169,6 +185,8 @@ def fetch_filings(ciks: dict[str, int]) -> tuple[pd.DataFrame, list[str]]:
 
     with ThreadPoolExecutor(4) as pool:
         by_cik = dict(pool.map(one, sorted(set(ciks.values()))))
+    if refused.is_set():
+        raise RuntimeError("SEC erişimi reddetti (403)")
     frames, missing = [], []
     for ticker, cik in ciks.items():
         table = by_cik.get(cik)

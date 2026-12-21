@@ -1,11 +1,12 @@
 import unittest
+from unittest import mock
 
 import numpy as np
 import pandas as pd
 
 from ml.evaluate import compare, walk_forward
 from ml.features import build_panel, month_end_sessions
-from ml.filings import FILING_FEATURES, company_history, filing_features, is_real_split
+from ml.filings import FILING_FEATURES, company_history, fetch_filings, filing_features, is_real_split
 from ml.models import MODELS
 from tests.test_ml import market_data
 
@@ -63,6 +64,24 @@ class HistoryTests(unittest.TestCase):
     def test_split_ratios(self):
         self.assertTrue(all(is_real_split(r) for r in (2, 8, 20, 1.5, 0.1, 1.25)))
         self.assertFalse(any(is_real_split(r) for r in (6.665, 1.118, 1.0463)))
+
+
+class ContactTests(unittest.TestCase):
+    def test_contact_is_required_and_refusal_is_final(self):
+        with mock.patch.dict("os.environ", {"SEC_CONTACT": ""}), self.assertRaises(RuntimeError):
+            fetch_filings({"X": 1})
+        reply = mock.Mock(status_code=403)
+        with mock.patch.dict("os.environ", {"SEC_CONTACT": "Test test@example.com"}), \
+                mock.patch("requests.Session.get", return_value=reply) as get, self.assertRaises(RuntimeError):
+            fetch_filings({f"X{i}": i for i in range(1, 30)})
+        self.assertLessEqual(get.call_count, 4)
+
+    def test_company_table_is_built_from_reply(self):
+        reply = mock.Mock(status_code=200, json=company)
+        with mock.patch.dict("os.environ", {"SEC_CONTACT": "Test test@example.com"}), \
+                mock.patch("requests.Session.get", return_value=reply):
+            table, missing = fetch_filings({"A": 1, "B": 1})
+        self.assertEqual((set(table["ticker"]), missing), ({"A", "B"}, []))
 
 
 class FilingModelTests(unittest.TestCase):
