@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 
 from ml.features import HORIZON
-from ml.models import LABELS, MODELS, REFERENCE_ONLY
+from ml.models import LABELS, MODELS, NEEDS_FILINGS, REFERENCE_ONLY
 
 RETRAIN_EVERY = 3
 MIN_TRAIN_MONTHS = 36
@@ -16,12 +16,15 @@ SELECTION_SHARE = 0.60
 COST_PER_SIDE = 0.001
 PORTFOLIO = 30
 # Yayın eşiği, sonuçlar görülmeden belirlendi. Yalnızca ayrılmış son dönemde ölçülür.
-GATE = {"min_months": 24, "min_ic": 0.01, "min_t": 1.65, "min_positive_pct": 55.0, "min_top_excess_pct": 0.0}
+# Bilanço modelleri aynı sınav dönemini ikinci kez kullandığı için t eşiği 1,65 yerine 1,96 (0,05 / 2).
+GATE = {"min_months": 24, "min_ic": 0.01, "min_t": 1.96, "min_positive_pct": 55.0, "min_top_excess_pct": 0.0}
 
 
 def walk_forward(panel: pd.DataFrame, factories=None, min_train_months=MIN_TRAIN_MONTHS) -> pd.DataFrame:
     """Her tarihte yalnızca sonucu o tarihte belli olmuş satırlarla eğitir."""
-    factories = factories or MODELS
+    if factories is None:
+        has_filings = "earnings_yield" in panel
+        factories = {n: f for n, f in MODELS.items() if has_filings or n not in NEEDS_FILINGS}
     dates = sorted(panel["date"].unique())
     labeled = panel[panel["target"].notna()]
     outputs, fitted = [], {}
@@ -112,6 +115,6 @@ def compare(scored: pd.DataFrame) -> dict:
     return {"selected": chosen, "selected_label": LABELS[chosen], "gate": passes_gate(holdout[chosen]) | {"thresholds": GATE},
             "selection_period": [day(selection_dates[0]), day(selection_dates[-1])],
             "holdout_period": [day(holdout_dates[0]), day(holdout_dates[-1])],
-            "models": [{"name": n, "label": LABELS[n], "reference_only": n in REFERENCE_ONLY,
+            "models": [{"name": n, "label": LABELS[n], "reference_only": n in REFERENCE_ONLY, "uses_filings": n in NEEDS_FILINGS,
                         "selection": selection[n], "holdout": holdout[n]} for n in names],
             "monthly_ic": [{"date": day(d), "ic": round(float(v), 4)} for d, v in tables[chosen]["ic"].items()]}

@@ -32,7 +32,8 @@ Yeni paneldeki **Günlük güncelle** ve **Tümünü güncelle** tuşları bu i�
 1. Her tarihte model yalnızca sonucu o gün bilinen verilerle eğitilir ve o günkü endeks üyeleri kullanılır.
 2. Model, dönemin ilk %60'ında seçilir. Fark küçükse basit olan alınır.
 3. Seçilen model, ayrılmış son dönemde bir kez sınanır. Eşikler `ml/evaluate.py` içindeki `GATE` değerleridir.
-4. Eşiği geçemezse ML'nin puandaki ağırlığı sıfırdır. Tahmin "gölge" olarak kaydedilir ve yalnızca sonucu izlenir.
+4. Bilanço verisi SEC EDGAR'dan gelir ve yalnızca dosyalandığı günden sonra kullanılır (`ml/filings.py`). Sonradan düzeltilen rakamlar geçmişe taşınmaz.
+5. Eşiği geçemezse ML'nin puandaki ağırlığı sıfırdır. Tahmin "gölge" olarak kaydedilir ve yalnızca sonucu izlenir.
 
 Eşikleri sonuca bakarak değiştirmek sınamayı geçersiz kılar.
 
