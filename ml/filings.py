@@ -116,6 +116,7 @@ def _diluted(values: dict | None) -> tuple[float | None, float | None]:
 def company_history(facts: dict) -> pd.DataFrame:
     """Her dosyalama günü için o gün bilinen 12 aylık ve bilanço kalemleri."""
     wanted = {n for names in (*FLOWS.values(), *STOCKS.values()) for n in names} | {DILUTED}
+    instants = {n for names in STOCKS.values() for n in names} | {COVER}
     by_filed = defaultdict(list)
     sources = [("us-gaap", n) for n in wanted] + [("dei", COVER)]
     for taxonomy, name in sources:
@@ -123,6 +124,9 @@ def company_history(facts: dict) -> pd.DataFrame:
             if unit not in ("USD", "shares"):
                 continue
             for item in items:
+                # Bilanço kalemi tek güne, gelir/nakit kalemi bir döneme ait olmalı; aksi bozuk kayıttır.
+                if bool(item.get("start")) == (name in instants):
+                    continue
                 if str(item.get("form", "")).startswith("10-") and item.get("val") is not None:
                     key = (_day(item["start"]) if item.get("start") else None, _day(item["end"]))
                     by_filed[item["filed"]].append((name, key, float(item["val"])))

@@ -33,6 +33,12 @@ class HistoryTests(unittest.TestCase):
         self.assertEqual(table.loc["2020-08-01", "net_income"], 105)  # düzeltme yalnızca sonradan görünür
         self.assertNotIn(pd.Timestamp("2020-05-02"), table.index)
 
+    def test_malformed_periods_are_ignored(self):
+        broken = company()
+        broken["facts"]["us-gaap"]["NetIncomeLoss"]["units"]["USD"] += [fact(None, "2020-03-31", 7, "2020-05-01")]
+        broken["facts"]["us-gaap"]["Assets"]["units"]["USD"] += [fact("2020-01-01", "2020-06-30", 7, "2020-05-01")]
+        pd.testing.assert_frame_equal(company_history(broken), company_history(company()))
+
     def test_known_only_after_filing_day_and_expires(self):
         index = pd.to_datetime(["2020-02-10", "2020-02-11", "2020-05-01", "2020-05-04", "2021-06-01"])
         price = pd.DataFrame({"X": 10.0}, index)
