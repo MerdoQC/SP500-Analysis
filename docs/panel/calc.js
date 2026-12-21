@@ -50,7 +50,7 @@
         ["Sağlamlık", "Fiyatı sektörüne göre sakin", than(r.volatility_12m_pct, mid("volatility_12m_pct"), (a, b) => a < b), "volatility_12m_pct", r.volatility_12m_pct, mid("volatility_12m_pct")],
         ["Temettü", "Temettü ödüyor", when(r.dividend_yield_pct, v => v > 0), "dividend_yield_pct", r.dividend_yield_pct],
         ["Temettü", "Temettüsünü kârıyla karşılıyor", r.dividend_yield_pct > 0 ? when(r.payout_pct, v => v > 0 && v <= 75) : null, "payout_pct", r.payout_pct, 75],
-        ["Beklenti", "Analist hedefi fiyatın üstünde", when(r.analyst_upside_pct, v => v > 5), "analyst_upside_pct", r.analyst_upside_pct],
+        ["Beklenti", "Analist hedefi fiyattan en az %5 yüksek", when(r.analyst_upside_pct, v => v > 5), "analyst_upside_pct", r.analyst_upside_pct],
         ["Beklenti", "Analistler kâr tahminini yükseltiyor", when(r.eps_change_30d_pct, v => v > 0.5 ? true : v < -0.5 ? false : null), "eps_change_30d_pct", r.eps_change_30d_pct],
         /* Yönetici satışı çoğu zaman kişisel nedenlidir; eksi sayılmaz. */
         ["Yöneticiler", "Yöneticiler kendi parasıyla hisse aldı", r.insider_buyers_6m > 0 && r.insider_buy_value_6m >= 1e5 ? true : null, "insider", r.insider_buyers_6m]
