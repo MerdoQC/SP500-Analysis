@@ -27,7 +27,7 @@
       if(Number.isNaN(date.getTime()))throw Error('Geçersiz güncelleme zamanı');
       const age=(Date.now()-date.getTime())/3600000;
       const label='Son veri: '+date.toLocaleString('tr-TR',{timeZone:'Europe/Istanbul'})+' · '+rows.length+' hisse'+(session?' · Seans: '+session:'')+(age>96?' · Veri eski olabilir':'');
-      text(label);
+      text(label);const link=document.createElement("a");link.href="panel/";link.textContent=" Yeni panel";el.insertBefore(link,button);
       if(seen&&seen!==stamp&&!manual){location.reload();return;}
       seen=stamp;
       if(manual)location.reload();

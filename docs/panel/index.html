@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S&amp;P 500 Analiz Paneli</title>
+<meta name="description" content="S&P 500 hisseleri, model karnesi, portföy simülatörü ve haftalık özet.">
+<link rel="icon" href="../favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div><h1>S&amp;P 500 Analiz</h1><p id="stamp" class="muted">Veriler yükleniyor…</p></div>
+  <nav role="tablist" aria-label="Bölümler">
+    <button role="tab" data-tab="hisseler">Hisseler</button>
+    <button role="tab" data-tab="karne">Model karnesi</button>
+    <button role="tab" data-tab="simulator">Simülatör</button>
+    <button role="tab" data-tab="karsilastir">Karşılaştır</button>
+    <button role="tab" data-tab="hafta">Haftalık özet</button>
+  </nav>
+</header>
+<div id="update" class="update" aria-label="Veri güncelleme"></div>
+<dialog id="keydialog" aria-labelledby="keytitle"><form>
+  <h2 id="keytitle">Güncelleme anahtarı</h2>
+  <p>Tuşların çalışması için bu tarayıcıya bir kez GitHub anahtarı girin.</p>
+  <ol><li><a id="tokenlink" target="_blank" rel="noopener">GitHub'da anahtar sayfasını açın</a>.</li><li><b>Only select repositories</b> altında yalnızca <b>SP500-Analysis</b> deposunu seçin.</li><li><b>Actions</b> izni <b>Read and write</b> olsun, başka izin eklemeyin.</li><li>Anahtarı oluşturup buraya yapıştırın.</li></ol>
+  <label>Anahtar<input id="token" type="password" autocomplete="off" spellcheck="false" required placeholder="github_pat_…"></label>
+  <label class="check"><input id="remember" type="checkbox" checked> Bu tarayıcıda hatırla</label>
+  <p class="muted">Anahtar siteye veya depoya yazılmaz. Ortak bilgisayarda "hatırla" seçeneğini kapatın.</p>
+  <p id="keymsg" role="status"></p>
+  <div class="controls"><button class="btn on" type="submit">Kaydet</button><button class="btn" type="button" id="cancel">Vazgeç</button><button class="btn" type="button" id="forget">Anahtarı sil</button></div>
+</form></dialog>
+<div id="notices"></div>
+<main id="view" tabindex="-1"></main>
+<footer class="muted">Bu panel yatırım tavsiyesi değildir. Puanlar hisseleri kendi aralarında karşılaştırır, getiri garantisi vermez. <a href="../">Önceki panel</a></footer>
+<div id="tip" role="status" hidden></div>
+<script src="calc.js"></script>
+<script src="app.js"></script>
+<script src="update.js"></script>
+</body>
+</html>
