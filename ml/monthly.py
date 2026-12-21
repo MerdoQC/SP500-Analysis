@@ -14,11 +14,12 @@ from datetime import datetime, timezone
 import pandas as pd
 import requests
 
-from backend.corporate_actions import load_actions
+from backend.corporate_actions import load_actions, merge_actions, save_actions
 from backend.fundamentals import fetch_all, value_companies
 from backend.market_calendar import is_session_complete
-from backend.price_store import load_prices
-from backend.update_data import DATA_DIR, FORECAST_FILE, LATEST_JSON, publish, refresh_rows, write_atomic
+from backend.price_store import load_prices, save_prices
+from backend.update_data import (DATA_DIR, FORECAST_FILE, HISTORY_START, LATEST_JSON, detected_splits, download_market,
+                                 merge_sessions, publish, refresh_rows, to_traded_prices, write_atomic)
 from ml.evaluate import compare, walk_forward
 from ml.features import HORIZON, MIN_HISTORY, build_panel, month_end_sessions
 from ml.models import MODELS
@@ -149,10 +150,17 @@ def main() -> None:
         rows.append(item)
 
     prices, actions = load_prices(), load_actions()
+    names = universe.set_index("yf_ticker")["ticker"].to_dict()
+    added = {symbol: name for symbol, name in names.items() if name not in old}
+    if added:  # endekse yeni girenlerin fiyat geçmişi
+        recent, splits = download_market(sorted(added), HISTORY_START)
+        prices = merge_sessions(prices, to_traded_prices(recent, splits), added, now)
+        actions = merge_actions(actions, detected_splits(splits, added))
+        save_prices(prices)
+        save_actions(actions)
     if session not in prices:
         raise RuntimeError(f"{session} fiyatları arşivde yok; önce günlük güncelleme çalışmalı")
     stamp = now.isoformat()
-    names = universe.set_index("yf_ticker")["ticker"].to_dict()
     new = [{"forecast_id": f"{names[s]}_{session}", "ticker": names[s], "forecast_date": session,
             "maturity_date": (as_of + pd.offsets.BDay(HORIZON)).date().isoformat(), "start_price": prices[session][names[s]],
             "score": round(float(p["score"]), 5), "signal": p["signal"], "model_version": VERSION if passed else f"{VERSION} (gölge)",

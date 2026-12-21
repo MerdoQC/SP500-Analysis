@@ -39,7 +39,7 @@ Eşikleri sonuca bakarak değiştirmek sınamayı geçersiz kılar.
 ## Bilinen sınırlar
 
 - Yahoo'da artık bulunmayan eski üyeler sınamada eksiktir. Kapsam oranı `data/model_report.json` dosyasında yazar.
-- Şirket ayrılmaları otomatik tanınmaz. %40'ı aşan açıklanamayan değişimler "doğrulayın" uyarısı alır; ayrılma ise `corporate_actions.json` dosyasına elle eklenir.
+- Yahoo şirket ayrılmalarını bazen kesirli "bölünme" olarak bildirir, bazen hiç bildirmez. %40'ı aşan açıklanamayan değişimler "doğrulayın" uyarısı alır; ayrılma ise `corporate_actions.json` dosyasına elle eklenir.
 - Panel yatırım tavsiyesi değildir.
 
 ## Yerel çalıştırma
