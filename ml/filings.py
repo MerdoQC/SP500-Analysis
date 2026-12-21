@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import os
 import time
+import unicodedata
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
@@ -23,6 +24,9 @@ def sec_headers() -> dict[str, str]:
     contact = os.environ.get("SEC_CONTACT", "").strip()
     if "@" not in contact:
         raise RuntimeError("SEC_CONTACT ayarı yok (örnek: Ad Soyad ad@ornek.com)")
+    # HTTP başlığı Türkçe harfleri taşıyamaz: ı -> i, ş -> s ...
+    contact = unicodedata.normalize("NFKD", contact.replace("ı", "i")).encode("ascii", "ignore").decode()
+    contact = " ".join(contact.split())
     return {"User-Agent": f"SP500-Analysis {contact}", "Accept-Encoding": "gzip, deflate"}
 
 

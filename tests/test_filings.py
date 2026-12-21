@@ -6,7 +6,7 @@ import pandas as pd
 
 from ml.evaluate import compare, walk_forward
 from ml.features import build_panel, month_end_sessions
-from ml.filings import FILING_FEATURES, company_history, fetch_filings, filing_features, is_real_split
+from ml.filings import FILING_FEATURES, company_history, fetch_filings, filing_features, is_real_split, sec_headers
 from ml.models import MODELS
 from tests.test_ml import market_data
 
@@ -75,6 +75,10 @@ class ContactTests(unittest.TestCase):
                 mock.patch("requests.Session.get", return_value=reply) as get, self.assertRaises(RuntimeError):
             fetch_filings({f"X{i}": i for i in range(1, 30)})
         self.assertLessEqual(get.call_count, 4)
+
+    def test_turkish_letters_and_line_breaks(self):
+        with mock.patch.dict("os.environ", {"SEC_CONTACT": "Işıl Şöğüt\nisil@example.com"}):
+            self.assertEqual(sec_headers()["User-Agent"], "SP500-Analysis Isil Sogut isil@example.com")
 
     def test_company_table_is_built_from_reply(self):
         reply = mock.Mock(status_code=200, json=company)
