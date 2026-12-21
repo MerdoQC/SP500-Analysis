@@ -12,6 +12,54 @@ def _pct(value):
     return None if value is None else round(float(value) * 100, 2)
 
 
+def summarize_insiders(table, today=None) -> dict:
+    """Son altı ayın açık piyasa işlemleri; hibe ve opsiyon kullanımı sayılmaz."""
+    if table is None or len(table) == 0 or "Text" not in table:
+        return {}
+    since = (today or pd.Timestamp.now()) - pd.Timedelta(days=183)
+    recent = table[pd.to_datetime(table["Start Date"]) >= since]
+    if "Position" in recent:  # yalnızca büyük ortak olanlar yönetici sayılmaz
+        role = recent["Position"].fillna("").str.lower()
+        recent = recent[~(role.str.contains("beneficial owner") & ~role.str.contains("director|officer|president|chair"))]
+    text, value = recent["Text"].fillna("").str.lower(), pd.to_numeric(recent["Value"], errors="coerce").fillna(0)
+    buys, sells = text.str.startswith("purchase"), text.str.startswith("sale")
+    return {"insider_buyers_6m": int(recent.loc[buys, "Insider"].nunique()), "insider_buy_value_6m": float(value[buys].sum()),
+            "insider_sellers_6m": int(recent.loc[sells, "Insider"].nunique()), "insider_sell_value_6m": float(value[sells].sum())}
+
+
+def summarize_estimates(trend, revisions) -> dict:
+    """Gelecek mali yılın kâr tahmini ve son 30 / 90 gündeki değişimi."""
+    if trend is None or len(trend) == 0 or "+1y" not in trend.index:
+        return {}
+    row = trend.loc["+1y"]
+    now = pd.to_numeric(row.get("current"), errors="coerce")
+
+    def change(column):
+        old = pd.to_numeric(row.get(column), errors="coerce")
+        # Sıfıra yakın kârda yüzde değişim anlamsızdır.
+        return round(float((now / old - 1) * 100), 2) if pd.notna(now) and pd.notna(old) and old >= 0.25 else None
+
+    out = {"eps_next_year": None if pd.isna(now) else round(float(now), 4), "eps_change_30d_pct": change("30daysAgo"),
+           "eps_change_90d_pct": change("90daysAgo")}
+    if revisions is not None and len(revisions) and "+1y" in revisions.index:
+        for name, column in (("eps_up_30d", "upLast30days"), ("eps_down_30d", "downLast30days")):
+            number = pd.to_numeric(revisions.loc["+1y"].get(column), errors="coerce")
+            out[name] = None if pd.isna(number) else int(number)
+    return out
+
+
+def _optional(read, summarize) -> dict:
+    """Ek veri alınamazsa şirketin ana verisi korunur."""
+    try:
+        return summarize(*read())
+    except Exception:
+        return {}
+
+
+EXTRA_FIELDS = ("dividend_yield_pct", "payout_pct", "current_ratio", "insider_buyers_6m", "insider_buy_value_6m", "insider_sellers_6m",
+                "insider_sell_value_6m", "eps_next_year", "eps_change_30d_pct", "eps_change_90d_pct", "eps_up_30d", "eps_down_30d")
+
+
 def fetch_company(yf_ticker: str) -> dict:
     import yfinance as yf
 
@@ -32,6 +80,11 @@ def fetch_company(yf_ticker: str) -> dict:
         count = float(table.iloc[0][["strongBuy", "buy", "hold", "sell", "strongSell"]].sum()) if len(table) else None
     except Exception:
         count = None
+    dividend = info.get("dividendRate") or info.get("trailingAnnualDividendRate") or 0
+    extra = dict.fromkeys(EXTRA_FIELDS) | {
+        "dividend_yield_pct": round(dividend / price * 100, 2), "payout_pct": _pct(info.get("payoutRatio")), "current_ratio": info.get("currentRatio")}
+    extra |= _optional(lambda: (ticker.get_insider_transactions(),), summarize_insiders)
+    extra |= _optional(lambda: (ticker.get_eps_trend(), ticker.get_eps_revisions()), summarize_estimates)
     mean, low, high = targets.get("mean"), targets.get("low"), targets.get("high")
     return {
         "yf_ticker": yf_ticker, "quote_price": price, "market_cap": cap, "ebitda": ebitda, "free_cash_flow": fcf,
@@ -44,6 +97,7 @@ def fetch_company(yf_ticker: str) -> dict:
         "analyst_target_mean": mean, "analyst_target_median": targets.get("median"), "analyst_target_low": low,
         "analyst_target_high": high, "analyst_target_price": mean, "analyst_count": count,
         "analyst_dispersion_pct": round((high - low) / mean * 100, 2) if mean and high is not None and low is not None else None,
+        **extra,
     }
 
 

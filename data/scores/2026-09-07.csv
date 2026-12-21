@@ -1,0 +1,504 @@
+ticker,final_score,final_category,method
+A,46.43,Zayıf,eski
+AAPL,47.83,Zayıf,eski
+ABBV,51.95,Nötr,eski
+ABNB,46.17,Zayıf,eski
+ABT,46.56,Zayıf,eski
+ACGL,60.28,Nötr,eski
+ACN,59.28,Nötr,eski
+ADBE,64.23,Olumlu,eski
+ADI,60.52,Olumlu,eski
+ADM,36.81,Yüksek Risk / Zayıf,eski
+ADP,58.39,Nötr,eski
+ADSK,77.13,Güçlü Aday,eski
+AEE,50.52,Nötr,eski
+AEP,48.76,Zayıf,eski
+AES,42.31,Zayıf,eski
+AFL,52.91,Nötr,eski
+AIG,59.24,Nötr,eski
+AIZ,64.08,Olumlu,eski
+AJG,40.48,Yüksek Risk / Zayıf,eski
+AKAM,66.44,Güçlü Aday,eski
+ALB,71.29,Güçlü Aday,eski
+ALGN,63.5,Olumlu,eski
+ALL,61.33,Olumlu,eski
+ALLE,57.29,Nötr,eski
+AMAT,54.73,Nötr,eski
+AMCR,54.7,Nötr,eski
+AMD,51.45,Nötr,eski
+AME,51.01,Nötr,eski
+AMGN,57.0,Nötr,eski
+AMP,52.51,Nötr,eski
+AMT,63.55,Olumlu,eski
+AMZN,52.06,Nötr,eski
+ANET,53.89,Nötr,eski
+AON,51.92,Nötr,eski
+AOS,61.73,Olumlu,eski
+APA,61.84,Olumlu,eski
+APD,33.85,Yüksek Risk / Zayıf,eski
+APH,55.01,Nötr,eski
+APO,56.59,Nötr,eski
+APP,61.76,Olumlu,eski
+APTV,64.6,Olumlu,eski
+ARE,51.31,Nötr,eski
+ARES,43.95,Zayıf,eski
+ATO,53.79,Nötr,eski
+AVGO,60.34,Olumlu,eski
+AVY,55.82,Nötr,eski
+AWK,43.78,Zayıf,eski
+AXON,38.72,Yüksek Risk / Zayıf,eski
+AXP,45.82,Zayıf,eski
+AZO,54.16,Nötr,eski
+BA,48.92,Nötr,eski
+BAC,55.59,Nötr,eski
+BALL,53.57,Nötr,eski
+BAX,54.78,Nötr,eski
+BBY,57.12,Nötr,eski
+BDX,57.17,Nötr,eski
+BEN,50.83,Nötr,eski
+BF.B,46.33,Zayıf,eski
+BG,53.92,Nötr,eski
+BIIB,53.24,Nötr,eski
+BKNG,59.47,Nötr,eski
+BKR,50.56,Nötr,eski
+BLDR,62.05,Olumlu,eski
+BLK,51.32,Nötr,eski
+BMY,59.65,Nötr,eski
+BNY,45.28,Zayıf,eski
+BR,70.09,Güçlü Aday,eski
+BRK.B,55.43,Nötr,eski
+BRO,59.66,Nötr,eski
+BSX,64.63,Olumlu,eski
+BX,44.75,Zayıf,eski
+BXP,58.34,Nötr,eski
+C,55.48,Nötr,eski
+CAH,62.15,Olumlu,eski
+CARR,49.88,Nötr,eski
+CASY,39.74,Yüksek Risk / Zayıf,eski
+CAT,52.01,Nötr,eski
+CB,57.68,Nötr,eski
+CBOE,50.8,Nötr,eski
+CBRE,62.52,Olumlu,eski
+CCI,51.01,Nötr,eski
+CCL,66.26,Olumlu,eski
+CDNS,51.4,Nötr,eski
+CDW,48.19,Zayıf,eski
+CEG,50.54,Nötr,eski
+CF,59.3,Nötr,eski
+CFG,56.71,Nötr,eski
+CHD,37.84,Yüksek Risk / Zayıf,eski
+CHRW,57.3,Nötr,eski
+CHTR,61.58,Olumlu,eski
+CI,61.42,Olumlu,eski
+CIEN,51.23,Nötr,eski
+CINF,61.19,Olumlu,eski
+CL,46.9,Zayıf,eski
+CLX,29.51,Yüksek Risk / Zayıf,eski
+CMCSA,54.29,Nötr,eski
+CME,45.14,Zayıf,eski
+CMG,48.2,Zayıf,eski
+CMI,61.14,Olumlu,eski
+CMS,44.7,Zayıf,eski
+CNC,56.73,Nötr,eski
+CNP,47.01,Zayıf,eski
+COF,53.27,Nötr,eski
+COHR,49.14,Nötr,eski
+COIN,40.5,Yüksek Risk / Zayıf,eski
+COO,52.49,Nötr,eski
+COP,58.84,Nötr,eski
+COR,46.38,Zayıf,eski
+COST,33.7,Yüksek Risk / Zayıf,eski
+CPAY,63.23,Olumlu,eski
+CPRT,58.51,Nötr,eski
+CPT,35.45,Yüksek Risk / Zayıf,eski
+CRH,56.61,Nötr,eski
+CRL,43.67,Zayıf,eski
+CRM,64.03,Olumlu,eski
+CRWD,38.53,Yüksek Risk / Zayıf,eski
+CSCO,62.16,Olumlu,eski
+CSGP,64.39,Olumlu,eski
+CSX,47.78,Zayıf,eski
+CTAS,42.09,Zayıf,eski
+CTSH,58.95,Nötr,eski
+CTVA,45.69,Zayıf,eski
+CVNA,38.78,Yüksek Risk / Zayıf,eski
+CVS,64.79,Olumlu,eski
+CVX,57.06,Nötr,eski
+D,42.99,Zayıf,eski
+DAL,65.22,Olumlu,eski
+DASH,54.78,Nötr,eski
+DD,67.11,Güçlü Aday,eski
+DDOG,50.02,Nötr,eski
+DE,41.32,Zayıf,eski
+DECK,72.01,Güçlü Aday,eski
+DELL,47.91,Zayıf,eski
+DG,54.49,Nötr,eski
+DGX,51.45,Nötr,eski
+DHI,54.04,Nötr,eski
+DHR,39.98,Yüksek Risk / Zayıf,eski
+DIS,47.29,Zayıf,eski
+DLR,49.52,Nötr,eski
+DLTR,49.77,Nötr,eski
+DOC,57.42,Nötr,eski
+DOV,58.3,Nötr,eski
+DOW,49.8,Nötr,eski
+DPZ,52.45,Nötr,eski
+DRI,42.93,Zayıf,eski
+DTE,43.77,Zayıf,eski
+DUK,59.48,Nötr,eski
+DVA,65.31,Olumlu,eski
+DVN,60.32,Olumlu,eski
+DXCM,54.2,Nötr,eski
+EBAY,49.67,Nötr,eski
+ECHO,57.54,Nötr,eski
+ECL,40.81,Yüksek Risk / Zayıf,eski
+ED,48.53,Zayıf,eski
+EFX,65.43,Olumlu,eski
+EG,48.95,Nötr,eski
+EIX,67.36,Güçlü Aday,eski
+EL,39.11,Yüksek Risk / Zayıf,eski
+ELV,57.04,Nötr,eski
+EME,57.39,Nötr,eski
+EMR,55.41,Nötr,eski
+EOG,59.57,Nötr,eski
+EQIX,50.81,Nötr,eski
+EQT,58.68,Nötr,eski
+ERIE,43.64,Zayıf,eski
+ES,46.42,Zayıf,eski
+ESS,49.24,Nötr,eski
+ETN,43.65,Zayıf,eski
+ETR,44.19,Zayıf,eski
+EVRG,48.81,Nötr,eski
+EW,44.94,Zayıf,eski
+EXC,51.34,Nötr,eski
+EXE,61.6,Olumlu,eski
+EXPD,51.82,Nötr,eski
+EXPE,67.52,Güçlü Aday,eski
+EXR,58.0,Nötr,eski
+F,42.19,Zayıf,eski
+FANG,63.92,Olumlu,eski
+FAST,34.69,Yüksek Risk / Zayıf,eski
+FCX,51.88,Nötr,eski
+FDS,51.98,Nötr,eski
+FDX,59.45,Nötr,eski
+FDXF,37.45,Yüksek Risk / Zayıf,eski
+FE,52.3,Nötr,eski
+FERG,53.24,Nötr,eski
+FFIV,53.91,Nötr,eski
+FICO,67.03,Güçlü Aday,eski
+FIS,69.73,Güçlü Aday,eski
+FISV,47.61,Zayıf,eski
+FITB,56.08,Nötr,eski
+FIX,59.52,Nötr,eski
+FLEX,60.17,Nötr,eski
+FOX,54.61,Nötr,eski
+FOXA,57.69,Nötr,eski
+FRT,54.47,Nötr,eski
+FSLR,72.6,Güçlü Aday,eski
+FTNT,49.57,Nötr,eski
+FTV,55.25,Nötr,eski
+GD,57.96,Nötr,eski
+GDDY,57.64,Nötr,eski
+GE,47.93,Zayıf,eski
+GEHC,57.48,Nötr,eski
+GEN,60.94,Olumlu,eski
+GEV,69.33,Olumlu,eski
+GILD,55.94,Nötr,eski
+GIS,43.59,Zayıf,eski
+GL,60.83,Olumlu,eski
+GLW,44.83,Zayıf,eski
+GM,51.53,Nötr,eski
+GNRC,60.62,Olumlu,eski
+GOOG,54.42,Nötr,eski
+GOOGL,53.09,Nötr,eski
+GPC,49.49,Nötr,eski
+GPN,56.66,Nötr,eski
+GRMN,41.66,Zayıf,eski
+GS,50.94,Nötr,eski
+GWW,42.78,Zayıf,eski
+HAL,57.49,Nötr,eski
+HAS,61.88,Olumlu,eski
+HBAN,55.04,Nötr,eski
+HCA,51.63,Nötr,eski
+HD,49.01,Nötr,eski
+HIG,59.44,Nötr,eski
+HII,61.44,Olumlu,eski
+HLT,36.7,Yüksek Risk / Zayıf,eski
+HON,70.56,Güçlü Aday,eski
+HONA,48.07,Zayıf,eski
+HOOD,39.8,Yüksek Risk / Zayıf,eski
+HPE,72.05,Güçlü Aday,eski
+HPQ,50.5,Nötr,eski
+HRL,53.01,Nötr,eski
+HSIC,52.11,Nötr,eski
+HST,59.53,Nötr,eski
+HSY,51.9,Nötr,eski
+HUBB,48.08,Zayıf,eski
+HUM,59.53,Nötr,eski
+HWM,48.39,Zayıf,eski
+IBKR,39.09,Yüksek Risk / Zayıf,eski
+IBM,59.35,Nötr,eski
+ICE,51.62,Nötr,eski
+IDXX,41.3,Yüksek Risk / Zayıf,eski
+IEX,53.89,Nötr,eski
+IFF,34.25,Yüksek Risk / Zayıf,eski
+INCY,58.38,Nötr,eski
+INTC,45.05,Zayıf,eski
+INTU,71.62,Güçlü Aday,eski
+INVH,62.19,Olumlu,eski
+IP,63.57,Olumlu,eski
+IQV,58.85,Nötr,eski
+IR,59.55,Nötr,eski
+IRM,46.43,Zayıf,eski
+ISRG,46.05,Zayıf,eski
+IT,58.85,Nötr,eski
+ITW,51.63,Nötr,eski
+IVZ,54.17,Nötr,eski
+J,50.32,Nötr,eski
+JBHT,60.28,Nötr,eski
+JBL,66.77,Güçlü Aday,eski
+JCI,53.03,Nötr,eski
+JKHY,48.4,Zayıf,eski
+JNJ,44.43,Zayıf,eski
+JPM,47.88,Zayıf,eski
+KDP,56.79,Nötr,eski
+KEY,53.16,Nötr,eski
+KEYS,62.45,Olumlu,eski
+KHC,41.07,Yüksek Risk / Zayıf,eski
+KIM,57.61,Nötr,eski
+KKR,50.86,Nötr,eski
+KLAC,53.42,Nötr,eski
+KMB,40.56,Yüksek Risk / Zayıf,eski
+KMI,36.0,Yüksek Risk / Zayıf,eski
+KO,35.79,Yüksek Risk / Zayıf,eski
+KR,53.41,Nötr,eski
+KVUE,48.23,Zayıf,eski
+L,44.28,Zayıf,eski
+LDOS,64.2,Olumlu,eski
+LEN,48.44,Zayıf,eski
+LH,47.15,Zayıf,eski
+LHX,53.5,Nötr,eski
+LII,62.62,Olumlu,eski
+LIN,41.28,Yüksek Risk / Zayıf,eski
+LITE,47.02,Zayıf,eski
+LLY,48.3,Zayıf,eski
+LMT,68.26,Güçlü Aday,eski
+LNT,45.74,Zayıf,eski
+LOW,53.22,Nötr,eski
+LRCX,51.88,Nötr,eski
+LULU,58.76,Nötr,eski
+LUV,58.13,Nötr,eski
+LVS,68.49,Güçlü Aday,eski
+LYB,59.54,Nötr,eski
+LYV,38.2,Yüksek Risk / Zayıf,eski
+MA,48.08,Zayıf,eski
+MAA,58.04,Nötr,eski
+MAR,42.22,Zayıf,eski
+MAS,61.13,Olumlu,eski
+MCD,49.44,Nötr,eski
+MCHP,60.02,Nötr,eski
+MCK,49.93,Nötr,eski
+MCO,45.31,Zayıf,eski
+MDLZ,40.34,Yüksek Risk / Zayıf,eski
+MDT,54.75,Nötr,eski
+MET,49.36,Nötr,eski
+META,43.69,Zayıf,eski
+MGM,61.67,Olumlu,eski
+MKC,49.51,Nötr,eski
+MLM,37.92,Yüksek Risk / Zayıf,eski
+MMM,56.26,Nötr,eski
+MNST,40.78,Yüksek Risk / Zayıf,eski
+MO,48.58,Zayıf,eski
+MOS,39.19,Yüksek Risk / Zayıf,eski
+MPC,57.16,Nötr,eski
+MPWR,52.27,Nötr,eski
+MRK,56.75,Nötr,eski
+MRNA,26.0,Yüksek Risk / Zayıf,eski
+MRSH,49.49,Nötr,eski
+MRVL,51.0,Nötr,eski
+MS,50.03,Nötr,eski
+MSCI,41.96,Zayıf,eski
+MSFT,53.46,Nötr,eski
+MSI,52.51,Nötr,eski
+MTB,51.28,Nötr,eski
+MTD,37.26,Yüksek Risk / Zayıf,eski
+MU,76.29,Güçlü Aday,eski
+NCLH,60.51,Olumlu,eski
+NDAQ,44.47,Zayıf,eski
+NDSN,53.39,Nötr,eski
+NEE,42.2,Zayıf,eski
+NEM,62.69,Olumlu,eski
+NFLX,62.08,Olumlu,eski
+NI,47.82,Zayıf,eski
+NKE,58.22,Nötr,eski
+NOC,66.01,Olumlu,eski
+NOW,48.56,Zayıf,eski
+NRG,62.48,Olumlu,eski
+NSC,45.18,Zayıf,eski
+NTAP,64.57,Olumlu,eski
+NTRS,50.21,Nötr,eski
+NUE,56.8,Nötr,eski
+NVDA,56.21,Nötr,eski
+NVR,48.74,Zayıf,eski
+NWS,44.18,Zayıf,eski
+NWSA,50.19,Nötr,eski
+NXPI,74.73,Güçlü Aday,eski
+O,48.41,Zayıf,eski
+ODFL,53.72,Nötr,eski
+OKE,34.73,Yüksek Risk / Zayıf,eski
+OMC,57.4,Nötr,eski
+ON,74.83,Güçlü Aday,eski
+ORCL,63.72,Olumlu,eski
+ORLY,45.92,Zayıf,eski
+OTIS,60.84,Olumlu,eski
+OXY,61.48,Olumlu,eski
+PANW,44.25,Zayıf,eski
+PAYX,47.89,Zayıf,eski
+PCAR,49.57,Nötr,eski
+PCG,59.45,Nötr,eski
+PEG,48.19,Zayıf,eski
+PEP,48.93,Nötr,eski
+PFE,50.44,Nötr,eski
+PFG,49.61,Nötr,eski
+PG,43.66,Zayıf,eski
+PGR,57.57,Nötr,eski
+PH,49.68,Nötr,eski
+PHM,52.72,Nötr,eski
+PKG,36.3,Yüksek Risk / Zayıf,eski
+PLD,51.64,Nötr,eski
+PLTR,46.01,Zayıf,eski
+PM,41.91,Zayıf,eski
+PNC,57.68,Nötr,eski
+PNR,67.41,Güçlü Aday,eski
+PNW,40.56,Yüksek Risk / Zayıf,eski
+PODD,55.58,Nötr,eski
+PPG,55.51,Nötr,eski
+PPL,53.53,Nötr,eski
+PRU,53.87,Nötr,eski
+PSA,56.08,Nötr,eski
+PSKY,49.65,Nötr,eski
+PSX,51.68,Nötr,eski
+PTC,70.4,Güçlü Aday,eski
+PWR,49.33,Nötr,eski
+PYPL,60.87,Olumlu,eski
+Q,52.18,Nötr,eski
+QCOM,66.41,Güçlü Aday,eski
+RCL,57.29,Nötr,eski
+RDDT,52.62,Nötr,eski
+REG,60.4,Olumlu,eski
+REGN,60.28,Nötr,eski
+RF,51.33,Nötr,eski
+RJF,49.19,Nötr,eski
+RL,52.41,Nötr,eski
+RMD,42.86,Zayıf,eski
+ROK,47.81,Zayıf,eski
+ROL,54.68,Nötr,eski
+ROP,62.93,Olumlu,eski
+ROST,46.52,Zayıf,eski
+RSG,49.13,Nötr,eski
+RTX,55.0,Nötr,eski
+RVTY,49.25,Nötr,eski
+SBAC,60.85,Olumlu,eski
+SBUX,34.69,Yüksek Risk / Zayıf,eski
+SCHW,49.96,Nötr,eski
+SHW,50.65,Nötr,eski
+SJM,54.15,Nötr,eski
+SLB,45.35,Zayıf,eski
+SMCI,52.11,Nötr,eski
+SNA,54.05,Nötr,eski
+SNDK,61.66,Olumlu,eski
+SNPS,61.89,Olumlu,eski
+SO,53.54,Nötr,eski
+SOLV,49.49,Nötr,eski
+SPG,52.65,Nötr,eski
+SPGI,50.08,Nötr,eski
+SRE,44.28,Zayıf,eski
+STE,51.49,Nötr,eski
+STLD,47.48,Zayıf,eski
+STT,47.37,Zayıf,eski
+STX,59.29,Nötr,eski
+STZ,59.54,Nötr,eski
+SW,56.22,Nötr,eski
+SWK,54.97,Nötr,eski
+SWKS,54.72,Nötr,eski
+SYF,50.96,Nötr,eski
+SYK,52.46,Nötr,eski
+SYY,48.66,Zayıf,eski
+T,60.34,Olumlu,eski
+TAP,44.7,Zayıf,eski
+TDG,50.72,Nötr,eski
+TDY,57.59,Nötr,eski
+TECH,38.28,Yüksek Risk / Zayıf,eski
+TEL,61.39,Olumlu,eski
+TER,51.62,Nötr,eski
+TFC,52.67,Nötr,eski
+TGT,50.02,Nötr,eski
+TJX,45.97,Zayıf,eski
+TKO,42.21,Zayıf,eski
+TMO,44.38,Zayıf,eski
+TMUS,61.56,Olumlu,eski
+TPL,59.57,Nötr,eski
+TPR,65.23,Olumlu,eski
+TRGP,31.47,Yüksek Risk / Zayıf,eski
+TRMB,65.99,Olumlu,eski
+TROW,58.16,Nötr,eski
+TRV,57.8,Nötr,eski
+TSCO,40.8,Yüksek Risk / Zayıf,eski
+TSLA,34.76,Yüksek Risk / Zayıf,eski
+TSN,56.1,Nötr,eski
+TT,54.62,Nötr,eski
+TTD,61.26,Olumlu,eski
+TTWO,35.27,Yüksek Risk / Zayıf,eski
+TXN,57.88,Nötr,eski
+TXT,59.17,Nötr,eski
+TYL,57.45,Nötr,eski
+UAL,62.72,Olumlu,eski
+UBER,64.37,Olumlu,eski
+UDR,58.16,Nötr,eski
+UHS,54.12,Nötr,eski
+ULTA,56.25,Nötr,eski
+UNH,65.93,Olumlu,eski
+UNP,56.03,Nötr,eski
+UPS,58.79,Nötr,eski
+URI,60.62,Olumlu,eski
+USB,56.12,Nötr,eski
+V,44.56,Zayıf,eski
+VEEV,52.37,Nötr,eski
+VICI,60.97,Olumlu,eski
+VLO,58.36,Nötr,eski
+VLTO,55.15,Nötr,eski
+VMC,43.64,Zayıf,eski
+VMRK,40.44,Yüksek Risk / Zayıf,eski
+VRSK,62.7,Olumlu,eski
+VRSN,52.17,Nötr,eski
+VRT,56.05,Nötr,eski
+VRTX,42.99,Zayıf,eski
+VST,45.24,Zayıf,eski
+VTR,38.3,Yüksek Risk / Zayıf,eski
+VTRS,50.63,Nötr,eski
+VZ,52.88,Nötr,eski
+WAB,49.0,Nötr,eski
+WAT,41.84,Zayıf,eski
+WBD,53.1,Nötr,eski
+WDAY,63.1,Olumlu,eski
+WDC,62.59,Olumlu,eski
+WEC,49.94,Nötr,eski
+WELL,34.4,Yüksek Risk / Zayıf,eski
+WFC,51.78,Nötr,eski
+WM,55.12,Nötr,eski
+WMB,32.07,Yüksek Risk / Zayıf,eski
+WMT,30.42,Yüksek Risk / Zayıf,eski
+WRB,51.79,Nötr,eski
+WSM,49.14,Nötr,eski
+WST,45.86,Zayıf,eski
+WTW,52.88,Nötr,eski
+WY,35.38,Yüksek Risk / Zayıf,eski
+WYNN,62.88,Olumlu,eski
+XEL,47.24,Zayıf,eski
+XOM,48.78,Zayıf,eski
+XYL,67.92,Güçlü Aday,eski
+XYZ,38.26,Yüksek Risk / Zayıf,eski
+YUM,45.04,Zayıf,eski
+ZBH,52.6,Nötr,eski
+ZBRA,63.01,Olumlu,eski
+ZTS,69.21,Güçlü Aday,eski

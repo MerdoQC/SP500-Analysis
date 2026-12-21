@@ -7,7 +7,7 @@
   "2021-12-20",
   "2026-12-18"
  ],
- "tests": 104,
+ "tests": 114,
  "promising": 6,
  "needed_t": 2.39,
  "confirmed": 0,
@@ -15,7 +15,7 @@
   {
    "name": "sert_dusus",
    "label": "5 günde %10 düşüş",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
     "events": 3612,
@@ -27,13 +27,13 @@
     "t_stat": 2.05
    },
    "validation": {
-    "events": 3718,
+    "events": 3716,
     "months": 60,
     "up_rate_pct": 56.8,
     "usual_up_rate_pct": 56.9,
     "mean_return_pct": 1.94,
     "excess_pct": -0.11,
-    "t_stat": -0.28
+    "t_stat": -0.29
    },
    "verdict": "kayboldu",
    "direction": 1
@@ -41,16 +41,16 @@
   {
    "name": "sert_yukselis",
    "label": "5 günde %10 yükseliş",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
-    "events": 3968,
+    "events": 3970,
     "months": 95,
     "up_rate_pct": 60.4,
     "usual_up_rate_pct": 63.7,
     "mean_return_pct": 2.49,
     "excess_pct": -0.48,
-    "t_stat": -2.02
+    "t_stat": -2.01
    },
    "validation": {
     "events": 4073,
@@ -67,7 +67,7 @@
   {
    "name": "bes_gun_dusus",
    "label": "Beş gün üst üste düşüş",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
     "events": 7476,
@@ -92,10 +92,10 @@
   {
    "name": "bes_gun_yukselis",
    "label": "Beş gün üst üste yükseliş",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
-    "events": 11018,
+    "events": 11017,
     "months": 96,
     "up_rate_pct": 56.9,
     "usual_up_rate_pct": 58.1,
@@ -104,7 +104,7 @@
     "t_stat": -1.58
    },
    "validation": {
-    "events": 7845,
+    "events": 7846,
     "months": 60,
     "up_rate_pct": 52.5,
     "usual_up_rate_pct": 52.2,
@@ -117,7 +117,7 @@
   {
    "name": "rsi_asiri_satim",
    "label": "RSI 30'un altına indi",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
     "events": 5045,
@@ -142,7 +142,7 @@
   {
    "name": "rsi_asiri_alim",
    "label": "RSI 70'in üstüne çıktı",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
     "events": 8650,
@@ -167,7 +167,7 @@
   {
    "name": "altin_kesisim",
    "label": "Altın kesişim (50/200 gün)",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
     "events": 2070,
@@ -192,7 +192,7 @@
   {
    "name": "olum_kesisimi",
    "label": "Ölüm kesişimi (50/200 gün)",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
     "events": 2105,
@@ -217,7 +217,7 @@
   {
    "name": "macd_yukari",
    "label": "MACD yukarı kesişim",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
     "events": 20645,
@@ -242,7 +242,7 @@
   {
    "name": "macd_asagi",
    "label": "MACD aşağı kesişim",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
     "events": 20569,
@@ -267,7 +267,7 @@
   {
    "name": "bant_alti",
    "label": "Bollinger alt bandının altı",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
     "events": 12435,
@@ -292,7 +292,7 @@
   {
    "name": "bant_ustu",
    "label": "Bollinger üst bandının üstü",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
     "events": 15202,
@@ -317,7 +317,7 @@
   {
    "name": "yillik_zirve",
    "label": "52 haftanın zirvesi",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
     "events": 8400,
@@ -342,7 +342,7 @@
   {
    "name": "yillik_dip",
    "label": "52 haftanın dibi",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
     "events": 2174,
@@ -367,7 +367,7 @@
   {
    "name": "hacimli_yukselis",
    "label": "Yüksek hacimli yükseliş",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
     "events": 1558,
@@ -392,7 +392,7 @@
   {
    "name": "hacimli_dusus",
    "label": "Yüksek hacimli düşüş",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
     "events": 2253,
@@ -417,7 +417,7 @@
   {
    "name": "yukselen_trendde_geri_cekilme",
    "label": "Yükselen trendde geri çekilme",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
     "events": 6133,
@@ -442,10 +442,10 @@
   {
    "name": "iki_ayri_dusus",
    "label": "İki ayrı %10 düşüş (arada toparlanma)",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
-    "events": 2533,
+    "events": 2532,
     "months": 94,
     "up_rate_pct": 61.7,
     "usual_up_rate_pct": 61.7,
@@ -467,16 +467,16 @@
   {
    "name": "uc_ayri_dusus",
    "label": "Üç ayrı %10 düşüş (arada toparlanma)",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
-    "events": 1332,
+    "events": 1334,
     "months": 90,
-    "up_rate_pct": 63.7,
-    "usual_up_rate_pct": 66.1,
-    "mean_return_pct": 4.61,
-    "excess_pct": -0.33,
-    "t_stat": -0.53
+    "up_rate_pct": 63.8,
+    "usual_up_rate_pct": 66.2,
+    "mean_return_pct": 4.63,
+    "excess_pct": -0.34,
+    "t_stat": -0.54
    },
    "validation": {
     "events": 1569,
@@ -492,16 +492,16 @@
   {
    "name": "ust_uste_iki_dusus",
    "label": "Üst üste iki %10 düşüş",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
-    "events": 991,
+    "events": 992,
     "months": 86,
     "up_rate_pct": 57.4,
     "usual_up_rate_pct": 60.9,
     "mean_return_pct": 2.08,
-    "excess_pct": 0.67,
-    "t_stat": 0.88
+    "excess_pct": 0.7,
+    "t_stat": 0.92
    },
    "validation": {
     "events": 1080,
@@ -517,16 +517,16 @@
   {
    "name": "ust_uste_uc_dusus",
    "label": "Üst üste üç %10 düşüş",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
     "events": 150,
     "months": 30,
-    "up_rate_pct": 48.0,
-    "usual_up_rate_pct": 52.2,
-    "mean_return_pct": -1.67,
-    "excess_pct": -0.46,
-    "t_stat": -0.13
+    "up_rate_pct": 48.7,
+    "usual_up_rate_pct": 52.6,
+    "mean_return_pct": -1.53,
+    "excess_pct": -0.43,
+    "t_stat": -0.12
    },
    "validation": {
     "events": 120,
@@ -542,16 +542,16 @@
   {
    "name": "iki_ayri_yukselis",
    "label": "İki ayrı %10 yükseliş",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
-    "events": 2559,
+    "events": 2558,
     "months": 94,
     "up_rate_pct": 63.9,
     "usual_up_rate_pct": 64.1,
     "mean_return_pct": 2.77,
     "excess_pct": 0.02,
-    "t_stat": 0.09
+    "t_stat": 0.08
    },
    "validation": {
     "events": 2522,
@@ -567,7 +567,7 @@
   {
    "name": "cift_dip",
    "label": "Çift dip",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
     "events": 2470,
@@ -579,11 +579,11 @@
     "t_stat": 0.6
    },
    "validation": {
-    "events": 1835,
+    "events": 1836,
     "months": 60,
     "up_rate_pct": 55.5,
     "usual_up_rate_pct": 55.1,
-    "mean_return_pct": 0.81,
+    "mean_return_pct": 0.82,
     "excess_pct": -0.21,
     "t_stat": -0.69
    },
@@ -592,14 +592,14 @@
   {
    "name": "cift_tepe",
    "label": "Çift tepe",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
-    "events": 2295,
+    "events": 2296,
     "months": 93,
     "up_rate_pct": 58.8,
     "usual_up_rate_pct": 59.3,
-    "mean_return_pct": 1.19,
+    "mean_return_pct": 1.2,
     "excess_pct": 0.03,
     "t_stat": 0.17
    },
@@ -617,7 +617,7 @@
   {
    "name": "omuz_bas_omuz",
    "label": "Omuz-baş-omuz",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
     "events": 563,
@@ -642,12 +642,12 @@
   {
    "name": "ters_omuz_bas_omuz",
    "label": "Ters omuz-baş-omuz",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 21,
    "discovery": {
-    "events": 562,
+    "events": 563,
     "months": 90,
-    "up_rate_pct": 51.6,
+    "up_rate_pct": 51.7,
     "usual_up_rate_pct": 57.1,
     "mean_return_pct": 0.45,
     "excess_pct": -1.06,
@@ -668,7 +668,7 @@
   {
    "name": "rapor_kar_artisi",
    "label": "Çeyrek raporu: kâr geçen yıla göre %10+ arttı",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
     "events": 5165,
@@ -693,7 +693,7 @@
   {
    "name": "rapor_kar_dususu",
    "label": "Çeyrek raporu: kâr geçen yıla göre %10+ azaldı",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
     "events": 2827,
@@ -718,7 +718,7 @@
   {
    "name": "rapor_zarardan_kara",
    "label": "Çeyrek raporu: zarardan kâra geçti",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
     "events": 710,
@@ -743,7 +743,7 @@
   {
    "name": "rapor_kardan_zarara",
    "label": "Çeyrek raporu: kârdan zarara geçti",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
     "events": 743,
@@ -768,7 +768,7 @@
   {
    "name": "uc_ceyrek_artis",
    "label": "Üç çeyrek üst üste kâr artışı",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
     "events": 1076,
@@ -794,7 +794,7 @@
   {
    "name": "uc_ceyrek_azalis",
    "label": "Üç çeyrek üst üste kâr düşüşü",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
     "events": 603,
@@ -819,7 +819,7 @@
   {
    "name": "rapor_gelir_ve_kar",
    "label": "Çeyrek raporu: gelir ve kâr birlikte arttı",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
     "events": 3164,
@@ -844,7 +844,7 @@
   {
    "name": "iyi_rapor_dusen_fiyat",
    "label": "Kâr arttı ama hisse rapor öncesi 1 ayda %5+ düştü",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
     "events": 794,
@@ -869,7 +869,7 @@
   {
    "name": "iki_ayri_dusus+kar_artiyor",
    "label": "İki ayrı %10 düşüş (arada toparlanma) + son çeyrek kârı artıyor",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
     "events": 1502,
@@ -894,13 +894,13 @@
   {
    "name": "iki_ayri_dusus+kar_dusuyor",
    "label": "İki ayrı %10 düşüş (arada toparlanma) + son çeyrek kârı düşüyor",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
-    "events": 974,
+    "events": 973,
     "months": 91,
     "up_rate_pct": 61.5,
-    "usual_up_rate_pct": 62.6,
+    "usual_up_rate_pct": 62.5,
     "mean_return_pct": 2.5,
     "excess_pct": 0.25,
     "t_stat": 0.66
@@ -919,14 +919,14 @@
   {
    "name": "iki_ayri_dusus+ucuz",
    "label": "İki ayrı %10 düşüş (arada toparlanma) + bilançosuna göre ucuz",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
     "events": 792,
     "months": 90,
     "up_rate_pct": 61.4,
     "usual_up_rate_pct": 62.2,
-    "mean_return_pct": 2.47,
+    "mean_return_pct": 2.48,
     "excess_pct": 0.59,
     "t_stat": 1.4
    },
@@ -944,16 +944,16 @@
   {
    "name": "uc_ayri_dusus+kar_artiyor",
    "label": "Üç ayrı %10 düşüş (arada toparlanma) + son çeyrek kârı artıyor",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
     "events": 729,
     "months": 83,
-    "up_rate_pct": 62.8,
-    "usual_up_rate_pct": 65.7,
-    "mean_return_pct": 4.15,
-    "excess_pct": -0.23,
-    "t_stat": -0.38
+    "up_rate_pct": 63.0,
+    "usual_up_rate_pct": 65.8,
+    "mean_return_pct": 4.19,
+    "excess_pct": -0.24,
+    "t_stat": -0.39
    },
    "validation": {
     "events": 896,
@@ -969,16 +969,16 @@
   {
    "name": "uc_ayri_dusus+kar_dusuyor",
    "label": "Üç ayrı %10 düşüş (arada toparlanma) + son çeyrek kârı düşüyor",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
-    "events": 563,
+    "events": 565,
     "months": 84,
     "up_rate_pct": 66.4,
     "usual_up_rate_pct": 66.8,
-    "mean_return_pct": 5.19,
-    "excess_pct": -0.12,
-    "t_stat": -0.15
+    "mean_return_pct": 5.18,
+    "excess_pct": -0.14,
+    "t_stat": -0.16
    },
    "validation": {
     "events": 667,
@@ -994,13 +994,13 @@
   {
    "name": "uc_ayri_dusus+ucuz",
    "label": "Üç ayrı %10 düşüş (arada toparlanma) + bilançosuna göre ucuz",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
     "events": 413,
     "months": 80,
-    "up_rate_pct": 64.4,
-    "usual_up_rate_pct": 66.2,
+    "up_rate_pct": 64.6,
+    "usual_up_rate_pct": 66.3,
     "mean_return_pct": 4.17,
     "excess_pct": -1.13,
     "t_stat": -1.29
@@ -1019,14 +1019,14 @@
   {
    "name": "ust_uste_iki_dusus+kar_artiyor",
    "label": "Üst üste iki %10 düşüş + son çeyrek kârı artıyor",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
     "events": 500,
     "months": 73,
     "up_rate_pct": 60.8,
     "usual_up_rate_pct": 62.6,
-    "mean_return_pct": 2.87,
+    "mean_return_pct": 2.86,
     "excess_pct": 0.96,
     "t_stat": 0.98
    },
@@ -1044,16 +1044,16 @@
   {
    "name": "ust_uste_iki_dusus+kar_dusuyor",
    "label": "Üst üste iki %10 düşüş + son çeyrek kârı düşüyor",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
-    "events": 464,
-    "months": 68,
-    "up_rate_pct": 52.4,
-    "usual_up_rate_pct": 58.2,
-    "mean_return_pct": 0.37,
-    "excess_pct": 0.86,
-    "t_stat": 0.8
+    "events": 465,
+    "months": 69,
+    "up_rate_pct": 52.3,
+    "usual_up_rate_pct": 58.1,
+    "mean_return_pct": 0.36,
+    "excess_pct": 0.83,
+    "t_stat": 0.79
    },
    "validation": {
     "events": 438,
@@ -1069,16 +1069,16 @@
   {
    "name": "ust_uste_iki_dusus+ucuz",
    "label": "Üst üste iki %10 düşüş + bilançosuna göre ucuz",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
-    "events": 332,
+    "events": 333,
     "months": 58,
-    "up_rate_pct": 54.2,
-    "usual_up_rate_pct": 59.4,
-    "mean_return_pct": 0.85,
+    "up_rate_pct": 54.1,
+    "usual_up_rate_pct": 59.3,
+    "mean_return_pct": 0.83,
     "excess_pct": 1.23,
-    "t_stat": 1.0
+    "t_stat": 0.99
    },
    "validation": {
     "events": 262,
@@ -1094,7 +1094,7 @@
   {
    "name": "sert_dusus+kar_artiyor",
    "label": "5 günde %10 düşüş + son çeyrek kârı artıyor",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
     "events": 1907,
@@ -1106,9 +1106,9 @@
     "t_stat": 3.04
    },
    "validation": {
-    "events": 2246,
+    "events": 2245,
     "months": 59,
-    "up_rate_pct": 56.2,
+    "up_rate_pct": 56.3,
     "usual_up_rate_pct": 56.0,
     "mean_return_pct": 1.94,
     "excess_pct": 0.14,
@@ -1120,7 +1120,7 @@
   {
    "name": "sert_dusus+kar_dusuyor",
    "label": "5 günde %10 düşüş + son çeyrek kârı düşüyor",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
     "events": 1679,
@@ -1132,7 +1132,7 @@
     "t_stat": -0.01
    },
    "validation": {
-    "events": 1518,
+    "events": 1517,
     "months": 60,
     "up_rate_pct": 57.6,
     "usual_up_rate_pct": 57.9,
@@ -1145,7 +1145,7 @@
   {
    "name": "sert_dusus+ucuz",
    "label": "5 günde %10 düşüş + bilançosuna göre ucuz",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
     "events": 1145,
@@ -1157,11 +1157,11 @@
     "t_stat": 1.41
    },
    "validation": {
-    "events": 940,
+    "events": 939,
     "months": 58,
     "up_rate_pct": 58.5,
-    "usual_up_rate_pct": 59.1,
-    "mean_return_pct": 2.36,
+    "usual_up_rate_pct": 59.0,
+    "mean_return_pct": 2.35,
     "excess_pct": 0.51,
     "t_stat": 1.2
    },
@@ -1170,7 +1170,7 @@
   {
    "name": "rsi_asiri_satim+kar_artiyor",
    "label": "RSI 30'un altına indi + son çeyrek kârı artıyor",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
     "events": 3020,
@@ -1195,7 +1195,7 @@
   {
    "name": "rsi_asiri_satim+kar_dusuyor",
    "label": "RSI 30'un altına indi + son çeyrek kârı düşüyor",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
     "events": 1996,
@@ -1220,7 +1220,7 @@
   {
    "name": "rsi_asiri_satim+ucuz",
    "label": "RSI 30'un altına indi + bilançosuna göre ucuz",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
     "events": 1545,
@@ -1245,7 +1245,7 @@
   {
    "name": "yillik_dip+kar_artiyor",
    "label": "52 haftanın dibi + son çeyrek kârı artıyor",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
     "events": 1101,
@@ -1270,7 +1270,7 @@
   {
    "name": "yillik_dip+kar_dusuyor",
    "label": "52 haftanın dibi + son çeyrek kârı düşüyor",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
     "events": 1061,
@@ -1295,7 +1295,7 @@
   {
    "name": "yillik_dip+ucuz",
    "label": "52 haftanın dibi + bilançosuna göre ucuz",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 21,
    "discovery": {
     "events": 793,
@@ -1318,9 +1318,135 @@
    "verdict": "yok"
   },
   {
+   "name": "yonetici_alimi",
+   "label": "Yönetici kendi parasıyla hisse aldı (100 bin $+)",
+   "kind": "yonetici",
+   "horizon_days": 21,
+   "discovery": {
+    "events": 1401,
+    "months": 96,
+    "up_rate_pct": 58.8,
+    "usual_up_rate_pct": 59.4,
+    "mean_return_pct": 1.16,
+    "excess_pct": -0.19,
+    "t_stat": -0.82
+   },
+   "validation": {
+    "events": 966,
+    "months": 58,
+    "up_rate_pct": 54.9,
+    "usual_up_rate_pct": 53.3,
+    "mean_return_pct": 0.8,
+    "excess_pct": 0.17,
+    "t_stat": 0.51
+   },
+   "verdict": "yok"
+  },
+  {
+   "name": "buyuk_yonetici_alimi",
+   "label": "Büyük yönetici alımı (1 milyon $+)",
+   "kind": "yonetici",
+   "horizon_days": 21,
+   "discovery": {
+    "events": 397,
+    "months": 88,
+    "up_rate_pct": 54.7,
+    "usual_up_rate_pct": 60.3,
+    "mean_return_pct": 1.38,
+    "excess_pct": -1.16,
+    "t_stat": -3.1
+   },
+   "validation": {
+    "events": 304,
+    "months": 57,
+    "up_rate_pct": 53.6,
+    "usual_up_rate_pct": 52.6,
+    "mean_return_pct": 0.36,
+    "excess_pct": 0.02,
+    "t_stat": 0.04
+   },
+   "verdict": "kayboldu",
+   "direction": -1
+  },
+  {
+   "name": "toplu_yonetici_alimi",
+   "label": "30 günde en az 3 yönetici aldı",
+   "kind": "yonetici",
+   "horizon_days": 21,
+   "discovery": {
+    "events": 248,
+    "months": 92,
+    "up_rate_pct": 63.3,
+    "usual_up_rate_pct": 61.9,
+    "mean_return_pct": 2.5,
+    "excess_pct": 0.05,
+    "t_stat": 0.13
+   },
+   "validation": {
+    "events": 150,
+    "months": 54,
+    "up_rate_pct": 56.7,
+    "usual_up_rate_pct": 54.7,
+    "mean_return_pct": 0.83,
+    "excess_pct": -0.14,
+    "t_stat": -0.27
+   },
+   "verdict": "yok"
+  },
+  {
+   "name": "dususte_yonetici_alimi",
+   "label": "Hisse 3 ayda %10+ düşmüşken yönetici aldı",
+   "kind": "yonetici",
+   "horizon_days": 21,
+   "discovery": {
+    "events": 461,
+    "months": 77,
+    "up_rate_pct": 60.3,
+    "usual_up_rate_pct": 62.2,
+    "mean_return_pct": 2.27,
+    "excess_pct": -0.3,
+    "t_stat": -0.73
+   },
+   "validation": {
+    "events": 417,
+    "months": 52,
+    "up_rate_pct": 58.5,
+    "usual_up_rate_pct": 55.2,
+    "mean_return_pct": 1.26,
+    "excess_pct": -0.11,
+    "t_stat": -0.14
+   },
+   "verdict": "yok"
+  },
+  {
+   "name": "toplu_yonetici_satisi",
+   "label": "30 günde 5+ yönetici sattı, alan yok (10 milyon $+)",
+   "kind": "yonetici",
+   "horizon_days": 21,
+   "discovery": {
+    "events": 2083,
+    "months": 96,
+    "up_rate_pct": 59.9,
+    "usual_up_rate_pct": 56.8,
+    "mean_return_pct": 1.01,
+    "excess_pct": 0.3,
+    "t_stat": 1.4
+   },
+   "validation": {
+    "events": 1362,
+    "months": 59,
+    "up_rate_pct": 49.6,
+    "usual_up_rate_pct": 49.6,
+    "mean_return_pct": 0.78,
+    "excess_pct": 0.63,
+    "t_stat": 1.21
+   },
+   "verdict": "yok"
+  },
+  {
    "name": "sert_dusus",
    "label": "5 günde %10 düşüş",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
     "events": 3561,
@@ -1332,25 +1458,25 @@
     "t_stat": 1.21
    },
    "validation": {
-    "events": 3562,
+    "events": 3560,
     "months": 58,
     "up_rate_pct": 59.8,
     "usual_up_rate_pct": 60.1,
-    "mean_return_pct": 5.63,
+    "mean_return_pct": 5.62,
     "excess_pct": -0.2,
-    "t_stat": -0.3
+    "t_stat": -0.31
    },
    "verdict": "yok"
   },
   {
    "name": "sert_yukselis",
    "label": "5 günde %10 yükseliş",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
-    "events": 3863,
+    "events": 3865,
     "months": 93,
-    "up_rate_pct": 66.1,
+    "up_rate_pct": 66.2,
     "usual_up_rate_pct": 70.1,
     "mean_return_pct": 7.4,
     "excess_pct": -0.46,
@@ -1370,7 +1496,7 @@
   {
    "name": "bes_gun_dusus",
    "label": "Beş gün üst üste düşüş",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
     "events": 7325,
@@ -1395,32 +1521,32 @@
   {
    "name": "bes_gun_yukselis",
    "label": "Beş gün üst üste yükseliş",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
-    "events": 10734,
+    "events": 10733,
     "months": 94,
     "up_rate_pct": 61.4,
     "usual_up_rate_pct": 62.3,
-    "mean_return_pct": 3.0,
+    "mean_return_pct": 2.99,
     "excess_pct": -0.22,
     "t_stat": -0.92
    },
    "validation": {
-    "events": 7562,
+    "events": 7563,
     "months": 58,
     "up_rate_pct": 53.9,
     "usual_up_rate_pct": 53.9,
     "mean_return_pct": 1.95,
     "excess_pct": -0.1,
-    "t_stat": -0.4
+    "t_stat": -0.39
    },
    "verdict": "yok"
   },
   {
    "name": "rsi_asiri_satim",
    "label": "RSI 30'un altına indi",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
     "events": 4900,
@@ -1445,7 +1571,7 @@
   {
    "name": "rsi_asiri_alim",
    "label": "RSI 70'in üstüne çıktı",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
     "events": 8409,
@@ -1470,7 +1596,7 @@
   {
    "name": "altin_kesisim",
    "label": "Altın kesişim (50/200 gün)",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
     "events": 2040,
@@ -1495,7 +1621,7 @@
   {
    "name": "olum_kesisimi",
    "label": "Ölüm kesişimi (50/200 gün)",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
     "events": 2030,
@@ -1520,7 +1646,7 @@
   {
    "name": "macd_yukari",
    "label": "MACD yukarı kesişim",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
     "events": 20131,
@@ -1545,7 +1671,7 @@
   {
    "name": "macd_asagi",
    "label": "MACD aşağı kesişim",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
     "events": 20124,
@@ -1570,7 +1696,7 @@
   {
    "name": "bant_alti",
    "label": "Bollinger alt bandının altı",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
     "events": 12162,
@@ -1595,7 +1721,7 @@
   {
    "name": "bant_ustu",
    "label": "Bollinger üst bandının üstü",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
     "events": 14778,
@@ -1604,7 +1730,7 @@
     "usual_up_rate_pct": 62.0,
     "mean_return_pct": 2.82,
     "excess_pct": -0.38,
-    "t_stat": -2.0
+    "t_stat": -1.99
    },
    "validation": {
     "events": 10134,
@@ -1615,13 +1741,12 @@
     "excess_pct": -0.12,
     "t_stat": -0.44
    },
-   "verdict": "kayboldu",
-   "direction": -1
+   "verdict": "yok"
   },
   {
    "name": "yillik_zirve",
    "label": "52 haftanın zirvesi",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
     "events": 8135,
@@ -1646,7 +1771,7 @@
   {
    "name": "yillik_dip",
    "label": "52 haftanın dibi",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
     "events": 2150,
@@ -1671,7 +1796,7 @@
   {
    "name": "hacimli_yukselis",
    "label": "Yüksek hacimli yükseliş",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
     "events": 1522,
@@ -1696,7 +1821,7 @@
   {
    "name": "hacimli_dusus",
    "label": "Yüksek hacimli düşüş",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
     "events": 2207,
@@ -1721,14 +1846,14 @@
   {
    "name": "yukselen_trendde_geri_cekilme",
    "label": "Yükselen trendde geri çekilme",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
     "events": 5958,
     "months": 83,
-    "up_rate_pct": 63.8,
+    "up_rate_pct": 63.9,
     "usual_up_rate_pct": 62.2,
-    "mean_return_pct": 3.62,
+    "mean_return_pct": 3.63,
     "excess_pct": -0.17,
     "t_stat": -0.44
    },
@@ -1746,16 +1871,16 @@
   {
    "name": "iki_ayri_dusus",
    "label": "İki ayrı %10 düşüş (arada toparlanma)",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
-    "events": 2484,
+    "events": 2483,
     "months": 92,
     "up_rate_pct": 67.4,
     "usual_up_rate_pct": 68.1,
-    "mean_return_pct": 6.56,
+    "mean_return_pct": 6.55,
     "excess_pct": -0.18,
-    "t_stat": -0.24
+    "t_stat": -0.25
    },
    "validation": {
     "events": 2481,
@@ -1771,16 +1896,16 @@
   {
    "name": "uc_ayri_dusus",
    "label": "Üç ayrı %10 düşüş (arada toparlanma)",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
-    "events": 1313,
+    "events": 1315,
     "months": 88,
-    "up_rate_pct": 68.8,
-    "usual_up_rate_pct": 72.2,
-    "mean_return_pct": 9.79,
-    "excess_pct": 0.0,
-    "t_stat": 0.01
+    "up_rate_pct": 68.9,
+    "usual_up_rate_pct": 72.3,
+    "mean_return_pct": 9.84,
+    "excess_pct": 0.04,
+    "t_stat": 0.04
    },
    "validation": {
     "events": 1518,
@@ -1796,16 +1921,16 @@
   {
    "name": "ust_uste_iki_dusus",
    "label": "Üst üste iki %10 düşüş",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
-    "events": 981,
+    "events": 982,
     "months": 84,
     "up_rate_pct": 67.6,
     "usual_up_rate_pct": 72.2,
-    "mean_return_pct": 10.31,
-    "excess_pct": 0.73,
-    "t_stat": 0.51
+    "mean_return_pct": 10.32,
+    "excess_pct": 0.78,
+    "t_stat": 0.55
    },
    "validation": {
     "events": 1014,
@@ -1821,15 +1946,15 @@
   {
    "name": "ust_uste_uc_dusus",
    "label": "Üst üste üç %10 düşüş",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
     "events": 149,
     "months": 29,
     "up_rate_pct": 71.8,
     "usual_up_rate_pct": 76.3,
-    "mean_return_pct": 17.32,
-    "excess_pct": 2.86,
+    "mean_return_pct": 17.38,
+    "excess_pct": 2.85,
     "t_stat": 0.48
    },
    "validation": {
@@ -1846,10 +1971,10 @@
   {
    "name": "iki_ayri_yukselis",
    "label": "İki ayrı %10 yükseliş",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
-    "events": 2495,
+    "events": 2494,
     "months": 92,
     "up_rate_pct": 69.5,
     "usual_up_rate_pct": 68.7,
@@ -1871,7 +1996,7 @@
   {
    "name": "cift_dip",
    "label": "Çift dip",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
     "events": 2383,
@@ -1883,12 +2008,12 @@
     "t_stat": -1.53
    },
    "validation": {
-    "events": 1753,
+    "events": 1754,
     "months": 58,
     "up_rate_pct": 53.6,
     "usual_up_rate_pct": 53.5,
     "mean_return_pct": 1.38,
-    "excess_pct": -0.52,
+    "excess_pct": -0.51,
     "t_stat": -0.69
    },
    "verdict": "yok"
@@ -1896,16 +2021,16 @@
   {
    "name": "cift_tepe",
    "label": "Çift tepe",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
-    "events": 2251,
+    "events": 2252,
     "months": 91,
     "up_rate_pct": 64.3,
     "usual_up_rate_pct": 64.4,
     "mean_return_pct": 4.3,
     "excess_pct": -0.17,
-    "t_stat": -0.4
+    "t_stat": -0.41
    },
    "validation": {
     "events": 2023,
@@ -1921,7 +2046,7 @@
   {
    "name": "omuz_bas_omuz",
    "label": "Omuz-baş-omuz",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
     "events": 547,
@@ -1946,16 +2071,16 @@
   {
    "name": "ters_omuz_bas_omuz",
    "label": "Ters omuz-baş-omuz",
-   "uses_filings": false,
+   "kind": "grafik",
    "horizon_days": 63,
    "discovery": {
-    "events": 549,
+    "events": 550,
     "months": 88,
-    "up_rate_pct": 62.3,
+    "up_rate_pct": 62.4,
     "usual_up_rate_pct": 65.6,
-    "mean_return_pct": 4.54,
+    "mean_return_pct": 4.55,
     "excess_pct": -0.27,
-    "t_stat": -0.38
+    "t_stat": -0.37
    },
    "validation": {
     "events": 539,
@@ -1971,7 +2096,7 @@
   {
    "name": "rapor_kar_artisi",
    "label": "Çeyrek raporu: kâr geçen yıla göre %10+ arttı",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
     "events": 4956,
@@ -1996,7 +2121,7 @@
   {
    "name": "rapor_kar_dususu",
    "label": "Çeyrek raporu: kâr geçen yıla göre %10+ azaldı",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
     "events": 2766,
@@ -2021,7 +2146,7 @@
   {
    "name": "rapor_zarardan_kara",
    "label": "Çeyrek raporu: zarardan kâra geçti",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
     "events": 670,
@@ -2046,7 +2171,7 @@
   {
    "name": "rapor_kardan_zarara",
    "label": "Çeyrek raporu: kârdan zarara geçti",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
     "events": 737,
@@ -2071,7 +2196,7 @@
   {
    "name": "uc_ceyrek_artis",
    "label": "Üç çeyrek üst üste kâr artışı",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
     "events": 991,
@@ -2096,7 +2221,7 @@
   {
    "name": "uc_ceyrek_azalis",
    "label": "Üç çeyrek üst üste kâr düşüşü",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
     "events": 598,
@@ -2121,7 +2246,7 @@
   {
    "name": "rapor_gelir_ve_kar",
    "label": "Çeyrek raporu: gelir ve kâr birlikte arttı",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
     "events": 2985,
@@ -2146,7 +2271,7 @@
   {
    "name": "iyi_rapor_dusen_fiyat",
    "label": "Kâr arttı ama hisse rapor öncesi 1 ayda %5+ düştü",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
     "events": 774,
@@ -2171,14 +2296,14 @@
   {
    "name": "iki_ayri_dusus+kar_artiyor",
    "label": "İki ayrı %10 düşüş (arada toparlanma) + son çeyrek kârı artıyor",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
     "events": 1458,
     "months": 91,
     "up_rate_pct": 68.4,
     "usual_up_rate_pct": 67.9,
-    "mean_return_pct": 6.46,
+    "mean_return_pct": 6.47,
     "excess_pct": 0.47,
     "t_stat": 0.49
    },
@@ -2196,15 +2321,15 @@
   {
    "name": "iki_ayri_dusus+kar_dusuyor",
    "label": "İki ayrı %10 düşüş (arada toparlanma) + son çeyrek kârı düşüyor",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
-    "events": 969,
+    "events": 968,
     "months": 89,
-    "up_rate_pct": 66.3,
+    "up_rate_pct": 66.2,
     "usual_up_rate_pct": 68.5,
-    "mean_return_pct": 6.68,
-    "excess_pct": -0.94,
+    "mean_return_pct": 6.66,
+    "excess_pct": -0.95,
     "t_stat": -1.07
    },
    "validation": {
@@ -2221,14 +2346,14 @@
   {
    "name": "iki_ayri_dusus+ucuz",
    "label": "İki ayrı %10 düşüş (arada toparlanma) + bilançosuna göre ucuz",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
     "events": 777,
     "months": 88,
     "up_rate_pct": 63.8,
     "usual_up_rate_pct": 67.1,
-    "mean_return_pct": 5.85,
+    "mean_return_pct": 5.84,
     "excess_pct": -0.15,
     "t_stat": -0.16
    },
@@ -2246,16 +2371,16 @@
   {
    "name": "uc_ayri_dusus+kar_artiyor",
    "label": "Üç ayrı %10 düşüş (arada toparlanma) + son çeyrek kârı artıyor",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
     "events": 711,
     "months": 81,
     "up_rate_pct": 71.2,
-    "usual_up_rate_pct": 73.3,
-    "mean_return_pct": 10.11,
-    "excess_pct": 0.64,
-    "t_stat": 0.66
+    "usual_up_rate_pct": 73.4,
+    "mean_return_pct": 10.19,
+    "excess_pct": 0.65,
+    "t_stat": 0.67
    },
    "validation": {
     "events": 861,
@@ -2271,16 +2396,16 @@
   {
    "name": "uc_ayri_dusus+kar_dusuyor",
    "label": "Üç ayrı %10 düşüş (arada toparlanma) + son çeyrek kârı düşüyor",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
-    "events": 562,
+    "events": 564,
     "months": 83,
-    "up_rate_pct": 66.4,
+    "up_rate_pct": 66.5,
     "usual_up_rate_pct": 71.2,
-    "mean_return_pct": 9.67,
-    "excess_pct": -1.36,
-    "t_stat": -0.98
+    "mean_return_pct": 9.69,
+    "excess_pct": -1.35,
+    "t_stat": -0.97
    },
    "validation": {
     "events": 651,
@@ -2296,14 +2421,14 @@
   {
    "name": "uc_ayri_dusus+ucuz",
    "label": "Üç ayrı %10 düşüş (arada toparlanma) + bilançosuna göre ucuz",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
     "events": 409,
     "months": 78,
     "up_rate_pct": 70.9,
     "usual_up_rate_pct": 73.1,
-    "mean_return_pct": 11.04,
+    "mean_return_pct": 11.02,
     "excess_pct": 0.35,
     "t_stat": 0.25
    },
@@ -2321,16 +2446,16 @@
   {
    "name": "ust_uste_iki_dusus+kar_artiyor",
    "label": "Üst üste iki %10 düşüş + son çeyrek kârı artıyor",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
     "events": 491,
     "months": 71,
-    "up_rate_pct": 70.3,
-    "usual_up_rate_pct": 74.3,
-    "mean_return_pct": 10.68,
+    "up_rate_pct": 70.5,
+    "usual_up_rate_pct": 74.4,
+    "mean_return_pct": 10.71,
     "excess_pct": 0.74,
-    "t_stat": 0.53
+    "t_stat": 0.54
    },
    "validation": {
     "events": 586,
@@ -2346,16 +2471,16 @@
   {
    "name": "ust_uste_iki_dusus+kar_dusuyor",
    "label": "Üst üste iki %10 düşüş + son çeyrek kârı düşüyor",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
-    "events": 463,
-    "months": 67,
-    "up_rate_pct": 64.8,
+    "events": 464,
+    "months": 68,
+    "up_rate_pct": 64.7,
     "usual_up_rate_pct": 69.7,
-    "mean_return_pct": 9.06,
-    "excess_pct": 0.47,
-    "t_stat": 0.26
+    "mean_return_pct": 9.03,
+    "excess_pct": 0.35,
+    "t_stat": 0.19
    },
    "validation": {
     "events": 423,
@@ -2371,14 +2496,14 @@
   {
    "name": "ust_uste_iki_dusus+ucuz",
    "label": "Üst üste iki %10 düşüş + bilançosuna göre ucuz",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
-    "events": 330,
+    "events": 331,
     "months": 57,
-    "up_rate_pct": 68.5,
+    "up_rate_pct": 68.6,
     "usual_up_rate_pct": 71.1,
-    "mean_return_pct": 9.6,
+    "mean_return_pct": 9.58,
     "excess_pct": 1.6,
     "t_stat": 0.7
    },
@@ -2396,7 +2521,7 @@
   {
    "name": "sert_dusus+kar_artiyor",
    "label": "5 günde %10 düşüş + son çeyrek kârı artıyor",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
     "events": 1864,
@@ -2408,12 +2533,12 @@
     "t_stat": 0.95
    },
    "validation": {
-    "events": 2118,
+    "events": 2117,
     "months": 57,
     "up_rate_pct": 57.7,
     "usual_up_rate_pct": 58.9,
     "mean_return_pct": 5.35,
-    "excess_pct": 0.27,
+    "excess_pct": 0.26,
     "t_stat": 0.36
    },
    "verdict": "yok"
@@ -2421,7 +2546,7 @@
   {
    "name": "sert_dusus+kar_dusuyor",
    "label": "5 günde %10 düşüş + son çeyrek kârı düşüyor",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
     "events": 1670,
@@ -2433,11 +2558,11 @@
     "t_stat": 0.07
    },
    "validation": {
-    "events": 1482,
+    "events": 1481,
     "months": 58,
-    "up_rate_pct": 62.6,
+    "up_rate_pct": 62.5,
     "usual_up_rate_pct": 61.7,
-    "mean_return_pct": 6.27,
+    "mean_return_pct": 6.26,
     "excess_pct": -0.73,
     "t_stat": -0.53
    },
@@ -2446,7 +2571,7 @@
   {
    "name": "sert_dusus+ucuz",
    "label": "5 günde %10 düşüş + bilançosuna göre ucuz",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
     "events": 1130,
@@ -2458,11 +2583,11 @@
     "t_stat": -0.2
    },
    "validation": {
-    "events": 904,
+    "events": 903,
     "months": 56,
     "up_rate_pct": 63.7,
     "usual_up_rate_pct": 61.7,
-    "mean_return_pct": 6.24,
+    "mean_return_pct": 6.22,
     "excess_pct": 1.17,
     "t_stat": 0.93
    },
@@ -2471,7 +2596,7 @@
   {
    "name": "rsi_asiri_satim+kar_artiyor",
    "label": "RSI 30'un altına indi + son çeyrek kârı artıyor",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
     "events": 2905,
@@ -2496,7 +2621,7 @@
   {
    "name": "rsi_asiri_satim+kar_dusuyor",
    "label": "RSI 30'un altına indi + son çeyrek kârı düşüyor",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
     "events": 1964,
@@ -2521,7 +2646,7 @@
   {
    "name": "rsi_asiri_satim+ucuz",
    "label": "RSI 30'un altına indi + bilançosuna göre ucuz",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
     "events": 1514,
@@ -2546,7 +2671,7 @@
   {
    "name": "yillik_dip+kar_artiyor",
    "label": "52 haftanın dibi + son çeyrek kârı artıyor",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
     "events": 1085,
@@ -2571,7 +2696,7 @@
   {
    "name": "yillik_dip+kar_dusuyor",
    "label": "52 haftanın dibi + son çeyrek kârı düşüyor",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
     "events": 1051,
@@ -2596,7 +2721,7 @@
   {
    "name": "yillik_dip+ucuz",
    "label": "52 haftanın dibi + bilançosuna göre ucuz",
-   "uses_filings": true,
+   "kind": "bilanco",
    "horizon_days": 63,
    "discovery": {
     "events": 786,
@@ -2615,6 +2740,131 @@
     "mean_return_pct": 4.34,
     "excess_pct": -1.28,
     "t_stat": -1.31
+   },
+   "verdict": "yok"
+  },
+  {
+   "name": "yonetici_alimi",
+   "label": "Yönetici kendi parasıyla hisse aldı (100 bin $+)",
+   "kind": "yonetici",
+   "horizon_days": 63,
+   "discovery": {
+    "events": 1380,
+    "months": 94,
+    "up_rate_pct": 64.1,
+    "usual_up_rate_pct": 65.2,
+    "mean_return_pct": 5.22,
+    "excess_pct": 0.47,
+    "t_stat": 0.8
+   },
+   "validation": {
+    "events": 964,
+    "months": 58,
+    "up_rate_pct": 58.0,
+    "usual_up_rate_pct": 56.2,
+    "mean_return_pct": 3.13,
+    "excess_pct": 0.8,
+    "t_stat": 1.27
+   },
+   "verdict": "yok"
+  },
+  {
+   "name": "buyuk_yonetici_alimi",
+   "label": "Büyük yönetici alımı (1 milyon $+)",
+   "kind": "yonetici",
+   "horizon_days": 63,
+   "discovery": {
+    "events": 388,
+    "months": 86,
+    "up_rate_pct": 63.1,
+    "usual_up_rate_pct": 66.8,
+    "mean_return_pct": 6.56,
+    "excess_pct": -1.03,
+    "t_stat": -1.15
+   },
+   "validation": {
+    "events": 303,
+    "months": 57,
+    "up_rate_pct": 51.5,
+    "usual_up_rate_pct": 55.2,
+    "mean_return_pct": 1.64,
+    "excess_pct": -0.26,
+    "t_stat": -0.22
+   },
+   "verdict": "yok"
+  },
+  {
+   "name": "toplu_yonetici_alimi",
+   "label": "30 günde en az 3 yönetici aldı",
+   "kind": "yonetici",
+   "horizon_days": 63,
+   "discovery": {
+    "events": 243,
+    "months": 90,
+    "up_rate_pct": 64.6,
+    "usual_up_rate_pct": 66.0,
+    "mean_return_pct": 4.95,
+    "excess_pct": -0.51,
+    "t_stat": -0.52
+   },
+   "validation": {
+    "events": 150,
+    "months": 54,
+    "up_rate_pct": 54.0,
+    "usual_up_rate_pct": 56.9,
+    "mean_return_pct": 2.93,
+    "excess_pct": 0.1,
+    "t_stat": 0.1
+   },
+   "verdict": "yok"
+  },
+  {
+   "name": "dususte_yonetici_alimi",
+   "label": "Hisse 3 ayda %10+ düşmüşken yönetici aldı",
+   "kind": "yonetici",
+   "horizon_days": 63,
+   "discovery": {
+    "events": 458,
+    "months": 75,
+    "up_rate_pct": 67.9,
+    "usual_up_rate_pct": 71.0,
+    "mean_return_pct": 9.13,
+    "excess_pct": -0.96,
+    "t_stat": -0.9
+   },
+   "validation": {
+    "events": 417,
+    "months": 52,
+    "up_rate_pct": 59.2,
+    "usual_up_rate_pct": 59.3,
+    "mean_return_pct": 5.22,
+    "excess_pct": 0.97,
+    "t_stat": 0.72
+   },
+   "verdict": "yok"
+  },
+  {
+   "name": "toplu_yonetici_satisi",
+   "label": "30 günde 5+ yönetici sattı, alan yok (10 milyon $+)",
+   "kind": "yonetici",
+   "horizon_days": 63,
+   "discovery": {
+    "events": 2046,
+    "months": 94,
+    "up_rate_pct": 63.0,
+    "usual_up_rate_pct": 61.8,
+    "mean_return_pct": 4.08,
+    "excess_pct": 0.88,
+    "t_stat": 1.62
+   },
+   "validation": {
+    "events": 1355,
+    "months": 58,
+    "up_rate_pct": 55.1,
+    "usual_up_rate_pct": 54.3,
+    "mean_return_pct": 3.7,
+    "excess_pct": 1.45,
+    "t_stat": 1.62
    },
    "verdict": "yok"
   }
@@ -3552,7 +3802,13 @@
    "LULU",
    "LVS",
    "PNC"
-  ]
+  ],
+  "yonetici_alimi": [],
+  "buyuk_yonetici_alimi": [],
+  "toplu_yonetici_alimi": [],
+  "dususte_yonetici_alimi": [],
+  "toplu_yonetici_satisi": []
  },
- "generated_at": "2026-12-21T14:58:28.865342+00:00"
+ "insider_until": "2026-09-30",
+ "generated_at": "2026-12-21T16:24:00.854419+00:00"
 }

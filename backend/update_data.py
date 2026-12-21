@@ -11,10 +11,11 @@ import pandas as pd
 
 from backend.corporate_actions import (apply_to_row, load_actions, merge_actions, save_actions,
                                        suspicious_moves)
+from backend.estimates import save_score_snapshot, track_estimates, track_scores
 from backend.market_calendar import is_session_complete
 from backend.performance import build_performance
 from backend.price_store import Prices, load_prices, save_prices
-from backend.scoring import score_rows, weights
+from backend.scoring import assess_fundamental, score_rows, weights
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT / "data"
@@ -25,6 +26,7 @@ BENCHMARK = "SPY"
 HISTORY_START = "2026-09-01"
 MIN_SUCCESS_RATIO = 0.80
 STALE_AFTER_DAYS = 5
+WRONG_DAY_SHARE = 0.20
 
 
 class RefreshError(RuntimeError):
@@ -71,7 +73,10 @@ def detected_splits(splits: pd.DataFrame, symbols: dict[str, str]) -> list[dict]
 
 def merge_sessions(prices: Prices, close: pd.DataFrame, symbols: dict[str, str],
                    now: datetime | None = None) -> Prices:
-    """Yalnızca kapanmış seansları ekler; arşivdeki mevcut fiyatların üzerine yazmaz."""
+    """Kapanmış seansları ekler. Arşivdeki gün, kaynaktan toplu halde sapıyorsa o gün düzeltilir.
+
+    Tek tük farklar (sonradan düzeltilen kapanışlar) arşivdeki değeri değiştirmez.
+    """
     merged = {day: dict(values) for day, values in prices.items()}
     for stamp, row in close.iterrows():
         session = pd.Timestamp(stamp).date()
@@ -82,6 +87,11 @@ def merge_sessions(prices: Prices, close: pd.DataFrame, symbols: dict[str, str],
         if len(valid) < MIN_SUCCESS_RATIO * len(symbols):
             continue
         target = merged.setdefault(session.isoformat(), {})
+        shared = [t for t in valid if t in target]
+        wrong = sum(abs(target[t] / valid[t] - 1) > 0.003 for t in shared)
+        if len(shared) >= 50 and wrong > WRONG_DAY_SHARE * len(shared):
+            print(f"Arşiv düzeltildi: {session} ({wrong}/{len(shared)} hisse farklıydı)")
+            target.update(valid)
         for ticker, value in valid.items():
             target.setdefault(ticker, value)
     return merged
@@ -103,7 +113,7 @@ def refresh_rows(rows: list[dict], prices: Prices, actions: list[dict], stamp: s
     quotes = last_quotes(prices)
     refreshed = []
     for row in rows:
-        item = apply_to_row(row, actions, session)
+        item = assess_fundamental(apply_to_row(row, actions, session))
         day, price = quotes.get(item["ticker"], (None, None))
         if price is not None:
             item["current_price"] = price
@@ -154,7 +164,10 @@ def publish(rows: list[dict], prices: Prices, actions: list[dict], stamp: str) -
     enabled = ml_enabled(rows)
     rows = score_rows([r | {"ml_status": r.get("ml_status") or "NOT_VALIDATED"} for r in rows], enabled, max(prices))
     forecasts = json.loads(FORECAST_FILE.read_text(encoding="utf-8")) if FORECAST_FILE.exists() else []
+    save_score_snapshot(rows, max(prices))
     performance = build_performance(forecasts, rows, prices, actions, stamp)
+    performance["scores"] = track_scores(prices, actions)
+    performance["estimates"] = track_estimates(prices, actions)
     performance["score_policy"] = {"ml_enabled": enabled, "weights": weights(enabled)}
     compact = {"ensure_ascii": False, "separators": (",", ":"), "allow_nan": False}
     latest = json.dumps(rows, ensure_ascii=False, indent=1, allow_nan=False)

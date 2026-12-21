@@ -15,3 +15,11 @@ test("yöntem karnesi: az örnek sona, beklenti doğru dilimden", () => {
   assert.deepEqual(list.map(x => x.method), ["c", "a", "b", "d"]);
   assert.deepEqual(list.map(x => x.expected), [53, 51, null, null]);
 });
+test("hisse karnesi: eksik veri eksi sayılmaz, bankada borç oranı değerlendirilmez", () => {
+  const peers = [{ net_margin_pct: 10 }, { net_margin_pct: 20 }, { net_margin_pct: 30 }];
+  const r = { sector_sp500: "Financials", net_margin_pct: 25, net_debt_ebitda: 9, revenue_growth_pct: -2, forward_pe: -5, sector_forward_pe: 12, insider_buyers_6m: 0, insider_sellers_6m: 9, eps_change_30d_pct: 0.1 };
+  const card = Calc.reportCard(r, peers), by = Object.fromEntries(card.checks.map(c => [c.key, c.ok]));
+  assert.equal(by.net_margin_pct, true); assert.equal(by.revenue_growth_pct, false);
+  for (const k of ["net_debt_ebitda", "forward_pe", "insider", "eps_change_30d_pct", "roe_pct"]) assert.equal(by[k], null, k);
+  assert.deepEqual([card.passed, card.known], [1, 2]);
+});

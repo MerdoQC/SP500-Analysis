@@ -28,6 +28,31 @@ def _percentile(series: pd.Series, higher=True) -> pd.Series:
     return score if higher else 100 - score
 
 
+METHODS = ("target_price_pe", "target_price_ev_ebitda", "target_price_fcf")
+MAX_METHOD_SPREAD = 3.0      # yöntemler bundan fazla ayrışıyorsa hedef güvenilmez
+PLAUSIBLE_RATIO = (0.25, 2.5)  # hedef / fiyat; dışına çıkan sonuç fırsattan çok hesap bozulmasıdır
+
+
+def assess_fundamental(row: dict) -> dict:
+    """Temel hedefi yöntemlerin ortancası yapar ve güvenilmez olanı işaretler.
+
+    Güvenilmez hedef ekranda gösterilir, ama puanda nötr sayılır.
+    """
+    targets = sorted(row[m] for m in METHODS if row.get(m))
+    if not targets:
+        return row
+    middle = len(targets) // 2
+    target = targets[middle] if len(targets) % 2 else (targets[middle - 1] + targets[middle]) / 2
+    price = row.get("targets_price") or row.get("current_price")
+    reason = None
+    if len(targets) > 1 and targets[-1] / targets[0] > MAX_METHOD_SPREAD:
+        reason = "Değerleme yöntemleri birbirinden çok farklı sonuç veriyor"
+    elif price and not PLAUSIBLE_RATIO[0] <= target / price <= PLAUSIBLE_RATIO[1]:
+        reason = "Hesaplanan hedef fiyattan aşırı uzak"
+    return row | {"fundamental_target_mean": round(target, 4), "fundamental_target_price": round(target, 4),
+                  "fundamental_unreliable_reason": reason}
+
+
 def scoring_upsides(row: dict, session: str) -> dict:
     """Hedefler eskiyse farkı hedef günündeki fiyata göre ölçer.
 
@@ -47,6 +72,9 @@ def score_rows(rows: list[dict], ml_enabled: bool, session: str | None = None) -
     df = pd.DataFrame([scoring_upsides(r, session) for r in rows] if session else rows)
     for column in INPUTS + ML_INPUTS + ["fundamental_target_mean", "analyst_target_mean", "ml_score"]:
         df[column] = pd.to_numeric(df[column], errors="coerce") if column in df else float("nan")
+    if "fundamental_unreliable_reason" in df:
+        unreliable = df["fundamental_unreliable_reason"].notna()
+        df.loc[unreliable, ["fundamental_upside_pct", "fundamental_target_mean"]] = float("nan")
     sector = df["sector_sp500"]
     in_sector = lambda c, higher=True: (df[c].groupby(sector).rank(pct=True) * 100).pipe(lambda s: s if higher else 100 - s)
     out = pd.DataFrame(index=df.index)
@@ -74,8 +102,8 @@ def score_rows(rows: list[dict], ml_enabled: bool, session: str | None = None) -
     agree = direction(df["fundamental_upside_pct"]).eq(direction(df["analyst_upside_pct"]))
     strong = (out["final_rank_percentile"].ge(95) & out["data_completeness_pct"].ge(70) & df["valuation_method_count"].ge(2) & agree)
     category = pd.cut(out["final_rank_percentile"], [-1, 10, 30, 80, 95, 101],
-                      labels=["Yüksek Risk / Zayıf", "Zayıf", "Nötr", "Olumlu", "Güçlü Aday"]).astype(object)
-    category = category.mask(category.eq("Güçlü Aday") & ~strong, "Olumlu").where(eligible, "Nötr")
+                      labels=["Yüksek Risk / Zayıf", "Zayıf", "Nötr", "Olumlu", "Puanı yüksek"]).astype(object)
+    category = category.mask(category.eq("Puanı yüksek") & ~strong, "Olumlu").where(eligible, "Nötr")
     result = []
     for i, row in enumerate(rows):
         item = dict(row)

@@ -96,7 +96,7 @@
     "positive_months_pct": 54.1,
     "quintile_spread_3m_pct": -1.66,
     "top30_excess_3m_pct": -1.21,
-    "worst_year_ic": -0.2051,
+    "worst_year_ic": -0.205,
     "monthly_turnover_pct": 30.1
    },
    "holdout": {
@@ -234,9 +234,9 @@
     "t_stat": -1.77,
     "ic_std": 0.1799,
     "positive_months_pct": 41.0,
-    "quintile_spread_3m_pct": -1.72,
-    "top30_excess_3m_pct": -1.2,
-    "worst_year_ic": -0.1266,
+    "quintile_spread_3m_pct": -1.74,
+    "top30_excess_3m_pct": -1.21,
+    "worst_year_ic": -0.1267,
     "monthly_turnover_pct": 49.2
    },
    "holdout": {
@@ -286,25 +286,25 @@
    "uses_filings": false,
    "selection": {
     "months": 61,
-    "mean_ic": -0.0287,
-    "t_stat": -1.56,
-    "ic_std": 0.1085,
+    "mean_ic": -0.0279,
+    "t_stat": -1.5,
+    "ic_std": 0.109,
     "positive_months_pct": 34.4,
-    "quintile_spread_3m_pct": -0.63,
-    "top30_excess_3m_pct": -0.4,
-    "worst_year_ic": -0.0839,
-    "monthly_turnover_pct": 53.7
+    "quintile_spread_3m_pct": -0.59,
+    "top30_excess_3m_pct": -0.45,
+    "worst_year_ic": -0.0818,
+    "monthly_turnover_pct": 53.6
    },
    "holdout": {
     "months": 39,
-    "mean_ic": 0.0018,
-    "t_stat": 0.05,
-    "ic_std": 0.1573,
+    "mean_ic": 0.0019,
+    "t_stat": 0.06,
+    "ic_std": 0.158,
     "positive_months_pct": 43.6,
-    "quintile_spread_3m_pct": 0.58,
-    "top30_excess_3m_pct": -0.46,
-    "worst_year_ic": -0.0643,
-    "monthly_turnover_pct": 41.8
+    "quintile_spread_3m_pct": 0.66,
+    "top30_excess_3m_pct": -0.45,
+    "worst_year_ic": -0.0642,
+    "monthly_turnover_pct": 41.7
    }
   },
   {
@@ -314,25 +314,25 @@
    "uses_filings": true,
    "selection": {
     "months": 61,
-    "mean_ic": -0.0253,
-    "t_stat": -1.18,
-    "ic_std": 0.1197,
+    "mean_ic": -0.025,
+    "t_stat": -1.16,
+    "ic_std": 0.12,
     "positive_months_pct": 50.8,
-    "quintile_spread_3m_pct": -0.73,
-    "top30_excess_3m_pct": -0.58,
-    "worst_year_ic": -0.079,
-    "monthly_turnover_pct": 35.9
+    "quintile_spread_3m_pct": -0.7,
+    "top30_excess_3m_pct": -0.57,
+    "worst_year_ic": -0.0801,
+    "monthly_turnover_pct": 35.5
    },
    "holdout": {
     "months": 39,
-    "mean_ic": -0.0107,
-    "t_stat": -0.52,
-    "ic_std": 0.0983,
+    "mean_ic": -0.0104,
+    "t_stat": -0.5,
+    "ic_std": 0.0979,
     "positive_months_pct": 41.0,
-    "quintile_spread_3m_pct": -0.44,
-    "top30_excess_3m_pct": 1.64,
-    "worst_year_ic": -0.0263,
-    "monthly_turnover_pct": 32.4
+    "quintile_spread_3m_pct": -0.39,
+    "top30_excess_3m_pct": 1.56,
+    "worst_year_ic": -0.0258,
+    "monthly_turnover_pct": 32.3
    }
   },
   {
@@ -342,25 +342,25 @@
    "uses_filings": false,
    "selection": {
     "months": 61,
-    "mean_ic": -0.0475,
-    "t_stat": -1.53,
-    "ic_std": 0.1721,
-    "positive_months_pct": 41.0,
-    "quintile_spread_3m_pct": -1.41,
-    "top30_excess_3m_pct": -1.13,
-    "worst_year_ic": -0.1119,
-    "monthly_turnover_pct": 51.5
+    "mean_ic": -0.0468,
+    "t_stat": -1.5,
+    "ic_std": 0.1725,
+    "positive_months_pct": 44.3,
+    "quintile_spread_3m_pct": -1.39,
+    "top30_excess_3m_pct": -1.23,
+    "worst_year_ic": -0.111,
+    "monthly_turnover_pct": 51.6
    },
    "holdout": {
     "months": 39,
-    "mean_ic": 0.0099,
+    "mean_ic": 0.01,
     "t_stat": 0.27,
-    "ic_std": 0.1721,
+    "ic_std": 0.1723,
     "positive_months_pct": 48.7,
-    "quintile_spread_3m_pct": 1.03,
-    "top30_excess_3m_pct": 0.95,
-    "worst_year_ic": -0.0573,
-    "monthly_turnover_pct": 52.8
+    "quintile_spread_3m_pct": 1.09,
+    "top30_excess_3m_pct": 0.83,
+    "worst_year_ic": -0.0572,
+    "monthly_turnover_pct": 53.3
    }
   },
   {
@@ -372,23 +372,23 @@
     "months": 61,
     "mean_ic": -0.0459,
     "t_stat": -1.66,
-    "ic_std": 0.15,
+    "ic_std": 0.1498,
     "positive_months_pct": 49.2,
-    "quintile_spread_3m_pct": -1.47,
-    "top30_excess_3m_pct": -0.79,
-    "worst_year_ic": -0.1288,
+    "quintile_spread_3m_pct": -1.48,
+    "top30_excess_3m_pct": -0.82,
+    "worst_year_ic": -0.1292,
     "monthly_turnover_pct": 37.1
    },
    "holdout": {
     "months": 39,
-    "mean_ic": 0.0122,
-    "t_stat": 0.45,
-    "ic_std": 0.1229,
+    "mean_ic": 0.0124,
+    "t_stat": 0.46,
+    "ic_std": 0.1227,
     "positive_months_pct": 46.2,
-    "quintile_spread_3m_pct": 0.89,
-    "top30_excess_3m_pct": 1.27,
-    "worst_year_ic": -0.0536,
-    "monthly_turnover_pct": 30.8
+    "quintile_spread_3m_pct": 0.87,
+    "top30_excess_3m_pct": 1.25,
+    "worst_year_ic": -0.0532,
+    "monthly_turnover_pct": 30.6
    }
   },
   {
@@ -403,7 +403,7 @@
     "ic_std": 0.0709,
     "positive_months_pct": 47.5,
     "quintile_spread_3m_pct": -0.05,
-    "top30_excess_3m_pct": -0.28,
+    "top30_excess_3m_pct": -0.27,
     "worst_year_ic": -0.0255,
     "monthly_turnover_pct": 89.3
    },
@@ -414,9 +414,9 @@
     "ic_std": 0.0576,
     "positive_months_pct": 33.3,
     "quintile_spread_3m_pct": -0.93,
-    "top30_excess_3m_pct": -1.02,
+    "top30_excess_3m_pct": -1.04,
     "worst_year_ic": -0.0492,
-    "monthly_turnover_pct": 88.0
+    "monthly_turnover_pct": 87.9
    }
   },
   {
@@ -426,25 +426,25 @@
    "uses_filings": false,
    "selection": {
     "months": 61,
-    "mean_ic": -0.0337,
-    "t_stat": -1.8,
-    "ic_std": 0.1128,
+    "mean_ic": -0.0349,
+    "t_stat": -1.87,
+    "ic_std": 0.1134,
     "positive_months_pct": 39.3,
-    "quintile_spread_3m_pct": -0.87,
-    "top30_excess_3m_pct": -0.53,
-    "worst_year_ic": -0.0902,
-    "monthly_turnover_pct": 63.4
+    "quintile_spread_3m_pct": -1.0,
+    "top30_excess_3m_pct": -0.39,
+    "worst_year_ic": -0.0904,
+    "monthly_turnover_pct": 63.6
    },
    "holdout": {
     "months": 39,
-    "mean_ic": -0.002,
-    "t_stat": -0.07,
-    "ic_std": 0.14,
+    "mean_ic": -0.0028,
+    "t_stat": -0.09,
+    "ic_std": 0.137,
     "positive_months_pct": 41.0,
-    "quintile_spread_3m_pct": 0.16,
-    "top30_excess_3m_pct": -0.67,
-    "worst_year_ic": -0.0529,
-    "monthly_turnover_pct": 55.4
+    "quintile_spread_3m_pct": 0.06,
+    "top30_excess_3m_pct": -0.64,
+    "worst_year_ic": -0.0506,
+    "monthly_turnover_pct": 55.5
    }
   },
   {
@@ -454,25 +454,25 @@
    "uses_filings": true,
    "selection": {
     "months": 61,
-    "mean_ic": -0.023,
-    "t_stat": -1.08,
-    "ic_std": 0.1244,
+    "mean_ic": -0.0224,
+    "t_stat": -1.06,
+    "ic_std": 0.1247,
     "positive_months_pct": 49.2,
-    "quintile_spread_3m_pct": -0.64,
-    "top30_excess_3m_pct": -0.33,
-    "worst_year_ic": -0.0799,
-    "monthly_turnover_pct": 43.8
+    "quintile_spread_3m_pct": -0.71,
+    "top30_excess_3m_pct": -0.13,
+    "worst_year_ic": -0.077,
+    "monthly_turnover_pct": 43.4
    },
    "holdout": {
     "months": 39,
-    "mean_ic": 0.0192,
-    "t_stat": 0.69,
-    "ic_std": 0.1239,
+    "mean_ic": 0.0171,
+    "t_stat": 0.62,
+    "ic_std": 0.1238,
     "positive_months_pct": 53.8,
-    "quintile_spread_3m_pct": 0.71,
-    "top30_excess_3m_pct": 1.26,
-    "worst_year_ic": -0.057,
-    "monthly_turnover_pct": 39.6
+    "quintile_spread_3m_pct": 0.57,
+    "top30_excess_3m_pct": 1.22,
+    "worst_year_ic": -0.0572,
+    "monthly_turnover_pct": 40.8
    }
   },
   {
@@ -482,25 +482,25 @@
    "uses_filings": false,
    "selection": {
     "months": 61,
-    "mean_ic": 0.0199,
-    "t_stat": 1.13,
-    "ic_std": 0.1103,
+    "mean_ic": 0.0188,
+    "t_stat": 1.02,
+    "ic_std": 0.1127,
     "positive_months_pct": 59.0,
-    "quintile_spread_3m_pct": 0.84,
-    "top30_excess_3m_pct": 1.71,
-    "worst_year_ic": -0.0581,
-    "monthly_turnover_pct": 62.1
+    "quintile_spread_3m_pct": 0.91,
+    "top30_excess_3m_pct": 1.47,
+    "worst_year_ic": -0.067,
+    "monthly_turnover_pct": 60.9
    },
    "holdout": {
     "months": 39,
-    "mean_ic": -0.0383,
-    "t_stat": -2.03,
-    "ic_std": 0.1038,
-    "positive_months_pct": 33.3,
-    "quintile_spread_3m_pct": -1.0,
-    "top30_excess_3m_pct": 1.02,
-    "worst_year_ic": -0.0668,
-    "monthly_turnover_pct": 61.4
+    "mean_ic": -0.0423,
+    "t_stat": -2.47,
+    "ic_std": 0.0993,
+    "positive_months_pct": 30.8,
+    "quintile_spread_3m_pct": -1.18,
+    "top30_excess_3m_pct": 1.26,
+    "worst_year_ic": -0.0698,
+    "monthly_turnover_pct": 59.3
    }
   }
  ],
@@ -916,7 +916,7 @@
  ],
  "version": "3.2",
  "status": "not_validated",
- "generated_at": "2026-12-21T14:58:28.865342+00:00",
+ "generated_at": "2026-12-21T16:24:00.854419+00:00",
  "horizon_sessions": 63,
  "data": {
   "source": "Yahoo Finance fiyatları, SEC EDGAR bilançoları, tarihsel S&P 500 üyeliği",
@@ -1008,23 +1008,23 @@
    "fcf_yield_pct": {
     "companies": 436,
     "rank_correlation": 0.775,
-    "median_abs_difference": 1.16,
+    "median_abs_difference": 1.18,
     "largest_gaps": {
      "GPN": [
       -0.7,
-      32.5
+      31.9
      ],
      "MET": [
       24.9,
-      -6.3
+      -6.2
      ],
      "BEN": [
       5.1,
-      -22.9
+      -23.1
      ],
      "F": [
       10.6,
-      -12.8
+      -12.7
      ],
      "DOW": [
       24.7,
@@ -1032,7 +1032,7 @@
      ],
      "DD": [
       3.9,
-      23.5
+      23.6
      ],
      "CMS": [
       9.9,

@@ -1,5 +1,5 @@
 {
- "generated_from_data_stamp": "2026-12-21T15:21:22.730141+00:00",
+ "generated_from_data_stamp": "2026-12-21T16:41:07.439288+00:00",
  "last_session": "2026-12-18",
  "cohorts": [
   {
@@ -100,42 +100,42 @@
     },
     {
      "date": "2026-09-11",
-     "STRONG": -1.82,
-     "NEUTRAL": -2.82,
-     "WEAK": -2.39,
-     "ALL": -2.6,
+     "STRONG": 0.41,
+     "NEUTRAL": -2.13,
+     "WEAK": -2.26,
+     "ALL": -1.81,
      "SPY": -0.77
     },
     {
      "date": "2026-09-14",
-     "STRONG": 0.45,
-     "NEUTRAL": -2.15,
-     "WEAK": -2.25,
-     "ALL": -1.82,
+     "STRONG": -0.58,
+     "NEUTRAL": -2.1,
+     "WEAK": -1.76,
+     "ALL": -1.83,
      "SPY": -1.21
     },
     {
      "date": "2026-09-15",
-     "STRONG": -0.52,
-     "NEUTRAL": -2.13,
-     "WEAK": -1.76,
-     "ALL": -1.84,
+     "STRONG": -0.94,
+     "NEUTRAL": -2.6,
+     "WEAK": -2.5,
+     "ALL": -2.36,
      "SPY": -1.66
     },
     {
      "date": "2026-09-16",
-     "STRONG": -0.93,
-     "NEUTRAL": -2.64,
-     "WEAK": -2.5,
-     "ALL": -2.38,
+     "STRONG": -1.45,
+     "NEUTRAL": -3.53,
+     "WEAK": -3.04,
+     "ALL": -3.15,
      "SPY": -2.1
     },
     {
      "date": "2026-09-17",
-     "STRONG": -1.5,
-     "NEUTRAL": -3.56,
-     "WEAK": -3.05,
-     "ALL": -3.18,
+     "STRONG": 0.32,
+     "NEUTRAL": -3.26,
+     "WEAK": -2.85,
+     "ALL": -2.7,
      "SPY": -0.99
     },
     {
@@ -156,10 +156,10 @@
     },
     {
      "date": "2026-09-22",
-     "STRONG": 2.37,
-     "NEUTRAL": -3.38,
-     "WEAK": -3.7,
-     "ALL": -2.68,
+     "STRONG": 2.48,
+     "NEUTRAL": -3.47,
+     "WEAK": -3.43,
+     "ALL": -2.67,
      "SPY": 0.41
     },
     {
@@ -172,18 +172,18 @@
     },
     {
      "date": "2026-09-24",
-     "STRONG": 2.22,
-     "NEUTRAL": -4.21,
-     "WEAK": -4.35,
-     "ALL": -3.37,
+     "STRONG": 1.32,
+     "NEUTRAL": -4.65,
+     "WEAK": -4.8,
+     "ALL": -3.88,
      "SPY": -0.39
     },
     {
      "date": "2026-09-25",
-     "STRONG": 1.31,
-     "NEUTRAL": -4.68,
-     "WEAK": -4.81,
-     "ALL": -3.91,
+     "STRONG": 1.96,
+     "NEUTRAL": -4.21,
+     "WEAK": -4.73,
+     "ALL": -3.49,
      "SPY": 0.15
     },
     {
@@ -308,18 +308,18 @@
     },
     {
      "date": "2026-10-19",
-     "STRONG": -2.69,
-     "NEUTRAL": -2.65,
-     "WEAK": -0.01,
-     "ALL": -2.13,
+     "STRONG": -1.67,
+     "NEUTRAL": -3.08,
+     "WEAK": -0.86,
+     "ALL": -2.46,
      "SPY": -0.48
     },
     {
      "date": "2026-10-20",
-     "STRONG": -1.67,
-     "NEUTRAL": -3.12,
-     "WEAK": -0.87,
-     "ALL": -2.49,
+     "STRONG": -0.5,
+     "NEUTRAL": -1.99,
+     "WEAK": 0.31,
+     "ALL": -1.34,
      "SPY": -0.15
     },
     {
@@ -340,10 +340,10 @@
     },
     {
      "date": "2026-10-23",
-     "STRONG": -0.79,
-     "NEUTRAL": -0.91,
-     "WEAK": 2.44,
-     "ALL": -0.24,
+     "STRONG": -0.77,
+     "NEUTRAL": -1.69,
+     "WEAK": 1.26,
+     "ALL": -0.99,
      "SPY": -1.33
     },
     {
@@ -768,6 +768,43 @@
    }
   ]
  },
+ "scores": [
+  {
+   "date": "2026-12-18",
+   "method": "yeni",
+   "start_session": null,
+   "last_session": "2026-12-18",
+   "group_size": 25,
+   "top_return_pct": null,
+   "bottom_return_pct": null,
+   "average_return_pct": null,
+   "benchmark_return_pct": null
+  },
+  {
+   "date": "2026-09-07",
+   "method": "eski",
+   "start_session": "2026-09-08",
+   "last_session": "2026-12-18",
+   "group_size": 25,
+   "top_return_pct": -3.52,
+   "bottom_return_pct": 5.27,
+   "average_return_pct": -1.17,
+   "benchmark_return_pct": -5.04
+  }
+ ],
+ "estimates": [
+  {
+   "date": "2026-12-18",
+   "method": null,
+   "start_session": null,
+   "last_session": "2026-12-18",
+   "group_size": 99,
+   "raised_return_pct": null,
+   "lowered_return_pct": null,
+   "average_return_pct": null,
+   "benchmark_return_pct": null
+  }
+ ],
  "score_policy": {
   "ml_enabled": false,
   "weights": {
