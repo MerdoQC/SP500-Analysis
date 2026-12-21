@@ -51,6 +51,10 @@ Eşikleri sonuca bakarak değiştirmek sınamayı geçersiz kılar.
 - **Yönetici işlemleri** (`ml/insiders.py`): SEC'in çeyreklik Form 4 setlerinden açık piyasa alım satımları örüntü taramasında sınanır. Son 6 ay Yahoo'dan gösterilir.
 - **Kâr tahmini değişimi** (`backend/estimates.py`): ücretsiz geçmişi olmadığı için ayda bir kaydedilir ve canlı izlenir; puana girmez.
 
+### Genel puanın takibi
+
+Her ayın ilk güncellemesinde puanlar `data/scores/` altına kaydedilir. En yüksek ve en düşük 25 hissenin sonraki getirisi **Model karnesi** sekmesinde görünür. Temel hedef, değerleme yöntemlerinin ortancasıdır; yöntemler 3 kattan fazla ayrışır veya hedef fiyattan aşırı uzaklaşırsa puanda nötr sayılır.
+
 ### SEC iletişim ayarı
 
 SEC, otomatik erişimde ulaşılabilir bir e-posta ister. Depoda **Settings → Secrets and variables → Actions** altında `SEC_CONTACT` adlı bir secret oluşturun (örnek: `Ad Soyad ad@ornek.com`). Ayar yoksa tam güncelleme yine çalışır, ama bilanço kullanan modeller sınanmaz.

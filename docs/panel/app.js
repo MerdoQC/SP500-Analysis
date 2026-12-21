@@ -83,6 +83,7 @@ function detail() {
   if (perf.score_policy.ml_enabled) parts.push(["ML", r.ml_score]);
   $("#detail").innerHTML = `<h2>${esc(r.company_name)} (${esc(r.ticker)}) ${star(r.ticker)}</h2><p class="muted">${esc(r.sector_sp500)} · ${esc(r.industry_sp500)}</p>
   ${r.price_status === "STALE" ? `<p class="note">⚠ Son fiyat ${day(r.last_price_date)} tarihli. Hisse işlemden kalkmış olabilir, sıralamaya alınmadı.</p>` : r.price_status === "REVIEW" ? `<p class="note">⚠ Son seansta ${pct(r.price_review_change_pct)} değişim var. Bölünme veya şirket ayrılması olabilir, doğrulayın.</p>` : ""}
+  ${r.fundamental_unreliable_reason ? `<p class="note">⚠ Temel hedef güvenilmez: ${esc(r.fundamental_unreliable_reason.toLocaleLowerCase("tr-TR"))}. Puanda nötr sayıldı.</p>` : ""}
   ${r.targets_invalid_reason ? `<p class="note">⚠ Hedef fiyatlar geçersiz: ${esc(r.targets_invalid_reason)}</p>` : ""}
   ${tiles([["Fiyat", usd(r.current_price)], ["Analist hedefi", usd(r.analyst_target_price)], ["Temel hedef", usd(r.fundamental_target_price)], ["Genel puan", num(r.final_score)]])}
   ${reportCard(r)}
@@ -95,7 +96,7 @@ function detail() {
 const options = (list, sel, all) => `<option value="">${all}</option>` + list.map(v => `<option ${v === sel ? "selected" : ""}>${esc(v)}</option>`).join("");
 function hisseler() {
   state.picked ??= rows[0].ticker;
-  view.innerHTML = `<div class="split"><section class="card"><div class="controls"><label>Ara<input id="q" type="search" value="${esc(state.q)}" placeholder="Kod veya şirket"></label><label>Kategori<select id="cat">${options(["Güçlü Aday", "Olumlu", "Nötr", "Zayıf", "Yüksek Risk / Zayıf"], state.cat, "Tümü")}</select></label><label>Sektör<select id="sector">${options([...new Set(rows.map(r => r.sector_sp500))].sort(), state.sector, "Tümü")}</select></label><button class="btn ${state.onlyWatch ? "on" : ""}" id="only" aria-pressed="${state.onlyWatch}">★ İzleme listem (${watch.length})</button></div><div id="list"></div></section><section class="card" id="detail"></section></div>`;
+  view.innerHTML = `<div class="split"><section class="card"><div class="controls"><label>Ara<input id="q" type="search" value="${esc(state.q)}" placeholder="Kod veya şirket"></label><label>Kategori<select id="cat">${options(["Puanı yüksek", "Olumlu", "Nötr", "Zayıf", "Yüksek Risk / Zayıf"], state.cat, "Tümü")}</select></label><label>Sektör<select id="sector">${options([...new Set(rows.map(r => r.sector_sp500))].sort(), state.sector, "Tümü")}</select></label><button class="btn ${state.onlyWatch ? "on" : ""}" id="only" aria-pressed="${state.onlyWatch}">★ İzleme listem (${watch.length})</button></div><div id="list"></div></section><section class="card" id="detail"></section></div>`;
   $("#q").oninput = e => { state.q = e.target.value; stockTable(); };
   $("#cat").onchange = e => { state.cat = e.target.value; stockTable(); };
   $("#sector").onchange = e => { state.sector = e.target.value; stockTable(); };
@@ -108,10 +109,14 @@ const SIGNAL = { STRONG: "Güçlü", NEUTRAL: "Nötr", WEAK: "Zayıf" };
 function karne() {
   const c = perf.cohorts.find(x => x.series), m = model;
   let html = "";
+  if (perf.scores?.length) {
+    const done = perf.scores.filter(s => s.top_return_pct != null), won = done.filter(s => s.top_return_pct > s.average_return_pct).length;
+    html += `<section class="card"><h2>Genel puan işe yarıyor mu?</h2><p>${done.length ? `${done.length} kaydın ${won} tanesinde puanı en yüksek 25 hisse ortalamayı geçti. ` : ""}${done.length < 12 ? "Güvenilir bir sonuç için en az 12 aylık kayıt gerekir." : ""}</p><p class="muted">Her ay o günkü puanlar kaydedilir ve sonradan değiştirilmez. Getiri, kayıttan sonraki ilk kapanıştan bugüne kadardır.</p><div class="scroll free"><table><thead><tr><th>Kayıt</th><th>En yüksek 25</th><th>En düşük 25</th><th>Tüm hisseler</th><th>SPY</th></tr></thead><tbody>${perf.scores.map(s => `<tr><td>${day(s.date)}${s.method === "eski" ? ' <span class="tag">eski yöntem</span>' : ""}</td><td>${s.top_return_pct == null ? "yeni başladı" : colored(s.top_return_pct)}</td><td>${colored(s.bottom_return_pct)}</td><td>${colored(s.average_return_pct)}</td><td>${colored(s.benchmark_return_pct)}</td></tr>`).join("")}</tbody></table></div></section>`;
+  }
   if (c) {
     const g = Object.fromEntries(c.groups.map(x => [x.signal, x])), s = g.STRONG, w = g.WEAK, wrong = s && w && s.mean_return_pct < w.mean_return_pct;
     const hasSpy = c.benchmark_return_pct != null, lines = [["STRONG", "Güçlü sinyal", "var(--s1)"], ["WEAK", "Zayıf sinyal", "var(--s2)"], hasSpy ? ["SPY", "SPY", "var(--s3)"] : null, ["ALL", "Tüm hisseler", "var(--mute)"]].filter(Boolean);
-    html += `<section class="card"><h2>${wrong ? "Yayındaki model şu ana kadar ters çalıştı" : "Yayındaki modelin gerçek sonucu"}</h2><p class="muted">${day(c.forecast_date)} tahminleri (sürüm ${esc(c.model_version)}), ${day(c.last_session)} itibarıyla. ${c.count} hisse, ${num(c.elapsed_months)} ay. Tek dönem kesin hüküm vermez.</p>
+    html += `<section class="card"><h2>${wrong ? "Eski ML modeli şu ana kadar ters çalıştı (artık puana girmiyor)" : "ML modelinin gerçek sonucu"}</h2><p class="muted">${day(c.forecast_date)} tahminleri (sürüm ${esc(c.model_version)}), ${day(c.last_session)} itibarıyla. ${c.count} hisse, ${num(c.elapsed_months)} ay. Tek dönem kesin hüküm vermez.</p>
     ${tiles([["Güçlü sinyaller", pct(s?.mean_return_pct), tone(s?.mean_return_pct)], ["Zayıf sinyaller", pct(w?.mean_return_pct), tone(w?.mean_return_pct)], ["Tüm hisseler", pct(c.average_return_pct), tone(c.average_return_pct)], ["SPY", hasSpy ? pct(c.benchmark_return_pct) : "—"]])}
     ${lineChart(c.series.map(x => x.date), lines.map(([k, name, color]) => ({ name, color, dash: k === "ALL", values: c.series.map(x => x[k]) })), "%")}
     <h3>Sinyal grupları</h3><div class="scroll free"><table><thead><tr><th>Sinyal</th><th>Hisse</th><th>Ortalama</th><th>Medyan</th><th>Ortalamaya göre</th><th>Ortalamayı geçen</th></tr></thead><tbody>${c.groups.map(x => `<tr><td>${SIGNAL[x.signal]}</td><td>${x.count}</td><td>${colored(x.mean_return_pct)}</td><td>${colored(x.median_return_pct)}</td><td>${colored(x.vs_average_pct)}</td><td>%${num(x.beat_average_rate_pct, 0)}</td></tr>`).join("")}</tbody></table></div>

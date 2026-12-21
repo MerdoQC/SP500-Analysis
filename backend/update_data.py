@@ -11,11 +11,11 @@ import pandas as pd
 
 from backend.corporate_actions import (apply_to_row, load_actions, merge_actions, save_actions,
                                        suspicious_moves)
-from backend.estimates import track_estimates
+from backend.estimates import save_score_snapshot, track_estimates, track_scores
 from backend.market_calendar import is_session_complete
 from backend.performance import build_performance
 from backend.price_store import Prices, load_prices, save_prices
-from backend.scoring import score_rows, weights
+from backend.scoring import assess_fundamental, score_rows, weights
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT / "data"
@@ -113,7 +113,7 @@ def refresh_rows(rows: list[dict], prices: Prices, actions: list[dict], stamp: s
     quotes = last_quotes(prices)
     refreshed = []
     for row in rows:
-        item = apply_to_row(row, actions, session)
+        item = assess_fundamental(apply_to_row(row, actions, session))
         day, price = quotes.get(item["ticker"], (None, None))
         if price is not None:
             item["current_price"] = price
@@ -164,7 +164,9 @@ def publish(rows: list[dict], prices: Prices, actions: list[dict], stamp: str) -
     enabled = ml_enabled(rows)
     rows = score_rows([r | {"ml_status": r.get("ml_status") or "NOT_VALIDATED"} for r in rows], enabled, max(prices))
     forecasts = json.loads(FORECAST_FILE.read_text(encoding="utf-8")) if FORECAST_FILE.exists() else []
+    save_score_snapshot(rows, max(prices))
     performance = build_performance(forecasts, rows, prices, actions, stamp)
+    performance["scores"] = track_scores(prices, actions)
     performance["estimates"] = track_estimates(prices, actions)
     performance["score_policy"] = {"ml_enabled": enabled, "weights": weights(enabled)}
     compact = {"ensure_ascii": False, "separators": (",", ":"), "allow_nan": False}

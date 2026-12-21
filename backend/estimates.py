@@ -1,7 +1,7 @@
-"""Kâr tahmini değişimi: ayda bir kayıt ve sonrasındaki gerçek sonuç.
+"""Aylık kayıtlar ve sonraki gerçek sonuçları: genel puan ve kâr tahmini değişimi.
 
-Tahmin değişiminin ücretsiz geçmişi yok. Bu yüzden bugünden itibaren kaydedilir ve canlı ölçülür.
-Kayıtlar sonradan değiştirilmez.
+Kayıtlar sonradan değiştirilmez. Getiri, kaydın alındığı seanstan SONRAKİ ilk kapanıştan
+başlar; böylece kayıt sırasında bilinen hiçbir fiyat hareketi sonuca karışmaz.
 """
 from __future__ import annotations
 
@@ -10,43 +10,69 @@ from pathlib import Path
 
 from backend.corporate_actions import spin_off_after, split_factor
 
-DIRECTORY = Path(__file__).resolve().parents[1] / "data" / "estimates"
-FIELDS = ("ticker", "start_price", "eps_next_year", "eps_change_30d_pct", "eps_change_90d_pct", "eps_up_30d", "eps_down_30d")
+DATA = Path(__file__).resolve().parents[1] / "data"
+ESTIMATES, SCORES = DATA / "estimates", DATA / "scores"
+ESTIMATE_FIELDS = ("ticker", "eps_next_year", "eps_change_30d_pct", "eps_change_90d_pct", "eps_up_30d", "eps_down_30d")
+SCORE_FIELDS = ("ticker", "final_score", "final_category", "method")
 MIN_COMPANIES = 300
 SHARE = 0.20
+TOP = 25
+BENCHMARK = "SPY"
 
 
-def save_snapshot(rows: list[dict], prices: dict, session: str, directory: Path = DIRECTORY) -> bool:
-    if any(p.stem[:7] == session[:7] for p in directory.glob("*.csv")):
-        return False
-    usable = [r | {"start_price": prices[session].get(r["ticker"])} for r in rows if r.get("eps_change_30d_pct") is not None]
-    usable = [r for r in usable if r["start_price"]]
-    if len(usable) < MIN_COMPANIES:
+def _save(rows: list[dict], fields, session: str, directory: Path) -> bool:
+    if len(rows) < MIN_COMPANIES or any(p.stem[:7] == session[:7] for p in directory.glob("*.csv")):
         return False
     directory.mkdir(parents=True, exist_ok=True)
     with (directory / f"{session}.csv").open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.DictWriter(handle, FIELDS, extrasaction="ignore", lineterminator="\n")
+        writer = csv.DictWriter(handle, fields, extrasaction="ignore", lineterminator="\n")
         writer.writeheader()
-        writer.writerows(sorted(usable, key=lambda r: r["ticker"]))
+        writer.writerows(sorted(rows, key=lambda r: r["ticker"]))
     return True
 
 
-def track_estimates(prices: dict, actions: list[dict], directory: Path = DIRECTORY) -> list[dict]:
-    """Tahmini en çok yükselen ve düşen beşte birlik grupların o günden bugüne getirisi."""
-    last, out = max(prices), []
-    for path in sorted(directory.glob("*.csv"), reverse=True):
-        day = path.stem
-        with path.open(encoding="utf-8", newline="") as handle:
-            rows = sorted(csv.DictReader(handle), key=lambda r: float(r["eps_change_30d_pct"]))
-        returns = {}
-        for r in rows:
-            price = prices[last].get(r["ticker"])
-            if price and not spin_off_after(actions, r["ticker"], day, last):
-                returns[r["ticker"]] = (price * split_factor(actions, r["ticker"], day, last) / float(r["start_price"]) - 1) * 100
-        size = int(len(rows) * SHARE)
-        average = lambda group: (lambda v: round(sum(v) / len(v), 2) if v else None)([returns[r["ticker"]] for r in group if r["ticker"] in returns])
-        out.append({"date": day, "last_session": last, "count": len(returns), "group_size": size,
-                    "raised_return_pct": average(rows[-size:]) if last > day else None,
-                    "lowered_return_pct": average(rows[:size]) if last > day else None,
-                    "average_return_pct": average(rows) if last > day else None})
-    return out
+def save_snapshot(rows: list[dict], session: str, directory: Path = ESTIMATES) -> bool:
+    return _save([r for r in rows if r.get("eps_change_30d_pct") is not None], ESTIMATE_FIELDS, session, directory)
+
+
+def save_score_snapshot(rows: list[dict], session: str, directory: Path = SCORES) -> bool:
+    ranked = [r | {"method": "yeni"} for r in rows if r.get("sp500_rank") is not None]
+    return _save(ranked, SCORE_FIELDS, session, directory)
+
+
+def _follow(path: Path, column: str, size, prices: dict, actions: list[dict]) -> dict:
+    with path.open(encoding="utf-8", newline="") as handle:
+        rows = sorted((r for r in csv.DictReader(handle) if r[column]), key=lambda r: float(r[column]))
+    last, day = max(prices), path.stem
+    start = next((d for d in sorted(prices) if d > day), None)
+    size = size if isinstance(size, int) else int(len(rows) * size)
+    result = {"date": day, "method": rows[0].get("method"), "start_session": start, "last_session": last, "group_size": size,
+              "top": None, "bottom": None, "average": None, "benchmark": None}
+    if not start or start >= last:
+        return result
+    returns = {}
+    for ticker in [r["ticker"] for r in rows] + [BENCHMARK]:
+        first, now = prices[start].get(ticker), prices[last].get(ticker)
+        if first and now and not spin_off_after(actions, ticker, start, last):
+            returns[ticker] = (now * split_factor(actions, ticker, start, last) / first - 1) * 100
+    mean = lambda group: (lambda v: round(sum(v) / len(v), 2) if v else None)([returns[r["ticker"]] for r in group if r["ticker"] in returns])
+    benchmark = returns.get(BENCHMARK)
+    return result | {"top": mean(rows[-size:]), "bottom": mean(rows[:size]), "average": mean(rows),
+                     "benchmark": None if benchmark is None else round(benchmark, 2)}
+
+
+def _named(item: dict, top: str, bottom: str) -> dict:
+    out = {k: v for k, v in item.items() if k not in ("top", "bottom", "average", "benchmark")}
+    return out | {top: item["top"], bottom: item["bottom"], "average_return_pct": item["average"], "benchmark_return_pct": item["benchmark"]}
+
+
+def track_estimates(prices: dict, actions: list[dict], directory: Path = ESTIMATES) -> list[dict]:
+    """Kâr tahmini en çok yükselen ve düşen beşte birlik gruplar."""
+    return [_named(_follow(p, "eps_change_30d_pct", SHARE, prices, actions), "raised_return_pct", "lowered_return_pct")
+            for p in sorted(directory.glob("*.csv"), reverse=True)]
+
+
+def track_scores(prices: dict, actions: list[dict], directory: Path = SCORES) -> list[dict]:
+    """Genel puanı en yüksek ve en düşük 25 hisse."""
+    return [_named(_follow(p, "final_score", TOP, prices, actions), "top_return_pct", "bottom_return_pct")
+            for p in sorted(directory.glob("*.csv"), reverse=True)]

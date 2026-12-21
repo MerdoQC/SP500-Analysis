@@ -231,7 +231,7 @@ def main() -> None:
                             "filing_cross_check": cross_check(latest, fundamentals) if filings and fundamentals else None,
                             "note": "Yahoo'da artık bulunmayan eski üyeler eksiktir; hayatta kalma yanlılığı azalır ama bitmez."},
                    "fundamentals_failed": failed, "fundamentals_refreshed": fresh})
-    save_snapshot(rows, prices, session)
+    save_snapshot(rows, session)
     write_atomic(FORECAST_FILE, json.dumps(forecasts, ensure_ascii=False, indent=1))
     month_ends = pd.DatetimeIndex([*month_end_sessions(close.index), as_of]).unique()
     insiders = load_insider_trades(universe, close.columns)
