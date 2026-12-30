@@ -1,47 +1,47 @@
 {
- "generated_from_data_stamp": "2026-12-29T15:15:21.700396+00:00",
- "last_session": "2026-12-28",
+ "generated_from_data_stamp": "2026-12-30T03:01:59.666595+00:00",
+ "last_session": "2026-12-29",
  "cohorts": [
   {
    "forecast_date": "2026-12-18",
    "model_version": "3.0 (gölge)",
-   "last_session": "2026-12-28",
-   "sessions": 5,
-   "elapsed_months": 0.3,
+   "last_session": "2026-12-29",
+   "sessions": 6,
+   "elapsed_months": 0.4,
    "count": 500,
    "excluded": [],
-   "average_return_pct": 1.72,
-   "benchmark_return_pct": 1.54,
+   "average_return_pct": 1.57,
+   "benchmark_return_pct": 1.22,
    "groups": [
     {
      "signal": "STRONG",
      "count": 101,
-     "mean_return_pct": 2.09,
-     "median_return_pct": 2.34,
-     "vs_average_pct": 0.37,
-     "beat_average_rate_pct": 65.3
+     "mean_return_pct": 2.29,
+     "median_return_pct": 2.57,
+     "vs_average_pct": 0.72,
+     "beat_average_rate_pct": 71.3
     },
     {
      "signal": "NEUTRAL",
      "count": 299,
-     "mean_return_pct": 1.95,
-     "median_return_pct": 2.34,
-     "vs_average_pct": 0.23,
-     "beat_average_rate_pct": 60.5
+     "mean_return_pct": 1.84,
+     "median_return_pct": 2.11,
+     "vs_average_pct": 0.27,
+     "beat_average_rate_pct": 60.9
     },
     {
      "signal": "WEAK",
      "count": 100,
-     "mean_return_pct": 0.67,
-     "median_return_pct": 1.58,
-     "vs_average_pct": -1.05,
-     "beat_average_rate_pct": 47.0
+     "mean_return_pct": 0.04,
+     "median_return_pct": 0.95,
+     "vs_average_pct": -1.53,
+     "beat_average_rate_pct": 40.0
     }
    ],
-   "rank_ic": 0.117,
-   "sector_neutral_ic": 0.171,
-   "top20_return_pct": 2.44,
-   "bottom20_return_pct": -0.37,
+   "rank_ic": 0.212,
+   "sector_neutral_ic": 0.26,
+   "top20_return_pct": 2.66,
+   "bottom20_return_pct": -1.01,
    "model_closeness_pct": null,
    "no_change_closeness_pct": null,
    "series": [
@@ -84,14 +84,22 @@
      "WEAK": 0.67,
      "ALL": 1.72,
      "SPY": 1.54
+    },
+    {
+     "date": "2026-12-29",
+     "STRONG": 2.29,
+     "NEUTRAL": 1.84,
+     "WEAK": 0.04,
+     "ALL": 1.57,
+     "SPY": 1.22
     }
    ]
   },
   {
    "forecast_date": "2026-09-07",
    "model_version": "2.0",
-   "last_session": "2026-12-28",
-   "sessions": 78,
+   "last_session": "2026-12-29",
+   "sessions": 79,
    "elapsed_months": 3.7,
    "count": 490,
    "excluded": [
@@ -132,40 +140,40 @@
      "reason": "Güncel fiyat yok"
     }
    ],
-   "average_return_pct": -0.36,
-   "benchmark_return_pct": -4.1,
+   "average_return_pct": -0.45,
+   "benchmark_return_pct": -4.4,
    "groups": [
     {
      "signal": "STRONG",
      "count": 65,
-     "mean_return_pct": -7.16,
-     "median_return_pct": -6.32,
-     "vs_average_pct": -6.8,
-     "beat_average_rate_pct": 36.9
+     "mean_return_pct": -6.99,
+     "median_return_pct": -6.43,
+     "vs_average_pct": -6.54,
+     "beat_average_rate_pct": 38.5
     },
     {
      "signal": "NEUTRAL",
      "count": 329,
-     "mean_return_pct": -0.14,
-     "median_return_pct": 1.14,
-     "vs_average_pct": 0.22,
-     "beat_average_rate_pct": 53.8
+     "mean_return_pct": -0.27,
+     "median_return_pct": 1.12,
+     "vs_average_pct": 0.18,
+     "beat_average_rate_pct": 54.1
     },
     {
      "signal": "WEAK",
      "count": 96,
-     "mean_return_pct": 3.48,
-     "median_return_pct": 3.09,
-     "vs_average_pct": 3.84,
-     "beat_average_rate_pct": 65.6
+     "mean_return_pct": 3.35,
+     "median_return_pct": 3.01,
+     "vs_average_pct": 3.8,
+     "beat_average_rate_pct": 66.7
     }
    ],
-   "rank_ic": -0.208,
+   "rank_ic": -0.203,
    "sector_neutral_ic": -0.141,
-   "top20_return_pct": -10.53,
-   "bottom20_return_pct": 6.74,
-   "model_closeness_pct": 87.92,
-   "no_change_closeness_pct": 88.38,
+   "top20_return_pct": -10.48,
+   "bottom20_return_pct": 6.81,
+   "model_closeness_pct": 87.7,
+   "no_change_closeness_pct": 88.11,
    "series": [
     {
      "date": "2026-09-08",
@@ -790,114 +798,122 @@
      "WEAK": 3.48,
      "ALL": -0.36,
      "SPY": -4.1
+    },
+    {
+     "date": "2026-12-29",
+     "STRONG": -6.99,
+     "NEUTRAL": -0.27,
+     "WEAK": 3.35,
+     "ALL": -0.45,
+     "SPY": -4.4
     }
    ]
   }
  ],
  "weekly": {
-  "from": "2026-12-21",
-  "to": "2026-12-28",
-  "average_pct": 1.41,
-  "advancers": 404,
-  "decliners": 96,
+  "from": "2026-12-22",
+  "to": "2026-12-29",
+  "average_pct": 1.32,
+  "advancers": 418,
+  "decliners": 83,
   "gainers": [
-   {
-    "ticker": "LULU",
-    "company_name": "Lululemon Athletica",
-    "change_pct": 10.16
-   },
-   {
-    "ticker": "HSY",
-    "company_name": "Hershey Company (The)",
-    "change_pct": 7.34
-   },
-   {
-    "ticker": "TSCO",
-    "company_name": "Tractor Supply",
-    "change_pct": 6.69
-   },
-   {
-    "ticker": "GILD",
-    "company_name": "Gilead Sciences",
-    "change_pct": 6.39
-   },
    {
     "ticker": "TPR",
     "company_name": "Tapestry, Inc.",
-    "change_pct": 6.25
+    "change_pct": 9.28
+   },
+   {
+    "ticker": "GNRC",
+    "company_name": "Generac",
+    "change_pct": 7.91
+   },
+   {
+    "ticker": "OKTA",
+    "company_name": "Okta, Inc.",
+    "change_pct": 7.32
+   },
+   {
+    "ticker": "LULU",
+    "company_name": "Lululemon Athletica",
+    "change_pct": 6.62
+   },
+   {
+    "ticker": "IP",
+    "company_name": "International Paper",
+    "change_pct": 5.84
    }
   ],
   "losers": [
    {
-    "ticker": "CDNS",
-    "company_name": "Cadence Design Systems",
-    "change_pct": -13.64
+    "ticker": "MU",
+    "company_name": "Micron Technology",
+    "change_pct": -7.96
    },
    {
-    "ticker": "COHR",
-    "company_name": "Coherent Corp.",
-    "change_pct": -11.44
+    "ticker": "RDDT",
+    "company_name": "Reddit",
+    "change_pct": -5.74
    },
    {
-    "ticker": "SNPS",
-    "company_name": "Synopsys",
-    "change_pct": -11.03
+    "ticker": "HOOD",
+    "company_name": "Robinhood Markets",
+    "change_pct": -4.3
    },
    {
-    "ticker": "CIEN",
-    "company_name": "Ciena",
-    "change_pct": -9.28
+    "ticker": "NCLH",
+    "company_name": "Norwegian Cruise Line Holdings",
+    "change_pct": -4.29
    },
    {
-    "ticker": "LITE",
-    "company_name": "Lumentum",
-    "change_pct": -8.02
+    "ticker": "KEYS",
+    "company_name": "Keysight Technologies",
+    "change_pct": -4.04
    }
   ],
   "sectors": [
    {
-    "sector": "Real Estate",
-    "change_pct": 2.67
-   },
-   {
     "sector": "Energy",
-    "change_pct": 2.59
-   },
-   {
-    "sector": "Consumer Staples",
-    "change_pct": 2.29
-   },
-   {
-    "sector": "Communication Services",
-    "change_pct": 2.06
+    "change_pct": 2.43
    },
    {
     "sector": "Materials",
-    "change_pct": 2.01
-   },
-   {
-    "sector": "Utilities",
-    "change_pct": 1.88
-   },
-   {
-    "sector": "Financials",
-    "change_pct": 1.85
+    "change_pct": 2.26
    },
    {
     "sector": "Industrials",
-    "change_pct": 1.73
+    "change_pct": 1.62
+   },
+   {
+    "sector": "Consumer Staples",
+    "change_pct": 1.54
+   },
+   {
+    "sector": "Real Estate",
+    "change_pct": 1.43
    },
    {
     "sector": "Health Care",
-    "change_pct": 1.47
+    "change_pct": 1.27
+   },
+   {
+    "sector": "Financials",
+    "change_pct": 1.18
    },
    {
     "sector": "Consumer Discretionary",
+    "change_pct": 1.15
+   },
+   {
+    "sector": "Utilities",
     "change_pct": 1.14
    },
    {
     "sector": "Information Technology",
-    "change_pct": -1.01
+    "change_pct": 0.9
+   },
+   {
+    "sector": "Communication Services",
+    "change_pct": 0.4
    }
   ]
  },
@@ -906,23 +922,23 @@
    "date": "2026-12-18",
    "method": "yeni",
    "start_session": "2026-12-21",
-   "last_session": "2026-12-28",
+   "last_session": "2026-12-29",
    "group_size": 25,
-   "top_return_pct": 1.52,
-   "bottom_return_pct": 0.74,
-   "average_return_pct": 1.41,
-   "benchmark_return_pct": 0.97
+   "top_return_pct": 1.36,
+   "bottom_return_pct": 0.95,
+   "average_return_pct": 1.25,
+   "benchmark_return_pct": 0.65
   },
   {
    "date": "2026-09-07",
    "method": "eski",
    "start_session": "2026-09-08",
-   "last_session": "2026-12-28",
+   "last_session": "2026-12-29",
    "group_size": 25,
-   "top_return_pct": -2.89,
-   "bottom_return_pct": 6.82,
-   "average_return_pct": 0.57,
-   "benchmark_return_pct": -3.57
+   "top_return_pct": -3.27,
+   "bottom_return_pct": 7.31,
+   "average_return_pct": 0.47,
+   "benchmark_return_pct": -3.88
   }
  ],
  "estimates": [
@@ -930,12 +946,12 @@
    "date": "2026-12-18",
    "method": null,
    "start_session": "2026-12-21",
-   "last_session": "2026-12-28",
+   "last_session": "2026-12-29",
    "group_size": 99,
-   "raised_return_pct": 0.96,
-   "lowered_return_pct": 1.63,
-   "average_return_pct": 1.41,
-   "benchmark_return_pct": 0.97
+   "raised_return_pct": 0.89,
+   "lowered_return_pct": 1.42,
+   "average_return_pct": 1.24,
+   "benchmark_return_pct": 0.65
   }
  ],
  "score_policy": {
